@@ -36,6 +36,15 @@ This is a static companion at /pokecards-tracker/v3/. Muse's original tracker, a
   "set your target" control on the website. Targets are communicated manually
   to Muse in chat and live in the builder/catalog data (`tracker.targetText`
   / call), which the dashboard displays read-only.
+- Navigation simplified Dec 28, 2026 at the user's request: Watchlist +
+  Research only. The Home/Overview and Collections pages were removed (they
+  duplicated the watchlist); Watchlist is the landing page and old
+  `#home` / `#collections` links redirect to `#watchlist`. Catalog `group`
+  data is unchanged and still shown in search/detail — no schema or
+  catalogVersion change for this UI-only update.
+- The user uses V3 only (Dec 28, 2026): the Muse page mirror artifact was
+  deleted at his request and must not be recreated. The original tracker
+  remains published as the data backbone / V3 legacy fallback.
 - To ensure the companion remains present, Muse should continue updating its
   existing files rather than replacing the whole repository, and publish
   `index.html`, `data/*.json` and any `v3/` changes together in one commit.
