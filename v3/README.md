@@ -2,10 +2,36 @@
 
 This is a static companion at /pokecards-tracker/v3/. Muse's original tracker, assets and update process remain unchanged.
 
-- The dashboard fetches the published ../index.html on page load (no new scheduler, credentials, marketplace calls or writeback).
-- The reader extracts strict JSON rather than executing the source script. It checks tracked series, exact source row labels, explicit monthly year labels, price types, ordering, and preservation of baseline ask observations.
-- The bundled immutable December 28, 2026 baseline preserves 13 series, 262 dated asks, 72 reported monthly medians, 84 null monthly slots, 6 anniversary comparison pairs and 4 seller groupings. The comparison and grouping archives are intentionally pinned to that snapshot.
-- In 2027, the reader can retain a continuous 2026–2027 ask chronology when Muse preserves the baseline prefix. If the monthly labels explicitly roll to 2027, the 2026 baseline monthly values remain available in their own year view. The reader deliberately falls back if the year or format becomes ambiguous, the catalog changes, or data is removed. Review the adapter before 2028 or if Muse changes its format.
-- Reported asks and medians are not independently verified live listings, seller scores or transaction-level sold comps. Missing values are not estimated.
-- Personal maximums and watch priorities are optional localStorage settings on the visiting browser. They are not stored in GitHub, uploaded, or shared between devices.
-- To ensure the companion remains present, Muse should continue updating its existing files rather than replacing the whole repository. No changes to Muse's instructions or schedule were made.
+## Shared catalog (Dec 28, 2026)
+
+- Both dashboards now share a versioned, machine-readable catalog:
+  `../data/catalog.json` (schemaVersion 1, catalogVersion bumped on every
+  catalog change) and `../data/market.json` (dated asks, explicit year-month
+  medians, anniversary pairs, seller groupings). Muse's builder generates
+  both from the same CSVs as the original tracker, so they cannot drift.
+- The dashboard reads the shared catalog first and builds its card list,
+  artwork, groups and validation from it. Adding or removing a card is a
+  catalog data update — it no longer triggers baseline fallback. Removed
+  cards stay in the catalog with `status: "archived"`; their history is
+  preserved, never deleted.
+- Fallback chain: shared catalog → legacy extraction from the published
+  `../index.html` (strict JSON, never executing the source script) → the
+  bundled immutable December 28, 2026 baseline (13 series, 262 dated asks,
+  72 reported monthly medians, 84 null monthly slots, 6 anniversary
+  comparison pairs, 4 seller groupings).
+- Validation still protects history: baseline ask observations must remain
+  an exact prefix, baseline monthly medians must be preserved, monthly
+  periods are explicit `YYYY-MM` and contiguous, prices are integer cents,
+  and a baseline series may only leave the active set by being archived in
+  the catalog. Corrupt or mismatched data falls back safely instead of
+  rendering.
+- Reported asks and medians are not independently verified live listings,
+  seller scores or transaction-level sold comps. Missing values are not
+  estimated.
+- Personal maximums and watch priorities are optional localStorage settings
+  (`pokewatch-v3-local-preferences`, keyed by catalog slug) on the visiting
+  browser. They are not stored in GitHub, uploaded, or shared between
+  devices. Slugs must never be renamed.
+- To ensure the companion remains present, Muse should continue updating its
+  existing files rather than replacing the whole repository, and publish
+  `index.html`, `data/*.json` and any `v3/` changes together in one commit.
