@@ -42,6 +42,14 @@ This is a static companion at /pokecards-tracker/v3/. Muse's original tracker, a
   `#home` / `#collections` links redirect to `#watchlist`. Catalog `group`
   data is unchanged and still shown in search/detail — no schema or
   catalogVersion change for this UI-only update.
+- Collections dropdown added to the Watchlist toolbar Dec 28, 2026 at the
+  user's request ("add some of the collections back to the watch list page
+  ... a drop down that I can select from. like the Evolution collection"):
+  options are derived from the catalog `group` values of active cards
+  (All collections / Eeveelutions / Special releases / Favorite artwork,
+  with counts) and combine with the filter chips and sort. Collections are
+  defined by data, not UI: putting a card in a collection = setting its
+  `group` in the builder `CATALOG`. No schema or catalogVersion change.
 - The user uses V3 only (Dec 28, 2026): the Muse page mirror artifact was
   deleted at his request and must not be recreated. The original tracker
   remains published as the data backbone / V3 legacy fallback.
