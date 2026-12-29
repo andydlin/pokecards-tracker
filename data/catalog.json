@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 1,
+ "catalogVersion": 2,
  "asOf": "2026-12-28",
  "checkedLabel": "Mon Dec 28, 2026",
  "series": [
@@ -562,9 +562,13 @@
    "group": "Eeveelutions",
    "background": "#e1e4e2",
    "artwork": {
-    "note": "No artwork available in the source snapshot",
-    "v3Assets": [],
-    "trackerFiles": []
+    "note": "English printing (same artwork)",
+    "v3Assets": [
+     "umbreon-vmax.jpg"
+    ],
+    "trackerFiles": [
+     "umbreon-vmax.jpg"
+    ]
    },
    "identity": {
     "components": [
