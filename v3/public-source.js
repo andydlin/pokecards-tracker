@@ -181,7 +181,7 @@ function parseSharedCatalog(catalog,market,baseline){
     verified_transactions:0
   };
   out.counts.monthly_gaps=out.counts.monthly_slots-out.counts.monthly_medians;
-  const views=active.map(e=>[e.id,e.slug,e.name,e.code,e.group,e.artwork.note,e.background,e.artwork.v3Assets]);
+  const views=active.map(e=>[e.id,e.slug,e.name,e.code,e.group,e.artwork.note,e.background,e.artwork.v3Assets,e.tracker?.call||null,e.tracker?.targetText||null]);
   return {release:out,views};
 }
 async function fetchJson(path){

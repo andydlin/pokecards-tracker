@@ -28,10 +28,14 @@ This is a static companion at /pokecards-tracker/v3/. Muse's original tracker, a
 - Reported asks and medians are not independently verified live listings,
   seller scores or transaction-level sold comps. Missing values are not
   estimated.
-- Personal maximums and watch priorities are optional localStorage settings
+- Watch priorities are optional localStorage settings
   (`pokewatch-v3-local-preferences`, keyed by catalog slug) on the visiting
   browser. They are not stored in GitHub, uploaded, or shared between
   devices. Slugs must never be renamed.
+- Target-setting UI removed Dec 28, 2026 at the user's request: there is no
+  "set your target" control on the website. Targets are communicated manually
+  to Muse in chat and live in the builder/catalog data (`tracker.targetText`
+  / call), which the dashboard displays read-only.
 - To ensure the companion remains present, Muse should continue updating its
   existing files rather than replacing the whole repository, and publish
   `index.html`, `data/*.json` and any `v3/` changes together in one commit.
