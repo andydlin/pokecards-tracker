@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 2,
- "asOf": "2026-12-28",
- "checkedLabel": "Mon Dec 28, 2026",
+ "catalogVersion": 3,
+ "asOf": "2026-12-29",
+ "checkedLabel": "Tue Dec 29, 2026",
  "series": [
   {
    "id": "13",
@@ -592,6 +592,216 @@
     "medianText": "~$820",
     "coverage": "2026 · ~1 sale/week (PriceCharting)",
     "targetText": "≤ $750 — $749.88 qualifies (condition unspecified)"
+   }
+  },
+  {
+   "id": "14",
+   "status": "active",
+   "displayOrder": 13,
+   "slug": "suicune-v",
+   "name": "Suicune V",
+   "code": "CS5bC · 156/128",
+   "group": "Legendary beasts",
+   "background": "#d9e4ec",
+   "artwork": {
+    "note": "Simplified Chinese printing",
+    "v3Assets": [
+     "suicune-v.jpg"
+    ],
+    "trackerFiles": [
+     "suicune-v.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "zh-CN:CS5bC:156/128:SAR",
+      "quantity": 1,
+      "name": "Suicune V",
+      "language": "zh-CN",
+      "set_code": "CS5bC",
+      "card_number": "156/128",
+      "rarity": "SAR",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Suicune V — CS5bC 156/128 SAR",
+    "short": "Suicune V",
+    "call": "FAIR",
+    "trend": "Added Dec 29 — Chinese cheaper",
+    "medianText": "$34.39 (Sep–Dec, headline)",
+    "coverage": "Jan–Dec 2026 · 23 sales (PikaQian headlines)",
+    "targetText": "≤ $34 provisional — $37.96 does not qualify"
+   }
+  },
+  {
+   "id": "15",
+   "status": "active",
+   "displayOrder": 14,
+   "slug": "raikou-v",
+   "name": "Raikou V",
+   "code": "CS6aC · 156/131",
+   "group": "Legendary beasts",
+   "background": "#e8e2cf",
+   "artwork": {
+    "note": "Simplified Chinese printing",
+    "v3Assets": [
+     "raikou-v.jpg"
+    ],
+    "trackerFiles": [
+     "raikou-v.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "zh-CN:CS6aC:156/131:SAR",
+      "quantity": 1,
+      "name": "Raikou V",
+      "language": "zh-CN",
+      "set_code": "CS6aC",
+      "card_number": "156/131",
+      "rarity": "SAR",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Raikou V — CS6aC 156/131 SAR",
+    "short": "Raikou V",
+    "call": "WAIT",
+    "trend": "Added Dec 29 — ask above solds",
+    "medianText": "$19.50 (Sep–Dec, headline)",
+    "coverage": "Jan–Dec 2026 · 22 sales (PikaQian headlines)",
+    "targetText": "≤ $23 provisional — $28.77 does not qualify"
+   }
+  },
+  {
+   "id": "16",
+   "status": "active",
+   "displayOrder": 15,
+   "slug": "entei-v",
+   "name": "Entei V",
+   "code": "CS6aC · 154/131",
+   "group": "Legendary beasts",
+   "background": "#ecdfd1",
+   "artwork": {
+    "note": "Simplified Chinese printing",
+    "v3Assets": [
+     "entei-v.jpg"
+    ],
+    "trackerFiles": [
+     "entei-v.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "zh-CN:CS6aC:154/131:SAR",
+      "quantity": 1,
+      "name": "Entei V",
+      "language": "zh-CN",
+      "set_code": "CS6aC",
+      "card_number": "154/131",
+      "rarity": "SAR",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Entei V — CS6aC 154/131 SAR",
+    "short": "Entei V",
+    "call": "FAIR",
+    "trend": "Added Dec 29 — Chinese cheaper",
+    "medianText": "$21.00 (2026, headline)",
+    "coverage": "Jan–Dec 2026 · 21 sales (PikaQian headlines)",
+    "targetText": "≤ $24 provisional — $27.99 does not qualify"
+   }
+  },
+  {
+   "id": "17",
+   "status": "active",
+   "displayOrder": 16,
+   "slug": "charizard-vstar-sar",
+   "name": "Charizard VSTAR SAR",
+   "code": "SWSH262 · Promo (EN)",
+   "group": "Special releases",
+   "background": "#eaded0",
+   "artwork": {
+    "note": "English printing",
+    "v3Assets": [
+     "charizard-vstar-sar.jpg"
+    ],
+    "trackerFiles": [
+     "charizard-vstar-sar.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "en:SWSH262:promo:SAR-art",
+      "quantity": 1,
+      "name": "Charizard VSTAR",
+      "language": "en",
+      "set_code": "SWSH Promo",
+      "card_number": "SWSH262",
+      "rarity": "Promo",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Charizard VSTAR SAR — SWSH262 Promo (English)",
+    "short": "Charizard VSTAR",
+    "call": "FAIR",
+    "trend": "Added Dec 29 — English cheapest",
+    "medianText": "$64.95 (30d eBay sold median)",
+    "coverage": "Dec 2026 dated sales (13) + 30d aggregators",
+    "targetText": "≤ $60 provisional — $64.99 headline does not qualify"
+   }
+  },
+  {
+   "id": "18",
+   "status": "active",
+   "displayOrder": 17,
+   "slug": "mewtwo-vstar-sar",
+   "name": "Mewtwo VSTAR SAR",
+   "code": "s12a · 221/172 (JP)",
+   "group": "Special releases",
+   "background": "#e3dcec",
+   "artwork": {
+    "note": "English printing (same artwork)",
+    "v3Assets": [
+     "mewtwo-vstar-sar.jpg"
+    ],
+    "trackerFiles": [
+     "mewtwo-vstar-sar.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:s12a:221/172:SAR",
+      "quantity": 1,
+      "name": "Mewtwo VSTAR",
+      "language": "ja",
+      "set_code": "s12a",
+      "card_number": "221/172",
+      "rarity": "SAR",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Mewtwo VSTAR SAR — s12a 221/172 (Japanese)",
+    "short": "Mewtwo VSTAR",
+    "call": "FAIR",
+    "trend": "Added Dec 29 — Japanese cheapest",
+    "medianText": "$93.99 (Dec, headline)",
+    "coverage": "Jun + Dec 2026 aggregator sales",
+    "targetText": "≤ $98 provisional — $108.00 does not qualify"
    }
   },
   {

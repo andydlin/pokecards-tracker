@@ -56,3 +56,19 @@ This is a static companion at /pokecards-tracker/v3/. Muse's original tracker, a
 - To ensure the companion remains present, Muse should continue updating its
   existing files rather than replacing the whole repository, and publish
   `index.html`, `data/*.json` and any `v3/` changes together in one commit.
+- Call filter chips added Dec 29, 2026 at the user's request ("Replace
+  these filters so I can filter by 'buy now' 'wait' etc"): the Watchlist
+  chips are now All cards / BUY NOW / BUYABLE / FAIR / WAIT with counts,
+  derived from the catalog `tracker.call` values present in the data (new
+  call labels appear automatically), replacing the Priority / Long-term /
+  Not prioritized / Opportunities chips. They combine with the collections
+  dropdown and sort; tracking priority remains a per-card preference and
+  the "Priority first" sort option. Legacy fallback views carry the
+  Dec 28, 2026 baseline calls so the chips also work if the shared catalog
+  is unavailable. Legacy index.html extraction now tolerates series added
+  after the baseline (superset) instead of falling back.
+- Catalog v3 (Dec 29, 2026): five cards added at the user's request —
+  Suicune V (CS5bC 156/128 SAR), Raikou V (CS6aC 156/131 SAR) and Entei V
+  (CS6aC 154/131 SAR) in Simplified Chinese as the new "Legendary beasts"
+  collection, plus Charizard VSTAR SAR and Mewtwo VSTAR SAR as separate
+  series in their cheapest language printing. 18 active series.

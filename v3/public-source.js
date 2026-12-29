@@ -24,7 +24,10 @@ function parseMuseSnapshot(html,baseline){
   const matches=[...html.matchAll(/(?:^|\n)const DATA = ([^\r\n]+);\s*(?:\r?\n|$)/g)];
   requireMuse(matches.length===1,'unexpected DATA format');
   const data=JSON.parse(matches[0][1]),keys=Object.keys(baseline.series);
-  requireMuse(data&&typeof data==='object'&&!Array.isArray(data)&&Object.keys(data).length===keys.length&&keys.every(k=>Object.hasOwn(data,k)),'tracked series changed');
+  // Superset allowed: cards added after the Dec 28, 2026 baseline appear in the
+  // legacy page too; legacy extraction reads the baseline series and ignores
+  // extras (the shared catalog path is what surfaces new cards).
+  requireMuse(data&&typeof data==='object'&&!Array.isArray(data)&&Object.keys(data).length>=keys.length&&keys.every(k=>Object.hasOwn(data,k)),'tracked series changed');
   const out=JSON.parse(JSON.stringify(baseline));out.asOf=asOf;out.status='muse_source_reported';
   const medianYears=new Set();
   for(const k of keys){

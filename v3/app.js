@@ -6,19 +6,19 @@ const icon=n=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke
 // Legacy fallback views; when the shared catalog loads, POKEWATCH_CATALOG_VIEWS
 // (from ../data/catalog.json) replaces this list, so catalog changes are data-only.
 const legacyViews=[
- ['2','glaceon-vmax','Glaceon VMAX','CS4aC · 168/132','Eeveelutions','English printing (same artwork)','#dbe7e8',['glaceon-vmax.jpg']],
- ['1','charizard-v','Charizard V','CS5aC · 132/127','Favorite artwork','Japanese printing (same artwork)','#eaded0',['charizard-v.jpg']],
- ['13','pikachu','Pikachu','151C · 171/151','Special releases','Simplified Chinese printing','#efe4c4',['pikachu.jpg']],
- ['5','glaceon-v','Glaceon V','CS4aC · 141/132','Eeveelutions','Reference printing; same artwork','#d7e6e2',['glaceon-v.jpg']],
- ['6','vaporeon-v','Vaporeon V','CS4aC · 139/132','Eeveelutions','Reference printing; same artwork','#e0e8e1',['vaporeon-v.jpg']],
- ['7','flareon-v','Flareon V','CS4aC · 137/132','Eeveelutions','Reference printing; same artwork','#ecdfd1',['flareon-v.jpg']],
- ['10','sylveon-ex','Sylveon ex','CSV9.5C · 233/208','Eeveelutions','Reference printing; same artwork','#e9dfe4',['sylveon-ex.jpg']],
- ['9-single','eevee-ex-245','Eevee ex','CSV9.5C · 245/208','Eeveelutions','Reference printing; same artwork','#eaddcc',['eevee-ex-245.jpg']],
- ['12','umbreon-vmax','Umbreon VMAX','CS4aC · 173/132','Eeveelutions','English printing (same artwork)','#e1e4e2',['umbreon-vmax.jpg']],
- ['9-set','eevee-set','Eevee ex SAR set','245/208 + 246/208','Eeveelutions','Historical reference images; exact printings unverified','#eaddcc',['eevee-set-1.jpg','eevee-set-2.jpg']],
- ['3','pikachu-vw','Pikachu VW ID.3','066/S-P · Promo','Special releases','No artwork available in the source snapshot','#eee3c6',[]],
- ['8','cshc-vmax','CSHC VMAX set','003 + 006 + 009','Special releases','Historical reference images; exact printings unverified','#dbe7e8',['cshc-vmax-1.jpg','cshc-vmax-2.jpg','cshc-vmax-3.jpg']],
- ['11','vstar-set','Charizard & Mewtwo VSTAR','143/S-P + 144/S-P','Special releases','Historical reference images; exact printings unverified','#e9dfd2',['vstar-set-1.jpg','vstar-set-2.jpg']]
+ ['2','glaceon-vmax','Glaceon VMAX','CS4aC · 168/132','Eeveelutions','English printing (same artwork)','#dbe7e8',['glaceon-vmax.jpg'],'BUY NOW'],
+ ['1','charizard-v','Charizard V','CS5aC · 132/127','Favorite artwork','Japanese printing (same artwork)','#eaded0',['charizard-v.jpg'],'FAIR'],
+ ['13','pikachu','Pikachu','151C · 171/151','Special releases','Simplified Chinese printing','#efe4c4',['pikachu.jpg'],'WAIT'],
+ ['5','glaceon-v','Glaceon V','CS4aC · 141/132','Eeveelutions','Reference printing; same artwork','#d7e6e2',['glaceon-v.jpg'],'FAIR'],
+ ['6','vaporeon-v','Vaporeon V','CS4aC · 139/132','Eeveelutions','Reference printing; same artwork','#e0e8e1',['vaporeon-v.jpg'],'BUYABLE'],
+ ['7','flareon-v','Flareon V','CS4aC · 137/132','Eeveelutions','Reference printing; same artwork','#ecdfd1',['flareon-v.jpg'],'BUY NOW'],
+ ['10','sylveon-ex','Sylveon ex','CSV9.5C · 233/208','Eeveelutions','Reference printing; same artwork','#e9dfe4',['sylveon-ex.jpg'],'BUY NOW'],
+ ['9-single','eevee-ex-245','Eevee ex','CSV9.5C · 245/208','Eeveelutions','Reference printing; same artwork','#eaddcc',['eevee-ex-245.jpg'],'BUY NOW'],
+ ['12','umbreon-vmax','Umbreon VMAX','CS4aC · 173/132','Eeveelutions','English printing (same artwork)','#e1e4e2',['umbreon-vmax.jpg'],'BUY NOW'],
+ ['9-set','eevee-set','Eevee ex SAR set','245/208 + 246/208','Eeveelutions','Historical reference images; exact printings unverified','#eaddcc',['eevee-set-1.jpg','eevee-set-2.jpg'],'BUYABLE'],
+ ['3','pikachu-vw','Pikachu VW ID.3','066/S-P · Promo','Special releases','No artwork available in the source snapshot','#eee3c6',[],'WAIT'],
+ ['8','cshc-vmax','CSHC VMAX set','003 + 006 + 009','Special releases','Historical reference images; exact printings unverified','#dbe7e8',['cshc-vmax-1.jpg','cshc-vmax-2.jpg','cshc-vmax-3.jpg'],'BUYABLE'],
+ ['11','vstar-set','Charizard & Mewtwo VSTAR','143/S-P + 144/S-P','Special releases','Historical reference images; exact printings unverified','#e9dfd2',['vstar-set-1.jpg','vstar-set-2.jpg'],'BUY NOW']
 ];
 const preferenceKey='pokewatch-v3-local-preferences';
 let preferences={};
@@ -48,9 +48,15 @@ function empty(t,d){return '<section class="panel empty"><span class="empty-icon
 // `group` values, derived from the active cards — adding a card to a collection
 // is setting its group in the builder CATALOG, no UI change needed.
 function collections(){const counts=new Map();for(const c of cards)counts.set(c.group,(counts.get(c.group)||0)+1);return [...counts.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))}
-function watchlist(){if(collection!=='all'&&!cards.some(c=>c.group===collection))collection='all';let list=cards.filter(c=>collection==='all'||c.group===collection);list=watchFilter==='opportunities'?list.filter(c=>c.data.qualifiedCount>0):list.filter(c=>watchFilter==='all'||c.tracking.toLowerCase()===watchFilter);if(sort==='priority')list.sort((a,b)=>({Priority:0,'Long-term':1,Legacy:2}[a.tracking]-{Priority:0,'Long-term':1,Legacy:2}[b.tracking]));if(sort==='name')list.sort((a,b)=>a.name.localeCompare(b.name));return heading('Watchlist','Your goals are separate from the market.',collection==='all'?cards.length+' tracked entries':list.length+' of '+cards.length+' · '+esc(collection))+
-'<div class="toolbar"><div class="filters" aria-label="Watchlist filters">'+[['all','All cards'],['priority','Priority'],['long-term','Long-term'],['legacy','Not prioritized'],['opportunities','Opportunities']].map(([id,n])=>'<button class="filter '+(watchFilter===id?'active':'')+'" data-filter="'+id+'" aria-pressed="'+(watchFilter===id)+'">'+n+'</button>').join('')+'</div><div class="toolbar-selects"><select id="collection" aria-label="Filter by collection"><option value="all" '+(collection==='all'?'selected':'')+'>All collections ('+cards.length+')</option>'+collections().map(([g,n])=>'<option value="'+esc(g)+'" '+(collection===g?'selected':'')+'>'+esc(g)+' ('+n+')</option>').join('')+'</select><select id="sort" aria-label="Sort watchlist"><option value="priority" '+(sort==='priority'?'selected':'')+'>Priority first</option><option value="name" '+(sort==='name'?'selected':'')+'>Name A–Z</option></select></div></div>'+
-(list.length?'<div class="watch-grid">'+list.map(c=>tile(c)).join('')+'</div>':empty('Nothing here yet.',watchFilter==='opportunities'?'No currently verified opportunities'+(collection==='all'?'': ' in '+esc(collection))+'. No action necessary.':'No cards match this collection and filter. Try All collections or All cards.'))+'<div class="notice">Targets are set manually with Muse and shown from the shared catalog; tracking priorities are saved only on this browser. Bundle prices are for the complete set.</div>'}
+// Call filter chips (Dec 29, 2026 user request): derived from the catalog
+// tracker.call values present in the data, so future call labels appear
+// automatically. Replaces the old Priority/Long-term/Opportunities chips;
+// tracking priority remains a per-card preference + sort option only.
+const CALL_ORDER=['BUY NOW','BUYABLE','FAIR','WAIT'];
+function callFilters(){const counts=new Map();for(const c of cards)if(c.call)counts.set(c.call,(counts.get(c.call)||0)+1);return [...counts.entries()].sort((a,b)=>{const ia=CALL_ORDER.indexOf(a[0]),ib=CALL_ORDER.indexOf(b[0]);return (ia<0?99:ia)-(ib<0?99:ib)||a[0].localeCompare(b[0])})}
+function watchlist(){if(collection!=='all'&&!cards.some(c=>c.group===collection))collection='all';if(watchFilter!=='all'&&!cards.some(c=>c.call===watchFilter))watchFilter='all';let list=cards.filter(c=>collection==='all'||c.group===collection);list=list.filter(c=>watchFilter==='all'||c.call===watchFilter);if(sort==='priority')list.sort((a,b)=>({Priority:0,'Long-term':1,Legacy:2}[a.tracking]-{Priority:0,'Long-term':1,Legacy:2}[b.tracking]));if(sort==='name')list.sort((a,b)=>a.name.localeCompare(b.name));const tag=(collection==='all'&&watchFilter==='all')?cards.length+' tracked entries':list.length+' of '+cards.length+(collection!=='all'?' · '+esc(collection):'')+(watchFilter!=='all'?' · '+esc(watchFilter):'');return heading('Watchlist','Your goals are separate from the market.',tag)+
+'<div class="toolbar"><div class="filters" aria-label="Filter by call">'+[['all','All cards ('+cards.length+')'],...callFilters().map(([call,n])=>[call,call+' ('+n+')'])].map(([id,n])=>'<button class="filter '+(watchFilter===id?'active':'')+'" data-filter="'+esc(id)+'" aria-pressed="'+(watchFilter===id)+'">'+esc(n)+'</button>').join('')+'</div><div class="toolbar-selects"><select id="collection" aria-label="Filter by collection"><option value="all" '+(collection==='all'?'selected':'')+'>All collections ('+cards.length+')</option>'+collections().map(([g,n])=>'<option value="'+esc(g)+'" '+(collection===g?'selected':'')+'>'+esc(g)+' ('+n+')</option>').join('')+'</select><select id="sort" aria-label="Sort watchlist"><option value="priority" '+(sort==='priority'?'selected':'')+'>Priority first</option><option value="name" '+(sort==='name'?'selected':'')+'>Name A–Z</option></select></div></div>'+
+(list.length?'<div class="watch-grid">'+list.map(c=>tile(c)).join('')+'</div>':empty('Nothing here yet.','No cards match this collection and call filter. Try All collections or All cards.'))+'<div class="notice">Targets are set manually with Muse and shown from the shared catalog; tracking priorities are saved only on this browser. Bundle prices are for the complete set.</div>'}
 function archivePanel(){
  const pairs=POKEWATCH_RELEASE.anniversaryPairs,groups=POKEWATCH_RELEASE.sellerGroupings;
  const lang=l=>l==='zh-CN'?'Simplified Chinese':'English';
