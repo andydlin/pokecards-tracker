@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 5,
+ "catalogVersion": 6,
  "asOf": "2026-12-30",
  "checkedLabel": "Wed Dec 30, 2026",
  "series": [
@@ -873,11 +873,13 @@
    "tracker": {
     "name": "Leafeon — BW87 English promo",
     "short": "Leafeon BW87",
-    "call": "WAIT",
+    "call": "PENDING",
     "trend": "Awaiting first verified ask check",
     "medianText": "$79.97 (Dec, headline, n=14)",
     "coverage": "Dec 2026 stated-NM sales · 14 (headline, shipping unknown); verified ask check pending",
-    "targetText": null
+    "targetText": "Ideal ≤ $70 · Max $80",
+    "idealCents": 7000,
+    "maximumCents": 8000
    }
   },
   {
@@ -917,11 +919,13 @@
    "tracker": {
     "name": "Flareon — BW88 English promo",
     "short": "Flareon BW88",
-    "call": "WAIT",
+    "call": "PENDING",
     "trend": "Awaiting first verified ask check",
     "medianText": "$72.03 (Dec, headline, n=10)",
     "coverage": "Dec 2026 stated-NM sales · 10 (headline, shipping unknown); verified ask check pending",
-    "targetText": null
+    "targetText": "Ideal ≤ $60 · Max $70",
+    "idealCents": 6000,
+    "maximumCents": 7000
    }
   },
   {
@@ -961,11 +965,13 @@
    "tracker": {
     "name": "Vaporeon — BW89 English promo",
     "short": "Vaporeon BW89",
-    "call": "WAIT",
+    "call": "PENDING",
     "trend": "Awaiting first verified ask check",
     "medianText": "$57.92 (Dec, headline, n=12)",
     "coverage": "Dec 2026 stated-NM sales · 12 (headline, shipping unknown); verified ask check pending",
-    "targetText": null
+    "targetText": "Ideal ≤ $50 · Max $60",
+    "idealCents": 5000,
+    "maximumCents": 6000
    }
   },
   {
@@ -1005,11 +1011,13 @@
    "tracker": {
     "name": "Glaceon — BW90 English promo",
     "short": "Glaceon BW90",
-    "call": "WAIT",
+    "call": "PENDING",
     "trend": "Awaiting first verified ask check",
     "medianText": "$50.00 (Dec, headline, n=9)",
     "coverage": "Dec 2026 stated-NM sales · 9 (headline, shipping unknown); verified ask check pending",
-    "targetText": null
+    "targetText": "Ideal ≤ $45 · Max $50",
+    "idealCents": 4500,
+    "maximumCents": 5000
    }
   },
   {
@@ -1049,11 +1057,13 @@
    "tracker": {
     "name": "Jolteon — BW91 English promo",
     "short": "Jolteon BW91",
-    "call": "WAIT",
+    "call": "PENDING",
     "trend": "Awaiting first verified ask check",
     "medianText": "$74.81 (Dec, headline, n=9)",
     "coverage": "Dec 2026 stated-NM sales · 9 (headline, shipping unknown); verified ask check pending",
-    "targetText": null
+    "targetText": "Ideal ≤ $65 · Max $75",
+    "idealCents": 6500,
+    "maximumCents": 7500
    }
   },
   {
@@ -1093,11 +1103,13 @@
    "tracker": {
     "name": "Espeon — BW92 English promo",
     "short": "Espeon BW92",
-    "call": "WAIT",
+    "call": "PENDING",
     "trend": "Awaiting first verified ask check",
     "medianText": "$87.00 (Dec, headline, n=11)",
     "coverage": "Dec 2026 stated-NM sales · 11 (headline, shipping unknown); verified ask check pending",
-    "targetText": null
+    "targetText": "Ideal ≤ $75 · Max $85",
+    "idealCents": 7500,
+    "maximumCents": 8500
    }
   },
   {
@@ -1137,11 +1149,13 @@
    "tracker": {
     "name": "Umbreon — BW93 English promo",
     "short": "Umbreon BW93",
-    "call": "WAIT",
+    "call": "PENDING",
     "trend": "Awaiting first verified ask check",
     "medianText": "$200.00 (Dec, headline, n=11)",
     "coverage": "Dec 2026 stated-NM sales · 11 (headline, shipping unknown); verified ask check pending",
-    "targetText": null
+    "targetText": "Ideal ≤ $175 · Max $200",
+    "idealCents": 17500,
+    "maximumCents": 20000
    }
   },
   {
@@ -1181,11 +1195,13 @@
    "tracker": {
     "name": "Eevee — BW94 English promo",
     "short": "Eevee BW94",
-    "call": "WAIT",
+    "call": "PENDING",
     "trend": "Awaiting first verified ask check",
     "medianText": "$100.00 (Dec, headline, n=17)",
     "coverage": "Dec 2026 stated-NM sales · 17 (headline, shipping unknown); verified ask check pending",
-    "targetText": null
+    "targetText": "Ideal ≤ $85 · Max $100",
+    "idealCents": 8500,
+    "maximumCents": 10000
    }
   },
   {
@@ -1225,11 +1241,13 @@
    "tracker": {
     "name": "Sylveon — XY04 English promo",
     "short": "Sylveon XY04",
-    "call": "WAIT",
+    "call": "PENDING",
     "trend": "Awaiting first verified ask check",
     "medianText": "Insufficient sold data",
     "coverage": "Dec 2026 · 1 stated-NM sale; verified ask check pending",
-    "targetText": null
+    "targetText": "Ideal ≤ $45 · Max $55",
+    "idealCents": 4500,
+    "maximumCents": 5500
    }
   }
  ],

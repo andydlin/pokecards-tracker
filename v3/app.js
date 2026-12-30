@@ -26,11 +26,11 @@ function buildCards(){const activeViews=(typeof POKEWATCH_CATALOG_VIEWS!=='undef
   const data=POKEWATCH_RELEASE.series[key]; if(!data)throw new Error('Missing release series '+key);
   const pref=preferences[id]||{};
   const priority=pref.tracking==='Priority',long=pref.tracking==='Long-term';
-  const pending=data.asked.length===0&&data.months.every(m=>m.reported_median_cents===null);
+  const pending=data.asked.length===0;
   const language=[...new Set(data.components.map(c=>c.language))].map(l=>({'zh-CN':'Simplified Chinese','ja':'Japanese','en':'English'}[l]||l)).join(' / ');
   return {key,id,name,code,group,art,bg,assets,data,language,call:call||null,targetText:targetText||null,tracking:priority?'Priority':long?'Long-term':'Legacy',
-    status:pending?'Awaiting research':long?'Long-term watch':priority?'Keep watching':(call||'Watching'),statusClass:priority?'':'long',
-    comment:pending?'Awaiting the first verified market check. No purchase recommendation or target has been set.':targetText?'Target: '+targetText+'. Targets are set manually with Muse, not on this page. Historical prices inform patient decisions; no current qualifying listing is verified.':'No target set. Targets are set manually with Muse, not on this page.'};
+    status:pending?(call||'Awaiting research'):long?'Long-term watch':priority?'Keep watching':(call||'Watching'),statusClass:priority?'':'long',
+    comment:pending?('PENDING — insufficient reliable evidence: no validated qualifying listing yet.'+(targetText?' Approved thresholds: '+targetText+' (incl. shipping, before tax), shown read-only and never raised without approval.':' No target has been set.')):targetText?'Target: '+targetText+'. Targets are set manually with Muse, not on this page. Historical prices inform patient decisions; no current qualifying listing is verified.':'No target set. Targets are set manually with Muse, not on this page.'};
 })}
 let cards=buildCards();
 const card=id=>cards.find(c=>c.id===id);
@@ -52,7 +52,7 @@ function collections(){const counts=new Map();for(const c of cards)counts.set(c.
 // tracker.call values present in the data, so future call labels appear
 // automatically. Replaces the old Priority/Long-term/Opportunities chips;
 // tracking priority remains a per-card preference + sort option only.
-const CALL_ORDER=['BUY NOW','BUYABLE','FAIR','WAIT'];
+const CALL_ORDER=['BUY NOW','BUYABLE','FAIR','WAIT','PENDING'];
 function callFilters(){const counts=new Map();for(const c of cards)if(c.call)counts.set(c.call,(counts.get(c.call)||0)+1);return [...counts.entries()].sort((a,b)=>{const ia=CALL_ORDER.indexOf(a[0]),ib=CALL_ORDER.indexOf(b[0]);return (ia<0?99:ia)-(ib<0?99:ib)||a[0].localeCompare(b[0])})}
 function watchlist(){if(collection!=='all'&&!cards.some(c=>c.group===collection))collection='all';if(watchFilter!=='all'&&!cards.some(c=>c.call===watchFilter))watchFilter='all';let list=cards.filter(c=>collection==='all'||c.group===collection);list=list.filter(c=>watchFilter==='all'||c.call===watchFilter);if(sort==='priority')list.sort((a,b)=>({Priority:0,'Long-term':1,Legacy:2}[a.tracking]-{Priority:0,'Long-term':1,Legacy:2}[b.tracking]));if(sort==='name')list.sort((a,b)=>a.name.localeCompare(b.name));const tag=(collection==='all'&&watchFilter==='all')?cards.length+' tracked entries':list.length+' of '+cards.length+(collection!=='all'?' · '+esc(collection):'')+(watchFilter!=='all'?' · '+esc(watchFilter):'');return heading('Watchlist','Your goals are separate from the market.',tag)+
 '<div class="toolbar"><div class="filters" aria-label="Filter by call">'+[['all','All cards ('+cards.length+')'],...callFilters().map(([call,n])=>[call,call+' ('+n+')'])].map(([id,n])=>'<button class="filter '+(watchFilter===id?'active':'')+'" data-filter="'+esc(id)+'" aria-pressed="'+(watchFilter===id)+'">'+esc(n)+'</button>').join('')+'</div><div class="toolbar-selects"><select id="collection" aria-label="Filter by collection"><option value="all" '+(collection==='all'?'selected':'')+'>All collections ('+cards.length+')</option>'+collections().map(([g,n])=>'<option value="'+esc(g)+'" '+(collection===g?'selected':'')+'>'+esc(g)+' ('+n+')</option>').join('')+'</select><select id="sort" aria-label="Sort watchlist"><option value="priority" '+(sort==='priority'?'selected':'')+'>Priority first</option><option value="name" '+(sort==='name'?'selected':'')+'>Name A–Z</option></select></div></div>'+
