@@ -16,7 +16,6 @@ const legacyViews=[
  ['9-single','eevee-ex-245','Eevee ex','CSV9.5C · 245/208','Eeveelutions','Reference printing; same artwork','#eaddcc',['eevee-ex-245.jpg'],'BUY NOW'],
  ['12','umbreon-vmax','Umbreon VMAX','CS4aC · 173/132','Eeveelutions','English printing (same artwork)','#e1e4e2',['umbreon-vmax.jpg'],'BUY NOW'],
  ['9-set','eevee-set','Eevee ex SAR set','245/208 + 246/208','Eeveelutions','Historical reference images; exact printings unverified','#eaddcc',['eevee-set-1.jpg','eevee-set-2.jpg'],'BUYABLE'],
- ['3','pikachu-vw','Pikachu VW ID.3','066/S-P · Promo','Special releases','No artwork available in the source snapshot','#eee3c6',[],'WAIT'],
  ['8','cshc-vmax','CSHC VMAX set','003 + 006 + 009','Special releases','Historical reference images; exact printings unverified','#dbe7e8',['cshc-vmax-1.jpg','cshc-vmax-2.jpg','cshc-vmax-3.jpg'],'BUYABLE'],
  ['11','vstar-set','Charizard & Mewtwo VSTAR','143/S-P + 144/S-P','Special releases','Historical reference images; exact printings unverified','#e9dfd2',['vstar-set-1.jpg','vstar-set-2.jpg'],'BUY NOW']
 ];

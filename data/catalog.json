@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 3,
+ "catalogVersion": 4,
  "asOf": "2026-12-29",
  "checkedLabel": "Tue Dec 29, 2026",
  "series": [
@@ -131,47 +131,9 @@
    }
   },
   {
-   "id": "3",
-   "status": "active",
-   "displayOrder": 3,
-   "slug": "pikachu-vw",
-   "name": "Pikachu VW ID.3",
-   "code": "066/S-P · Promo",
-   "group": "Special releases",
-   "background": "#eee3c6",
-   "artwork": {
-    "note": "No artwork available in the source snapshot",
-    "v3Assets": [],
-    "trackerFiles": []
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "ja:promo:066/S-P:vw-id3",
-      "quantity": 1,
-      "name": "Pikachu VW ID.3",
-      "language": "ja",
-      "set_code": "S-P",
-      "card_number": "066/S-P",
-      "rarity": "Promo",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Pikachu — 066/S-P VW ID.3 Promo",
-    "short": "Pikachu",
-    "call": "WAIT",
-    "trend": "Cheap copy sold out",
-    "medianText": "$54.05 (totals, Sep–Oct)",
-    "coverage": "2026 · 74 raw units (Terapeak)",
-    "targetText": "≤ $45 — $46.90 does not qualify"
-   }
-  },
-  {
    "id": "5",
    "status": "active",
-   "displayOrder": 4,
+   "displayOrder": 3,
    "slug": "glaceon-v",
    "name": "Glaceon V",
    "code": "CS4aC · 141/132",
@@ -213,7 +175,7 @@
   {
    "id": "6",
    "status": "active",
-   "displayOrder": 5,
+   "displayOrder": 4,
    "slug": "vaporeon-v",
    "name": "Vaporeon V",
    "code": "CS4aC · 139/132",
@@ -255,7 +217,7 @@
   {
    "id": "7",
    "status": "active",
-   "displayOrder": 6,
+   "displayOrder": 5,
    "slug": "flareon-v",
    "name": "Flareon V",
    "code": "CS4aC · 137/132",
@@ -297,7 +259,7 @@
   {
    "id": "8",
    "status": "active",
-   "displayOrder": 7,
+   "displayOrder": 6,
    "slug": "cshc-vmax",
    "name": "CSHC VMAX set",
    "code": "003 + 006 + 009",
@@ -363,7 +325,7 @@
   {
    "id": "9-single",
    "status": "active",
-   "displayOrder": 8,
+   "displayOrder": 7,
    "slug": "eevee-ex-245",
    "name": "Eevee ex",
    "code": "CSV9.5C · 245/208",
@@ -405,7 +367,7 @@
   {
    "id": "9-set",
    "status": "active",
-   "displayOrder": 9,
+   "displayOrder": 8,
    "slug": "eevee-set",
    "name": "Eevee ex SAR set",
    "code": "245/208 + 246/208",
@@ -459,7 +421,7 @@
   {
    "id": "10",
    "status": "active",
-   "displayOrder": 10,
+   "displayOrder": 9,
    "slug": "sylveon-ex",
    "name": "Sylveon ex",
    "code": "CSV9.5C · 233/208",
@@ -501,7 +463,7 @@
   {
    "id": "11",
    "status": "active",
-   "displayOrder": 11,
+   "displayOrder": 10,
    "slug": "vstar-set",
    "name": "Charizard & Mewtwo VSTAR",
    "code": "143/S-P + 144/S-P",
@@ -555,7 +517,7 @@
   {
    "id": "12",
    "status": "active",
-   "displayOrder": 12,
+   "displayOrder": 11,
    "slug": "umbreon-vmax",
    "name": "Umbreon VMAX",
    "code": "CS4aC · 173/132",
@@ -597,7 +559,7 @@
   {
    "id": "14",
    "status": "active",
-   "displayOrder": 13,
+   "displayOrder": 12,
    "slug": "suicune-v",
    "name": "Suicune V",
    "code": "CS5bC · 156/128",
@@ -639,7 +601,7 @@
   {
    "id": "15",
    "status": "active",
-   "displayOrder": 14,
+   "displayOrder": 13,
    "slug": "raikou-v",
    "name": "Raikou V",
    "code": "CS6aC · 156/131",
@@ -681,7 +643,7 @@
   {
    "id": "16",
    "status": "active",
-   "displayOrder": 15,
+   "displayOrder": 14,
    "slug": "entei-v",
    "name": "Entei V",
    "code": "CS6aC · 154/131",
@@ -723,7 +685,7 @@
   {
    "id": "17",
    "status": "active",
-   "displayOrder": 16,
+   "displayOrder": 15,
    "slug": "charizard-vstar-sar",
    "name": "Charizard VSTAR SAR",
    "code": "SWSH262 · Promo (EN)",
@@ -765,7 +727,7 @@
   {
    "id": "18",
    "status": "active",
-   "displayOrder": 17,
+   "displayOrder": 16,
    "slug": "mewtwo-vstar-sar",
    "name": "Mewtwo VSTAR SAR",
    "code": "s12a · 221/172 (JP)",
@@ -802,6 +764,41 @@
     "medianText": "$93.99 (Dec, headline)",
     "coverage": "Jun + Dec 2026 aggregator sales",
     "targetText": "≤ $98 provisional — $108.00 does not qualify"
+   }
+  },
+  {
+   "id": "3",
+   "status": "archived",
+   "displayOrder": null,
+   "slug": "pikachu-vw",
+   "name": "Pikachu VW ID.3",
+   "code": "066/S-P · Promo",
+   "group": "Special releases",
+   "background": "#eee3c6",
+   "archivedOn": "2026-12-29",
+   "archiveReason": "Removed at user request Dec 29, 2026",
+   "artwork": {
+    "note": "No artwork available in the source snapshot",
+    "v3Assets": [],
+    "trackerFiles": []
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:promo:066/S-P:vw-id3",
+      "quantity": 1,
+      "name": "Pikachu VW ID.3",
+      "language": "ja",
+      "set_code": "S-P",
+      "card_number": "066/S-P",
+      "rarity": "Promo",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Pikachu — 066/S-P VW ID.3 Promo",
+    "short": "Pikachu"
    }
   },
   {

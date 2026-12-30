@@ -26,11 +26,17 @@ function parseMuseSnapshot(html,baseline){
   const data=JSON.parse(matches[0][1]),keys=Object.keys(baseline.series);
   // Superset allowed: cards added after the Dec 28, 2026 baseline appear in the
   // legacy page too; legacy extraction reads the baseline series and ignores
-  // extras (the shared catalog path is what surfaces new cards).
-  requireMuse(data&&typeof data==='object'&&!Array.isArray(data)&&Object.keys(data).length>=keys.length&&keys.every(k=>Object.hasOwn(data,k)),'tracked series changed');
+  // extras (the shared catalog path is what surfaces new cards). Baseline
+  // series absent from the legacy page were removed/archived (e.g. Pikachu
+  // VW ID.3, Dec 29, 2026) and are dropped from the legacy release; require
+  // at least half the baseline series to guard against a truncated page.
+  requireMuse(data&&typeof data==='object'&&!Array.isArray(data),'tracked series changed');
+  const present=keys.filter(k=>Object.hasOwn(data,k));
+  requireMuse(present.length>=Math.ceil(keys.length/2),'tracked series changed');
   const out=JSON.parse(JSON.stringify(baseline));out.asOf=asOf;out.status='muse_source_reported';
+  for(const k of keys)if(!present.includes(k))delete out.series[k];
   const medianYears=new Set();
-  for(const k of keys){
+  for(const k of present){
     const row=data[k],result=out.series[k],prior=baseline.series[k],identity=MUSE_IDENTITIES[k];
     requireMuse(row&&Array.isArray(row.labels)&&row.labels.length===12&&row.labels.every((m,i)=>m===MUSE_MONTHS[i])&&Array.isArray(row.medians)&&row.medians.length===12,'monthly format changed');
     const marker='<div id="card-'+k+'" data-callgroup=',pos=html.indexOf(marker);
