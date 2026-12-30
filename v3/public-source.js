@@ -126,14 +126,14 @@ function parseSharedCatalog(catalog,market,baseline){
   out.asOf=asOf;out.status='shared_catalog_reported';out.series={};
   for(const entry of active){
     const row=market.series[entry.id],prior=baseline.series[entry.id];
-    requireMuse(row&&Array.isArray(row.asked)&&row.asked.length>=1&&row.asked.length<=2000,'invalid ask history');
+    requireMuse(row&&Array.isArray(row.asked)&&(row.asked.length>=1||!prior)&&row.asked.length<=2000,'invalid ask history');
     let prev='';
     const asked=row.asked.map(p=>{
       requireMuse(p&&isISODate(p.observed_on)&&p.observed_on>prev&&p.observed_on<=asOf&&isCents(p.reported_ask_cents),'invalid ask observation');
       prev=p.observed_on;
       return {observed_on:p.observed_on,reported_ask_cents:p.reported_ask_cents};
     });
-    requireMuse(row.currentAskCents===asked.at(-1).reported_ask_cents,'current ask inconsistent');
+    requireMuse(row.currentAskCents===(asked.at(-1)?.reported_ask_cents??null)&&(asked.length>0||row.listingUrl==null),'current ask inconsistent');
     requireMuse(Array.isArray(row.months)&&row.months.length>=1&&row.months.length<=240,'invalid monthly history');
     let prevPeriod='';
     const months=row.months.map(m=>{

@@ -1,2304 +1,2799 @@
 {
- "schemaVersion": 1,
- "catalogVersion": 4,
- "asOf": "2026-12-29",
- "checkedLabel": "Tue Dec 29, 2026",
- "basketCents": 220934,
- "series": {
-  "13": {
-   "asked": [
-    {
-     "observed_on": "2026-12-22",
-     "reported_ask_cents": 55831
+  "schemaVersion": 1,
+  "catalogVersion": 5,
+  "asOf": "2026-12-29",
+  "checkedLabel": "Tue Dec 29, 2026",
+  "basketCents": 220934,
+  "series": {
+    "13": {
+      "asked": [
+        {
+          "observed_on": "2026-12-22",
+          "reported_ask_cents": 55831
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 55705
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": 64999
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 61581
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 58501
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 57888
+        }
+      ],
+      "currentAskCents": 55705,
+      "listingUrl": "https://www.ebay.com/itm/860270305357"
     },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 55705
+    "1": {
+      "asked": [
+        {
+          "observed_on": "2026-10-22",
+          "reported_ask_cents": 8800
+        },
+        {
+          "observed_on": "2026-10-24",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-10-25",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-10-26",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-10-27",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-10-28",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-10-29",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-10-30",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-10-31",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-11-01",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-11-02",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-11-03",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-11-04",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-11-05",
+          "reported_ask_cents": 7689
+        },
+        {
+          "observed_on": "2026-11-06",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-11-09",
+          "reported_ask_cents": 7451
+        },
+        {
+          "observed_on": "2026-11-16",
+          "reported_ask_cents": 6995
+        },
+        {
+          "observed_on": "2026-11-23",
+          "reported_ask_cents": 6995
+        },
+        {
+          "observed_on": "2026-11-30",
+          "reported_ask_cents": 6995
+        },
+        {
+          "observed_on": "2026-12-07",
+          "reported_ask_cents": 6995
+        },
+        {
+          "observed_on": "2026-12-14",
+          "reported_ask_cents": 6639
+        },
+        {
+          "observed_on": "2026-12-21",
+          "reported_ask_cents": 6995
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 7459
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": 8029
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": 8250
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": 8184
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 6500
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 7897
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 7199
+        }
+      ],
+      "currentAskCents": 7459,
+      "listingUrl": "https://www.ebay.com/itm/287773896606"
+    },
+    "2": {
+      "asked": [
+        {
+          "observed_on": "2026-10-22",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-10-24",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-10-25",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-10-26",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-10-27",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-10-28",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-10-29",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-10-30",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-10-31",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-11-01",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-11-02",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-11-03",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-11-04",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-11-05",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-11-06",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-11-09",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-11-16",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-11-23",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-11-30",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-12-07",
+          "reported_ask_cents": 11799
+        },
+        {
+          "observed_on": "2026-12-14",
+          "reported_ask_cents": 10479
+        },
+        {
+          "observed_on": "2026-12-21",
+          "reported_ask_cents": 11609
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 11609
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": 12900
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": 15514
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": 12800
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": 14154
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": 16127
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 15069
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 12699
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 12231
+        }
+      ],
+      "currentAskCents": 11609,
+      "listingUrl": "https://www.ebay.com/itm/397222608955"
+    },
+    "5": {
+      "asked": [
+        {
+          "observed_on": "2026-10-22",
+          "reported_ask_cents": 5216
+        },
+        {
+          "observed_on": "2026-10-24",
+          "reported_ask_cents": 5216
+        },
+        {
+          "observed_on": "2026-10-25",
+          "reported_ask_cents": 5216
+        },
+        {
+          "observed_on": "2026-10-26",
+          "reported_ask_cents": 5216
+        },
+        {
+          "observed_on": "2026-10-27",
+          "reported_ask_cents": 5216
+        },
+        {
+          "observed_on": "2026-10-28",
+          "reported_ask_cents": 4955
+        },
+        {
+          "observed_on": "2026-10-29",
+          "reported_ask_cents": 4955
+        },
+        {
+          "observed_on": "2026-10-30",
+          "reported_ask_cents": 4981
+        },
+        {
+          "observed_on": "2026-10-31",
+          "reported_ask_cents": 4981
+        },
+        {
+          "observed_on": "2026-11-01",
+          "reported_ask_cents": 4981
+        },
+        {
+          "observed_on": "2026-11-02",
+          "reported_ask_cents": 4981
+        },
+        {
+          "observed_on": "2026-11-03",
+          "reported_ask_cents": 4981
+        },
+        {
+          "observed_on": "2026-11-04",
+          "reported_ask_cents": 5188
+        },
+        {
+          "observed_on": "2026-11-05",
+          "reported_ask_cents": 5216
+        },
+        {
+          "observed_on": "2026-11-06",
+          "reported_ask_cents": 5216
+        },
+        {
+          "observed_on": "2026-11-09",
+          "reported_ask_cents": 5216
+        },
+        {
+          "observed_on": "2026-11-16",
+          "reported_ask_cents": 5216
+        },
+        {
+          "observed_on": "2026-11-23",
+          "reported_ask_cents": 5216
+        },
+        {
+          "observed_on": "2026-11-30",
+          "reported_ask_cents": 5143
+        },
+        {
+          "observed_on": "2026-12-07",
+          "reported_ask_cents": 5143
+        },
+        {
+          "observed_on": "2026-12-14",
+          "reported_ask_cents": 5143
+        },
+        {
+          "observed_on": "2026-12-21",
+          "reported_ask_cents": 5163
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 5215
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": 3477
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": 2975
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": 2800
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": 3450
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": 6127
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": 6833
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": 4999
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": 5563
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 5365
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 5527
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 4949
+        }
+      ],
+      "currentAskCents": 5215,
+      "listingUrl": "https://www.ebay.com/itm/820519872750"
+    },
+    "6": {
+      "asked": [
+        {
+          "observed_on": "2026-10-22",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-10-24",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-10-25",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-10-26",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-10-27",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-10-28",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-10-29",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-10-30",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-10-31",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-11-01",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-11-02",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-11-03",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-11-04",
+          "reported_ask_cents": 4922
+        },
+        {
+          "observed_on": "2026-11-05",
+          "reported_ask_cents": 4830
+        },
+        {
+          "observed_on": "2026-11-06",
+          "reported_ask_cents": 4830
+        },
+        {
+          "observed_on": "2026-11-09",
+          "reported_ask_cents": 4830
+        },
+        {
+          "observed_on": "2026-11-16",
+          "reported_ask_cents": 4830
+        },
+        {
+          "observed_on": "2026-11-23",
+          "reported_ask_cents": 5034
+        },
+        {
+          "observed_on": "2026-11-30",
+          "reported_ask_cents": 5034
+        },
+        {
+          "observed_on": "2026-12-07",
+          "reported_ask_cents": 4791
+        },
+        {
+          "observed_on": "2026-12-14",
+          "reported_ask_cents": 4791
+        },
+        {
+          "observed_on": "2026-12-21",
+          "reported_ask_cents": 4499
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 4956
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": 5000
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": 6699
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": 5599
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": 4500
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 5594
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 5422
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 5035
+        }
+      ],
+      "currentAskCents": 4956,
+      "listingUrl": "https://www.ebay.com/itm/206795748078"
+    },
+    "7": {
+      "asked": [
+        {
+          "observed_on": "2026-10-22",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-10-24",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-10-25",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-10-26",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-10-27",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-10-28",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-10-29",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-10-30",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-10-31",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-11-01",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-11-02",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-11-03",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-11-04",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-11-05",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-11-06",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-11-09",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-11-16",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-11-23",
+          "reported_ask_cents": 4498
+        },
+        {
+          "observed_on": "2026-11-30",
+          "reported_ask_cents": 4288
+        },
+        {
+          "observed_on": "2026-12-07",
+          "reported_ask_cents": 4288
+        },
+        {
+          "observed_on": "2026-12-14",
+          "reported_ask_cents": 4288
+        },
+        {
+          "observed_on": "2026-12-21",
+          "reported_ask_cents": 4288
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 4349
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": 2888
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": 4439
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": 3900
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": 5100
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": 5170
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 5241
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 5006
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 4579
+        }
+      ],
+      "currentAskCents": 4349,
+      "listingUrl": "https://www.ebay.com/itm/820524039693"
+    },
+    "8": {
+      "asked": [
+        {
+          "observed_on": "2026-10-22",
+          "reported_ask_cents": 6990
+        },
+        {
+          "observed_on": "2026-10-24",
+          "reported_ask_cents": 6990
+        },
+        {
+          "observed_on": "2026-10-25",
+          "reported_ask_cents": 6990
+        },
+        {
+          "observed_on": "2026-10-26",
+          "reported_ask_cents": 6990
+        },
+        {
+          "observed_on": "2026-10-27",
+          "reported_ask_cents": 6990
+        },
+        {
+          "observed_on": "2026-10-28",
+          "reported_ask_cents": 6219
+        },
+        {
+          "observed_on": "2026-10-29",
+          "reported_ask_cents": 6215
+        },
+        {
+          "observed_on": "2026-10-30",
+          "reported_ask_cents": 6228
+        },
+        {
+          "observed_on": "2026-10-31",
+          "reported_ask_cents": 6269
+        },
+        {
+          "observed_on": "2026-11-01",
+          "reported_ask_cents": 6172
+        },
+        {
+          "observed_on": "2026-11-02",
+          "reported_ask_cents": 6182
+        },
+        {
+          "observed_on": "2026-11-03",
+          "reported_ask_cents": 6185
+        },
+        {
+          "observed_on": "2026-11-04",
+          "reported_ask_cents": 6170
+        },
+        {
+          "observed_on": "2026-11-05",
+          "reported_ask_cents": 6110
+        },
+        {
+          "observed_on": "2026-11-06",
+          "reported_ask_cents": 6121
+        },
+        {
+          "observed_on": "2026-11-09",
+          "reported_ask_cents": 6053
+        },
+        {
+          "observed_on": "2026-11-16",
+          "reported_ask_cents": 5886
+        },
+        {
+          "observed_on": "2026-11-23",
+          "reported_ask_cents": 5676
+        },
+        {
+          "observed_on": "2026-11-30",
+          "reported_ask_cents": 5676
+        },
+        {
+          "observed_on": "2026-12-07",
+          "reported_ask_cents": 5676
+        },
+        {
+          "observed_on": "2026-12-14",
+          "reported_ask_cents": 5676
+        },
+        {
+          "observed_on": "2026-12-21",
+          "reported_ask_cents": 5163
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 5163
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": 6990
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 6990
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 6679
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 6499
+        }
+      ],
+      "currentAskCents": 5163,
+      "listingUrl": "https://www.ebay.com/itm/227288665529"
+    },
+    "9-single": {
+      "asked": [
+        {
+          "observed_on": "2026-10-22",
+          "reported_ask_cents": 2000
+        },
+        {
+          "observed_on": "2026-10-24",
+          "reported_ask_cents": 2000
+        },
+        {
+          "observed_on": "2026-10-25",
+          "reported_ask_cents": 2000
+        },
+        {
+          "observed_on": "2026-10-26",
+          "reported_ask_cents": 1410
+        },
+        {
+          "observed_on": "2026-10-27",
+          "reported_ask_cents": 2608
+        },
+        {
+          "observed_on": "2026-10-28",
+          "reported_ask_cents": 2058
+        },
+        {
+          "observed_on": "2026-10-29",
+          "reported_ask_cents": 2058
+        },
+        {
+          "observed_on": "2026-10-30",
+          "reported_ask_cents": 2058
+        },
+        {
+          "observed_on": "2026-10-31",
+          "reported_ask_cents": 2058
+        },
+        {
+          "observed_on": "2026-11-01",
+          "reported_ask_cents": 2058
+        },
+        {
+          "observed_on": "2026-11-02",
+          "reported_ask_cents": 1410
+        },
+        {
+          "observed_on": "2026-11-03",
+          "reported_ask_cents": 1410
+        },
+        {
+          "observed_on": "2026-11-04",
+          "reported_ask_cents": 1299
+        },
+        {
+          "observed_on": "2026-11-05",
+          "reported_ask_cents": 2058
+        },
+        {
+          "observed_on": "2026-11-06",
+          "reported_ask_cents": 1299
+        },
+        {
+          "observed_on": "2026-11-09",
+          "reported_ask_cents": 1399
+        },
+        {
+          "observed_on": "2026-11-16",
+          "reported_ask_cents": 1499
+        },
+        {
+          "observed_on": "2026-11-23",
+          "reported_ask_cents": 2023
+        },
+        {
+          "observed_on": "2026-11-30",
+          "reported_ask_cents": 2023
+        },
+        {
+          "observed_on": "2026-12-07",
+          "reported_ask_cents": 1851
+        },
+        {
+          "observed_on": "2026-12-14",
+          "reported_ask_cents": 1933
+        },
+        {
+          "observed_on": "2026-12-21",
+          "reported_ask_cents": 1933
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 1500
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 1999
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 1868
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 2099
+        }
+      ],
+      "currentAskCents": 1500,
+      "listingUrl": "https://www.ebay.com/itm/860269911924"
+    },
+    "9-set": {
+      "asked": [
+        {
+          "observed_on": "2026-10-24",
+          "reported_ask_cents": 4390
+        },
+        {
+          "observed_on": "2026-10-25",
+          "reported_ask_cents": 4390
+        },
+        {
+          "observed_on": "2026-10-26",
+          "reported_ask_cents": 4251
+        },
+        {
+          "observed_on": "2026-10-27",
+          "reported_ask_cents": 4251
+        },
+        {
+          "observed_on": "2026-10-28",
+          "reported_ask_cents": 4251
+        },
+        {
+          "observed_on": "2026-10-29",
+          "reported_ask_cents": 4251
+        },
+        {
+          "observed_on": "2026-10-30",
+          "reported_ask_cents": 4251
+        },
+        {
+          "observed_on": "2026-10-31",
+          "reported_ask_cents": 4251
+        },
+        {
+          "observed_on": "2026-11-01",
+          "reported_ask_cents": 4390
+        },
+        {
+          "observed_on": "2026-11-02",
+          "reported_ask_cents": 4390
+        },
+        {
+          "observed_on": "2026-11-03",
+          "reported_ask_cents": 4390
+        },
+        {
+          "observed_on": "2026-11-04",
+          "reported_ask_cents": 4390
+        },
+        {
+          "observed_on": "2026-11-05",
+          "reported_ask_cents": 4390
+        },
+        {
+          "observed_on": "2026-11-06",
+          "reported_ask_cents": 4390
+        },
+        {
+          "observed_on": "2026-11-09",
+          "reported_ask_cents": 4140
+        },
+        {
+          "observed_on": "2026-11-16",
+          "reported_ask_cents": 4140
+        },
+        {
+          "observed_on": "2026-11-23",
+          "reported_ask_cents": 3398
+        },
+        {
+          "observed_on": "2026-11-30",
+          "reported_ask_cents": 3398
+        },
+        {
+          "observed_on": "2026-12-07",
+          "reported_ask_cents": 3398
+        },
+        {
+          "observed_on": "2026-12-14",
+          "reported_ask_cents": 3398
+        },
+        {
+          "observed_on": "2026-12-21",
+          "reported_ask_cents": 3398
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 3398
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 3050
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 2756
+        }
+      ],
+      "currentAskCents": 3398,
+      "listingUrl": "https://www.ebay.com/itm/168877532472"
+    },
+    "10": {
+      "asked": [
+        {
+          "observed_on": "2026-10-22",
+          "reported_ask_cents": 4949
+        },
+        {
+          "observed_on": "2026-10-24",
+          "reported_ask_cents": 4651
+        },
+        {
+          "observed_on": "2026-10-25",
+          "reported_ask_cents": 4651
+        },
+        {
+          "observed_on": "2026-10-26",
+          "reported_ask_cents": 4651
+        },
+        {
+          "observed_on": "2026-10-27",
+          "reported_ask_cents": 4651
+        },
+        {
+          "observed_on": "2026-10-28",
+          "reported_ask_cents": 4568
+        },
+        {
+          "observed_on": "2026-10-29",
+          "reported_ask_cents": 4568
+        },
+        {
+          "observed_on": "2026-10-30",
+          "reported_ask_cents": 4651
+        },
+        {
+          "observed_on": "2026-10-31",
+          "reported_ask_cents": 4651
+        },
+        {
+          "observed_on": "2026-11-01",
+          "reported_ask_cents": 4651
+        },
+        {
+          "observed_on": "2026-11-02",
+          "reported_ask_cents": 4651
+        },
+        {
+          "observed_on": "2026-11-03",
+          "reported_ask_cents": 4275
+        },
+        {
+          "observed_on": "2026-11-04",
+          "reported_ask_cents": 4599
+        },
+        {
+          "observed_on": "2026-11-05",
+          "reported_ask_cents": 4599
+        },
+        {
+          "observed_on": "2026-11-06",
+          "reported_ask_cents": 4599
+        },
+        {
+          "observed_on": "2026-11-09",
+          "reported_ask_cents": 4599
+        },
+        {
+          "observed_on": "2026-11-16",
+          "reported_ask_cents": 4599
+        },
+        {
+          "observed_on": "2026-11-23",
+          "reported_ask_cents": 3549
+        },
+        {
+          "observed_on": "2026-11-30",
+          "reported_ask_cents": 3799
+        },
+        {
+          "observed_on": "2026-12-07",
+          "reported_ask_cents": 3949
+        },
+        {
+          "observed_on": "2026-12-14",
+          "reported_ask_cents": 3899
+        },
+        {
+          "observed_on": "2026-12-21",
+          "reported_ask_cents": 3888
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 3899
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 4651
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 4494
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 4541
+        }
+      ],
+      "currentAskCents": 3899,
+      "listingUrl": "https://www.ebay.com/itm/840220605414"
+    },
+    "11": {
+      "asked": [
+        {
+          "observed_on": "2026-10-22",
+          "reported_ask_cents": 16500
+        },
+        {
+          "observed_on": "2026-10-24",
+          "reported_ask_cents": 16500
+        },
+        {
+          "observed_on": "2026-10-25",
+          "reported_ask_cents": 16500
+        },
+        {
+          "observed_on": "2026-10-26",
+          "reported_ask_cents": 16500
+        },
+        {
+          "observed_on": "2026-10-27",
+          "reported_ask_cents": 16500
+        },
+        {
+          "observed_on": "2026-10-28",
+          "reported_ask_cents": 16500
+        },
+        {
+          "observed_on": "2026-10-29",
+          "reported_ask_cents": 17299
+        },
+        {
+          "observed_on": "2026-10-30",
+          "reported_ask_cents": 17299
+        },
+        {
+          "observed_on": "2026-10-31",
+          "reported_ask_cents": 17299
+        },
+        {
+          "observed_on": "2026-11-01",
+          "reported_ask_cents": 17299
+        },
+        {
+          "observed_on": "2026-11-02",
+          "reported_ask_cents": 17299
+        },
+        {
+          "observed_on": "2026-11-03",
+          "reported_ask_cents": 9835
+        },
+        {
+          "observed_on": "2026-11-04",
+          "reported_ask_cents": 9835
+        },
+        {
+          "observed_on": "2026-11-05",
+          "reported_ask_cents": 9835
+        },
+        {
+          "observed_on": "2026-11-06",
+          "reported_ask_cents": 9835
+        },
+        {
+          "observed_on": "2026-11-09",
+          "reported_ask_cents": 9835
+        },
+        {
+          "observed_on": "2026-11-16",
+          "reported_ask_cents": 9835
+        },
+        {
+          "observed_on": "2026-11-23",
+          "reported_ask_cents": 17169
+        },
+        {
+          "observed_on": "2026-11-30",
+          "reported_ask_cents": 17069
+        },
+        {
+          "observed_on": "2026-12-07",
+          "reported_ask_cents": 17069
+        },
+        {
+          "observed_on": "2026-12-14",
+          "reported_ask_cents": 15922
+        },
+        {
+          "observed_on": "2026-12-21",
+          "reported_ask_cents": 15922
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 15922
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": 11066
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": 14869
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": 11355
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": 17400
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": 16500
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 18273
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 17352
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 17069
+        }
+      ],
+      "currentAskCents": 15922,
+      "listingUrl": "https://www.ebay.com/itm/376799777922"
+    },
+    "12": {
+      "asked": [
+        {
+          "observed_on": "2026-11-11",
+          "reported_ask_cents": 75796
+        },
+        {
+          "observed_on": "2026-11-16",
+          "reported_ask_cents": 75796
+        },
+        {
+          "observed_on": "2026-11-23",
+          "reported_ask_cents": 73998
+        },
+        {
+          "observed_on": "2026-11-30",
+          "reported_ask_cents": 71999
+        },
+        {
+          "observed_on": "2026-12-07",
+          "reported_ask_cents": 71999
+        },
+        {
+          "observed_on": "2026-12-14",
+          "reported_ask_cents": 74888
+        },
+        {
+          "observed_on": "2026-12-21",
+          "reported_ask_cents": 75799
+        },
+        {
+          "observed_on": "2026-12-28",
+          "reported_ask_cents": 74988
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": 59000
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": 81999
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 68333
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 85975
+        }
+      ],
+      "currentAskCents": 74988,
+      "listingUrl": "https://www.ebay.com/itm/376678032929"
+    },
+    "14": {
+      "asked": [
+        {
+          "observed_on": "2026-12-29",
+          "reported_ask_cents": 3796
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": 2200
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": 1979
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": 1250
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": 2262
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": 2011
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": 2166
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": 1500
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": 3473
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 3439
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 2800
+        }
+      ],
+      "currentAskCents": 3796,
+      "listingUrl": "https://www.ebay.com/itm/357660930894"
+    },
+    "15": {
+      "asked": [
+        {
+          "observed_on": "2026-12-29",
+          "reported_ask_cents": 2877
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": 2000
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": 1875
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": 1591
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": 2290
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": 2643
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": 1850
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 2301
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": 2500
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 1617
+        }
+      ],
+      "currentAskCents": 2877,
+      "listingUrl": "https://www.ebay.com/itm/840050220714"
+    },
+    "16": {
+      "asked": [
+        {
+          "observed_on": "2026-12-29",
+          "reported_ask_cents": 2799
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": 1800
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": 2101
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": 1894
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": 2631
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": 1999
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": 2100
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": 3552
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": 3002
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 1999
+        }
+      ],
+      "currentAskCents": 2799,
+      "listingUrl": "https://www.ebay.com/itm/287745915729"
+    },
+    "17": {
+      "asked": [
+        {
+          "observed_on": "2026-12-29",
+          "reported_ask_cents": 6499
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 6489
+        }
+      ],
+      "currentAskCents": 6499,
+      "listingUrl": "https://www.ebay.com/p/22057056050"
+    },
+    "18": {
+      "asked": [
+        {
+          "observed_on": "2026-12-29",
+          "reported_ask_cents": 10800
+        }
+      ],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": 13118
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": 9399
+        }
+      ],
+      "currentAskCents": 10800,
+      "listingUrl": "https://www.ebay.com/itm/287775708463"
+    },
+    "19": {
+      "asked": [],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": null
+        }
+      ],
+      "currentAskCents": null,
+      "listingUrl": null
+    },
+    "20": {
+      "asked": [],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": null
+        }
+      ],
+      "currentAskCents": null,
+      "listingUrl": null
+    },
+    "21": {
+      "asked": [],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": null
+        }
+      ],
+      "currentAskCents": null,
+      "listingUrl": null
+    },
+    "22": {
+      "asked": [],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": null
+        }
+      ],
+      "currentAskCents": null,
+      "listingUrl": null
+    },
+    "23": {
+      "asked": [],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": null
+        }
+      ],
+      "currentAskCents": null,
+      "listingUrl": null
+    },
+    "24": {
+      "asked": [],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": null
+        }
+      ],
+      "currentAskCents": null,
+      "listingUrl": null
+    },
+    "25": {
+      "asked": [],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": null
+        }
+      ],
+      "currentAskCents": null,
+      "listingUrl": null
+    },
+    "26": {
+      "asked": [],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": null
+        }
+      ],
+      "currentAskCents": null,
+      "listingUrl": null
+    },
+    "27": {
+      "asked": [],
+      "months": [
+        {
+          "period": "2026-01",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-02",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-03",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-04",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-05",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-06",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-07",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-08",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-09",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-10",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-11",
+          "reported_median_cents": null
+        },
+        {
+          "period": "2026-12",
+          "reported_median_cents": null
+        }
+      ],
+      "currentAskCents": null,
+      "listingUrl": null
     }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 64999
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 61581
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 58501
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 57888
-    }
-   ],
-   "currentAskCents": 55705,
-   "listingUrl": "https://www.ebay.com/itm/860270305357"
   },
-  "1": {
-   "asked": [
+  "anniversaryPairs": [
     {
-     "observed_on": "2026-10-22",
-     "reported_ask_cents": 8800
+      "name": "Articuno — Illustration Rare",
+      "sourceDate": "2026-12-29",
+      "mapping": "EN 132/128 → CN 107/103",
+      "languages": [
+        {
+          "language": "en",
+          "card_number_source": "132/128",
+          "ask_cents": 299,
+          "market_cents": 349
+        },
+        {
+          "language": "zh-CN",
+          "card_number_source": "107/103",
+          "ask_cents": 239,
+          "market_cents": 187
+        }
+      ]
     },
     {
-     "observed_on": "2026-10-24",
-     "reported_ask_cents": 7451
+      "name": "Pikachu ex — Pika-Pika Parade SIR",
+      "sourceDate": "2026-12-29",
+      "mapping": "EN 149/128 → CN 126/103",
+      "languages": [
+        {
+          "language": "en",
+          "card_number_source": "149/128",
+          "ask_cents": 3202,
+          "market_cents": 3500
+        },
+        {
+          "language": "zh-CN",
+          "card_number_source": "126/103",
+          "ask_cents": 1949,
+          "market_cents": 938
+        }
+      ]
     },
     {
-     "observed_on": "2026-10-25",
-     "reported_ask_cents": 7451
+      "name": "Pikachu ex — Zip-Zap Frenzy SIR",
+      "sourceDate": "2026-12-29",
+      "mapping": "EN 150/128 → CN 127/103",
+      "languages": [
+        {
+          "language": "en",
+          "card_number_source": "150/128",
+          "ask_cents": 3705,
+          "market_cents": 3805
+        },
+        {
+          "language": "zh-CN",
+          "card_number_source": "127/103",
+          "ask_cents": 1949,
+          "market_cents": 1075
+        }
+      ]
     },
     {
-     "observed_on": "2026-10-26",
-     "reported_ask_cents": 7451
+      "name": "Sylveon ex SIR",
+      "sourceDate": "2026-12-29",
+      "mapping": "EN 153/128 → CN 130/103",
+      "languages": [
+        {
+          "language": "en",
+          "card_number_source": "153/128",
+          "ask_cents": 3127,
+          "market_cents": 3003
+        },
+        {
+          "language": "zh-CN",
+          "card_number_source": "130/103",
+          "ask_cents": 1749,
+          "market_cents": 888
+        }
+      ]
     },
     {
-     "observed_on": "2026-10-27",
-     "reported_ask_cents": 7451
+      "name": "Gengar ex SIR",
+      "sourceDate": "2026-12-29",
+      "mapping": "EN 154/128 → CN 131/103",
+      "languages": [
+        {
+          "language": "en",
+          "card_number_source": "154/128",
+          "ask_cents": 4602,
+          "market_cents": 5042
+        },
+        {
+          "language": "zh-CN",
+          "card_number_source": "131/103",
+          "ask_cents": 1599,
+          "market_cents": 1019
+        }
+      ]
     },
     {
-     "observed_on": "2026-10-28",
-     "reported_ask_cents": 7451
-    },
-    {
-     "observed_on": "2026-10-29",
-     "reported_ask_cents": 7451
-    },
-    {
-     "observed_on": "2026-10-30",
-     "reported_ask_cents": 7451
-    },
-    {
-     "observed_on": "2026-10-31",
-     "reported_ask_cents": 7451
-    },
-    {
-     "observed_on": "2026-11-01",
-     "reported_ask_cents": 7451
-    },
-    {
-     "observed_on": "2026-11-02",
-     "reported_ask_cents": 7451
-    },
-    {
-     "observed_on": "2026-11-03",
-     "reported_ask_cents": 7451
-    },
-    {
-     "observed_on": "2026-11-04",
-     "reported_ask_cents": 7451
-    },
-    {
-     "observed_on": "2026-11-05",
-     "reported_ask_cents": 7689
-    },
-    {
-     "observed_on": "2026-11-06",
-     "reported_ask_cents": 7451
-    },
-    {
-     "observed_on": "2026-11-09",
-     "reported_ask_cents": 7451
-    },
-    {
-     "observed_on": "2026-11-16",
-     "reported_ask_cents": 6995
-    },
-    {
-     "observed_on": "2026-11-23",
-     "reported_ask_cents": 6995
-    },
-    {
-     "observed_on": "2026-11-30",
-     "reported_ask_cents": 6995
-    },
-    {
-     "observed_on": "2026-12-07",
-     "reported_ask_cents": 6995
-    },
-    {
-     "observed_on": "2026-12-14",
-     "reported_ask_cents": 6639
-    },
-    {
-     "observed_on": "2026-12-21",
-     "reported_ask_cents": 6995
-    },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 7459
+      "name": "Dark Tyranitar — Classic Collection",
+      "sourceDate": "2026-12-29",
+      "mapping": "EN 19/109 (Classic) → CN 144/103",
+      "languages": [
+        {
+          "language": "en",
+          "card_number_source": "19/109 (Classic)",
+          "ask_cents": 697,
+          "market_cents": 899
+        },
+        {
+          "language": "zh-CN",
+          "card_number_source": "144/103",
+          "ask_cents": 607,
+          "market_cents": 380
+        }
+      ]
     }
-   ],
-   "months": [
+  ],
+  "sellerGroupings": [
     {
-     "period": "2026-01",
-     "reported_median_cents": null
+      "id": "b30cn-3",
+      "language": "zh-CN",
+      "sourceDate": "2026-12-28",
+      "sellerCount": 3,
+      "totalCents": 8342,
+      "sellers": [
+        {
+          "name": "cangkacards",
+          "subtotalCents": 7496,
+          "items": [
+            {
+              "name": "Pikachu ex — Pika-Pika Parade SIR",
+              "cents": 1949
+            },
+            {
+              "name": "Pikachu ex — Zip-Zap Frenzy SIR",
+              "cents": 1949
+            },
+            {
+              "name": "Sylveon ex SIR",
+              "cents": 1749
+            },
+            {
+              "name": "Gengar ex SIR",
+              "cents": 1849
+            }
+          ]
+        },
+        {
+          "name": "dpconstruction",
+          "subtotalCents": 239,
+          "items": [
+            {
+              "name": "Articuno — Illustration Rare",
+              "cents": 239
+            }
+          ]
+        },
+        {
+          "name": "brdo-2377",
+          "subtotalCents": 607,
+          "items": [
+            {
+              "name": "Dark Tyranitar — Classic Collection",
+              "cents": 607
+            }
+          ]
+        }
+      ]
     },
     {
-     "period": "2026-02",
-     "reported_median_cents": null
+      "id": "b30cn-4",
+      "language": "zh-CN",
+      "sourceDate": "2026-12-28",
+      "sellerCount": 4,
+      "totalCents": 8242,
+      "sellers": [
+        {
+          "name": "cacardbot",
+          "subtotalCents": 5797,
+          "items": [
+            {
+              "name": "Pikachu ex — Pika-Pika Parade SIR",
+              "cents": 1999
+            },
+            {
+              "name": "Pikachu ex — Zip-Zap Frenzy SIR",
+              "cents": 1999
+            },
+            {
+              "name": "Sylveon ex SIR",
+              "cents": 1799
+            }
+          ]
+        },
+        {
+          "name": "dpconstruction",
+          "subtotalCents": 239,
+          "items": [
+            {
+              "name": "Articuno — Illustration Rare",
+              "cents": 239
+            }
+          ]
+        },
+        {
+          "name": "fuzhoufengningjie-0",
+          "subtotalCents": 1599,
+          "items": [
+            {
+              "name": "Gengar ex SIR",
+              "cents": 1599
+            }
+          ]
+        },
+        {
+          "name": "brdo-2377",
+          "subtotalCents": 607,
+          "items": [
+            {
+              "name": "Dark Tyranitar — Classic Collection",
+              "cents": 607
+            }
+          ]
+        }
+      ]
     },
     {
-     "period": "2026-03",
-     "reported_median_cents": null
+      "id": "b30cn-5",
+      "language": "zh-CN",
+      "sourceDate": "2026-12-28",
+      "sellerCount": 5,
+      "totalCents": 8231,
+      "sellers": [
+        {
+          "name": "cacardbot",
+          "subtotalCents": 3798,
+          "items": [
+            {
+              "name": "Pikachu ex — Zip-Zap Frenzy SIR",
+              "cents": 1999
+            },
+            {
+              "name": "Sylveon ex SIR",
+              "cents": 1799
+            }
+          ]
+        },
+        {
+          "name": "dpconstruction",
+          "subtotalCents": 239,
+          "items": [
+            {
+              "name": "Articuno — Illustration Rare",
+              "cents": 239
+            }
+          ]
+        },
+        {
+          "name": "deckndicehaven",
+          "subtotalCents": 1988,
+          "items": [
+            {
+              "name": "Pikachu ex — Pika-Pika Parade SIR",
+              "cents": 1988
+            }
+          ]
+        },
+        {
+          "name": "fuzhoufengningjie-0",
+          "subtotalCents": 1599,
+          "items": [
+            {
+              "name": "Gengar ex SIR",
+              "cents": 1599
+            }
+          ]
+        },
+        {
+          "name": "brdo-2377",
+          "subtotalCents": 607,
+          "items": [
+            {
+              "name": "Dark Tyranitar — Classic Collection",
+              "cents": 607
+            }
+          ]
+        }
+      ]
     },
     {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": 8029
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": 8250
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 8184
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 6500
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 7897
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 7199
+      "id": "b30en-6",
+      "language": "en",
+      "sourceDate": "2026-12-28",
+      "sellerCount": 6,
+      "totalCents": 15632,
+      "sellers": [
+        {
+          "name": "empyre_sh",
+          "subtotalCents": 299,
+          "items": [
+            {
+              "name": "Articuno — Illustration Rare",
+              "cents": 299
+            }
+          ]
+        },
+        {
+          "name": "keboo3501",
+          "subtotalCents": 3202,
+          "items": [
+            {
+              "name": "Pikachu ex — Pika-Pika Parade SIR",
+              "cents": 3202
+            }
+          ]
+        },
+        {
+          "name": "jux33",
+          "subtotalCents": 3705,
+          "items": [
+            {
+              "name": "Pikachu ex — Zip-Zap Frenzy SIR",
+              "cents": 3705
+            }
+          ]
+        },
+        {
+          "name": "josircollectibles",
+          "subtotalCents": 3127,
+          "items": [
+            {
+              "name": "Sylveon ex SIR",
+              "cents": 3127
+            }
+          ]
+        },
+        {
+          "name": "rnicybr_61",
+          "subtotalCents": 4602,
+          "items": [
+            {
+              "name": "Gengar ex SIR",
+              "cents": 4602
+            }
+          ]
+        },
+        {
+          "name": "bussinorbustintradingcardlounge",
+          "subtotalCents": 697,
+          "items": [
+            {
+              "name": "Dark Tyranitar — Classic Collection",
+              "cents": 697
+            }
+          ]
+        }
+      ]
     }
-   ],
-   "currentAskCents": 7459,
-   "listingUrl": "https://www.ebay.com/itm/287773896606"
-  },
-  "2": {
-   "asked": [
-    {
-     "observed_on": "2026-10-22",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-10-24",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-10-25",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-10-26",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-10-27",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-10-28",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-10-29",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-10-30",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-10-31",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-11-01",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-11-02",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-11-03",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-11-04",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-11-05",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-11-06",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-11-09",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-11-16",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-11-23",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-11-30",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-12-07",
-     "reported_ask_cents": 11799
-    },
-    {
-     "observed_on": "2026-12-14",
-     "reported_ask_cents": 10479
-    },
-    {
-     "observed_on": "2026-12-21",
-     "reported_ask_cents": 11609
-    },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 11609
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": 12900
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": 15514
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": 12800
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": 14154
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 16127
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 15069
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 12699
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 12231
-    }
-   ],
-   "currentAskCents": 11609,
-   "listingUrl": "https://www.ebay.com/itm/397222608955"
-  },
-  "5": {
-   "asked": [
-    {
-     "observed_on": "2026-10-22",
-     "reported_ask_cents": 5216
-    },
-    {
-     "observed_on": "2026-10-24",
-     "reported_ask_cents": 5216
-    },
-    {
-     "observed_on": "2026-10-25",
-     "reported_ask_cents": 5216
-    },
-    {
-     "observed_on": "2026-10-26",
-     "reported_ask_cents": 5216
-    },
-    {
-     "observed_on": "2026-10-27",
-     "reported_ask_cents": 5216
-    },
-    {
-     "observed_on": "2026-10-28",
-     "reported_ask_cents": 4955
-    },
-    {
-     "observed_on": "2026-10-29",
-     "reported_ask_cents": 4955
-    },
-    {
-     "observed_on": "2026-10-30",
-     "reported_ask_cents": 4981
-    },
-    {
-     "observed_on": "2026-10-31",
-     "reported_ask_cents": 4981
-    },
-    {
-     "observed_on": "2026-11-01",
-     "reported_ask_cents": 4981
-    },
-    {
-     "observed_on": "2026-11-02",
-     "reported_ask_cents": 4981
-    },
-    {
-     "observed_on": "2026-11-03",
-     "reported_ask_cents": 4981
-    },
-    {
-     "observed_on": "2026-11-04",
-     "reported_ask_cents": 5188
-    },
-    {
-     "observed_on": "2026-11-05",
-     "reported_ask_cents": 5216
-    },
-    {
-     "observed_on": "2026-11-06",
-     "reported_ask_cents": 5216
-    },
-    {
-     "observed_on": "2026-11-09",
-     "reported_ask_cents": 5216
-    },
-    {
-     "observed_on": "2026-11-16",
-     "reported_ask_cents": 5216
-    },
-    {
-     "observed_on": "2026-11-23",
-     "reported_ask_cents": 5216
-    },
-    {
-     "observed_on": "2026-11-30",
-     "reported_ask_cents": 5143
-    },
-    {
-     "observed_on": "2026-12-07",
-     "reported_ask_cents": 5143
-    },
-    {
-     "observed_on": "2026-12-14",
-     "reported_ask_cents": 5143
-    },
-    {
-     "observed_on": "2026-12-21",
-     "reported_ask_cents": 5163
-    },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 5215
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": 3477
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": 2975
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": 2800
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": 3450
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": 6127
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": 6833
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 4999
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 5563
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 5365
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 5527
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 4949
-    }
-   ],
-   "currentAskCents": 5215,
-   "listingUrl": "https://www.ebay.com/itm/820519872750"
-  },
-  "6": {
-   "asked": [
-    {
-     "observed_on": "2026-10-22",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-10-24",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-10-25",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-10-26",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-10-27",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-10-28",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-10-29",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-10-30",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-10-31",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-11-01",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-11-02",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-11-03",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-11-04",
-     "reported_ask_cents": 4922
-    },
-    {
-     "observed_on": "2026-11-05",
-     "reported_ask_cents": 4830
-    },
-    {
-     "observed_on": "2026-11-06",
-     "reported_ask_cents": 4830
-    },
-    {
-     "observed_on": "2026-11-09",
-     "reported_ask_cents": 4830
-    },
-    {
-     "observed_on": "2026-11-16",
-     "reported_ask_cents": 4830
-    },
-    {
-     "observed_on": "2026-11-23",
-     "reported_ask_cents": 5034
-    },
-    {
-     "observed_on": "2026-11-30",
-     "reported_ask_cents": 5034
-    },
-    {
-     "observed_on": "2026-12-07",
-     "reported_ask_cents": 4791
-    },
-    {
-     "observed_on": "2026-12-14",
-     "reported_ask_cents": 4791
-    },
-    {
-     "observed_on": "2026-12-21",
-     "reported_ask_cents": 4499
-    },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 4956
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": 5000
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": 6699
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 5599
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 4500
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 5594
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 5422
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 5035
-    }
-   ],
-   "currentAskCents": 4956,
-   "listingUrl": "https://www.ebay.com/itm/206795748078"
-  },
-  "7": {
-   "asked": [
-    {
-     "observed_on": "2026-10-22",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-10-24",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-10-25",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-10-26",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-10-27",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-10-28",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-10-29",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-10-30",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-10-31",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-11-01",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-11-02",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-11-03",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-11-04",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-11-05",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-11-06",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-11-09",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-11-16",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-11-23",
-     "reported_ask_cents": 4498
-    },
-    {
-     "observed_on": "2026-11-30",
-     "reported_ask_cents": 4288
-    },
-    {
-     "observed_on": "2026-12-07",
-     "reported_ask_cents": 4288
-    },
-    {
-     "observed_on": "2026-12-14",
-     "reported_ask_cents": 4288
-    },
-    {
-     "observed_on": "2026-12-21",
-     "reported_ask_cents": 4288
-    },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 4349
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": 2888
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": 4439
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": 3900
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 5100
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 5170
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 5241
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 5006
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 4579
-    }
-   ],
-   "currentAskCents": 4349,
-   "listingUrl": "https://www.ebay.com/itm/820524039693"
-  },
-  "8": {
-   "asked": [
-    {
-     "observed_on": "2026-10-22",
-     "reported_ask_cents": 6990
-    },
-    {
-     "observed_on": "2026-10-24",
-     "reported_ask_cents": 6990
-    },
-    {
-     "observed_on": "2026-10-25",
-     "reported_ask_cents": 6990
-    },
-    {
-     "observed_on": "2026-10-26",
-     "reported_ask_cents": 6990
-    },
-    {
-     "observed_on": "2026-10-27",
-     "reported_ask_cents": 6990
-    },
-    {
-     "observed_on": "2026-10-28",
-     "reported_ask_cents": 6219
-    },
-    {
-     "observed_on": "2026-10-29",
-     "reported_ask_cents": 6215
-    },
-    {
-     "observed_on": "2026-10-30",
-     "reported_ask_cents": 6228
-    },
-    {
-     "observed_on": "2026-10-31",
-     "reported_ask_cents": 6269
-    },
-    {
-     "observed_on": "2026-11-01",
-     "reported_ask_cents": 6172
-    },
-    {
-     "observed_on": "2026-11-02",
-     "reported_ask_cents": 6182
-    },
-    {
-     "observed_on": "2026-11-03",
-     "reported_ask_cents": 6185
-    },
-    {
-     "observed_on": "2026-11-04",
-     "reported_ask_cents": 6170
-    },
-    {
-     "observed_on": "2026-11-05",
-     "reported_ask_cents": 6110
-    },
-    {
-     "observed_on": "2026-11-06",
-     "reported_ask_cents": 6121
-    },
-    {
-     "observed_on": "2026-11-09",
-     "reported_ask_cents": 6053
-    },
-    {
-     "observed_on": "2026-11-16",
-     "reported_ask_cents": 5886
-    },
-    {
-     "observed_on": "2026-11-23",
-     "reported_ask_cents": 5676
-    },
-    {
-     "observed_on": "2026-11-30",
-     "reported_ask_cents": 5676
-    },
-    {
-     "observed_on": "2026-12-07",
-     "reported_ask_cents": 5676
-    },
-    {
-     "observed_on": "2026-12-14",
-     "reported_ask_cents": 5676
-    },
-    {
-     "observed_on": "2026-12-21",
-     "reported_ask_cents": 5163
-    },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 5163
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 6990
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 6990
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 6679
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 6499
-    }
-   ],
-   "currentAskCents": 5163,
-   "listingUrl": "https://www.ebay.com/itm/227288665529"
-  },
-  "9-single": {
-   "asked": [
-    {
-     "observed_on": "2026-10-22",
-     "reported_ask_cents": 2000
-    },
-    {
-     "observed_on": "2026-10-24",
-     "reported_ask_cents": 2000
-    },
-    {
-     "observed_on": "2026-10-25",
-     "reported_ask_cents": 2000
-    },
-    {
-     "observed_on": "2026-10-26",
-     "reported_ask_cents": 1410
-    },
-    {
-     "observed_on": "2026-10-27",
-     "reported_ask_cents": 2608
-    },
-    {
-     "observed_on": "2026-10-28",
-     "reported_ask_cents": 2058
-    },
-    {
-     "observed_on": "2026-10-29",
-     "reported_ask_cents": 2058
-    },
-    {
-     "observed_on": "2026-10-30",
-     "reported_ask_cents": 2058
-    },
-    {
-     "observed_on": "2026-10-31",
-     "reported_ask_cents": 2058
-    },
-    {
-     "observed_on": "2026-11-01",
-     "reported_ask_cents": 2058
-    },
-    {
-     "observed_on": "2026-11-02",
-     "reported_ask_cents": 1410
-    },
-    {
-     "observed_on": "2026-11-03",
-     "reported_ask_cents": 1410
-    },
-    {
-     "observed_on": "2026-11-04",
-     "reported_ask_cents": 1299
-    },
-    {
-     "observed_on": "2026-11-05",
-     "reported_ask_cents": 2058
-    },
-    {
-     "observed_on": "2026-11-06",
-     "reported_ask_cents": 1299
-    },
-    {
-     "observed_on": "2026-11-09",
-     "reported_ask_cents": 1399
-    },
-    {
-     "observed_on": "2026-11-16",
-     "reported_ask_cents": 1499
-    },
-    {
-     "observed_on": "2026-11-23",
-     "reported_ask_cents": 2023
-    },
-    {
-     "observed_on": "2026-11-30",
-     "reported_ask_cents": 2023
-    },
-    {
-     "observed_on": "2026-12-07",
-     "reported_ask_cents": 1851
-    },
-    {
-     "observed_on": "2026-12-14",
-     "reported_ask_cents": 1933
-    },
-    {
-     "observed_on": "2026-12-21",
-     "reported_ask_cents": 1933
-    },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 1500
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 1999
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 1868
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 2099
-    }
-   ],
-   "currentAskCents": 1500,
-   "listingUrl": "https://www.ebay.com/itm/860269911924"
-  },
-  "9-set": {
-   "asked": [
-    {
-     "observed_on": "2026-10-24",
-     "reported_ask_cents": 4390
-    },
-    {
-     "observed_on": "2026-10-25",
-     "reported_ask_cents": 4390
-    },
-    {
-     "observed_on": "2026-10-26",
-     "reported_ask_cents": 4251
-    },
-    {
-     "observed_on": "2026-10-27",
-     "reported_ask_cents": 4251
-    },
-    {
-     "observed_on": "2026-10-28",
-     "reported_ask_cents": 4251
-    },
-    {
-     "observed_on": "2026-10-29",
-     "reported_ask_cents": 4251
-    },
-    {
-     "observed_on": "2026-10-30",
-     "reported_ask_cents": 4251
-    },
-    {
-     "observed_on": "2026-10-31",
-     "reported_ask_cents": 4251
-    },
-    {
-     "observed_on": "2026-11-01",
-     "reported_ask_cents": 4390
-    },
-    {
-     "observed_on": "2026-11-02",
-     "reported_ask_cents": 4390
-    },
-    {
-     "observed_on": "2026-11-03",
-     "reported_ask_cents": 4390
-    },
-    {
-     "observed_on": "2026-11-04",
-     "reported_ask_cents": 4390
-    },
-    {
-     "observed_on": "2026-11-05",
-     "reported_ask_cents": 4390
-    },
-    {
-     "observed_on": "2026-11-06",
-     "reported_ask_cents": 4390
-    },
-    {
-     "observed_on": "2026-11-09",
-     "reported_ask_cents": 4140
-    },
-    {
-     "observed_on": "2026-11-16",
-     "reported_ask_cents": 4140
-    },
-    {
-     "observed_on": "2026-11-23",
-     "reported_ask_cents": 3398
-    },
-    {
-     "observed_on": "2026-11-30",
-     "reported_ask_cents": 3398
-    },
-    {
-     "observed_on": "2026-12-07",
-     "reported_ask_cents": 3398
-    },
-    {
-     "observed_on": "2026-12-14",
-     "reported_ask_cents": 3398
-    },
-    {
-     "observed_on": "2026-12-21",
-     "reported_ask_cents": 3398
-    },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 3398
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 3050
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 2756
-    }
-   ],
-   "currentAskCents": 3398,
-   "listingUrl": "https://www.ebay.com/itm/168877532472"
-  },
-  "10": {
-   "asked": [
-    {
-     "observed_on": "2026-10-22",
-     "reported_ask_cents": 4949
-    },
-    {
-     "observed_on": "2026-10-24",
-     "reported_ask_cents": 4651
-    },
-    {
-     "observed_on": "2026-10-25",
-     "reported_ask_cents": 4651
-    },
-    {
-     "observed_on": "2026-10-26",
-     "reported_ask_cents": 4651
-    },
-    {
-     "observed_on": "2026-10-27",
-     "reported_ask_cents": 4651
-    },
-    {
-     "observed_on": "2026-10-28",
-     "reported_ask_cents": 4568
-    },
-    {
-     "observed_on": "2026-10-29",
-     "reported_ask_cents": 4568
-    },
-    {
-     "observed_on": "2026-10-30",
-     "reported_ask_cents": 4651
-    },
-    {
-     "observed_on": "2026-10-31",
-     "reported_ask_cents": 4651
-    },
-    {
-     "observed_on": "2026-11-01",
-     "reported_ask_cents": 4651
-    },
-    {
-     "observed_on": "2026-11-02",
-     "reported_ask_cents": 4651
-    },
-    {
-     "observed_on": "2026-11-03",
-     "reported_ask_cents": 4275
-    },
-    {
-     "observed_on": "2026-11-04",
-     "reported_ask_cents": 4599
-    },
-    {
-     "observed_on": "2026-11-05",
-     "reported_ask_cents": 4599
-    },
-    {
-     "observed_on": "2026-11-06",
-     "reported_ask_cents": 4599
-    },
-    {
-     "observed_on": "2026-11-09",
-     "reported_ask_cents": 4599
-    },
-    {
-     "observed_on": "2026-11-16",
-     "reported_ask_cents": 4599
-    },
-    {
-     "observed_on": "2026-11-23",
-     "reported_ask_cents": 3549
-    },
-    {
-     "observed_on": "2026-11-30",
-     "reported_ask_cents": 3799
-    },
-    {
-     "observed_on": "2026-12-07",
-     "reported_ask_cents": 3949
-    },
-    {
-     "observed_on": "2026-12-14",
-     "reported_ask_cents": 3899
-    },
-    {
-     "observed_on": "2026-12-21",
-     "reported_ask_cents": 3888
-    },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 3899
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 4651
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 4494
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 4541
-    }
-   ],
-   "currentAskCents": 3899,
-   "listingUrl": "https://www.ebay.com/itm/840220605414"
-  },
-  "11": {
-   "asked": [
-    {
-     "observed_on": "2026-10-22",
-     "reported_ask_cents": 16500
-    },
-    {
-     "observed_on": "2026-10-24",
-     "reported_ask_cents": 16500
-    },
-    {
-     "observed_on": "2026-10-25",
-     "reported_ask_cents": 16500
-    },
-    {
-     "observed_on": "2026-10-26",
-     "reported_ask_cents": 16500
-    },
-    {
-     "observed_on": "2026-10-27",
-     "reported_ask_cents": 16500
-    },
-    {
-     "observed_on": "2026-10-28",
-     "reported_ask_cents": 16500
-    },
-    {
-     "observed_on": "2026-10-29",
-     "reported_ask_cents": 17299
-    },
-    {
-     "observed_on": "2026-10-30",
-     "reported_ask_cents": 17299
-    },
-    {
-     "observed_on": "2026-10-31",
-     "reported_ask_cents": 17299
-    },
-    {
-     "observed_on": "2026-11-01",
-     "reported_ask_cents": 17299
-    },
-    {
-     "observed_on": "2026-11-02",
-     "reported_ask_cents": 17299
-    },
-    {
-     "observed_on": "2026-11-03",
-     "reported_ask_cents": 9835
-    },
-    {
-     "observed_on": "2026-11-04",
-     "reported_ask_cents": 9835
-    },
-    {
-     "observed_on": "2026-11-05",
-     "reported_ask_cents": 9835
-    },
-    {
-     "observed_on": "2026-11-06",
-     "reported_ask_cents": 9835
-    },
-    {
-     "observed_on": "2026-11-09",
-     "reported_ask_cents": 9835
-    },
-    {
-     "observed_on": "2026-11-16",
-     "reported_ask_cents": 9835
-    },
-    {
-     "observed_on": "2026-11-23",
-     "reported_ask_cents": 17169
-    },
-    {
-     "observed_on": "2026-11-30",
-     "reported_ask_cents": 17069
-    },
-    {
-     "observed_on": "2026-12-07",
-     "reported_ask_cents": 17069
-    },
-    {
-     "observed_on": "2026-12-14",
-     "reported_ask_cents": 15922
-    },
-    {
-     "observed_on": "2026-12-21",
-     "reported_ask_cents": 15922
-    },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 15922
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": 11066
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": 14869
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": 11355
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 17400
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 16500
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 18273
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 17352
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 17069
-    }
-   ],
-   "currentAskCents": 15922,
-   "listingUrl": "https://www.ebay.com/itm/376799777922"
-  },
-  "12": {
-   "asked": [
-    {
-     "observed_on": "2026-11-11",
-     "reported_ask_cents": 75796
-    },
-    {
-     "observed_on": "2026-11-16",
-     "reported_ask_cents": 75796
-    },
-    {
-     "observed_on": "2026-11-23",
-     "reported_ask_cents": 73998
-    },
-    {
-     "observed_on": "2026-11-30",
-     "reported_ask_cents": 71999
-    },
-    {
-     "observed_on": "2026-12-07",
-     "reported_ask_cents": 71999
-    },
-    {
-     "observed_on": "2026-12-14",
-     "reported_ask_cents": 74888
-    },
-    {
-     "observed_on": "2026-12-21",
-     "reported_ask_cents": 75799
-    },
-    {
-     "observed_on": "2026-12-28",
-     "reported_ask_cents": 74988
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": 59000
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 81999
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 68333
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 85975
-    }
-   ],
-   "currentAskCents": 74988,
-   "listingUrl": "https://www.ebay.com/itm/376678032929"
-  },
-  "14": {
-   "asked": [
-    {
-     "observed_on": "2026-12-29",
-     "reported_ask_cents": 3796
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": 2200
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": 1979
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": 1250
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": 2262
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": 2011
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": 2166
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 1500
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 3473
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 3439
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 2800
-    }
-   ],
-   "currentAskCents": 3796,
-   "listingUrl": "https://www.ebay.com/itm/357660930894"
-  },
-  "15": {
-   "asked": [
-    {
-     "observed_on": "2026-12-29",
-     "reported_ask_cents": 2877
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": 2000
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": 1875
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": 1591
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": 2290
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 2643
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 1850
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 2301
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 2500
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 1617
-    }
-   ],
-   "currentAskCents": 2877,
-   "listingUrl": "https://www.ebay.com/itm/840050220714"
-  },
-  "16": {
-   "asked": [
-    {
-     "observed_on": "2026-12-29",
-     "reported_ask_cents": 2799
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": 1800
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": 2101
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": 1894
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": 2631
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": 1999
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": 2100
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 3552
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 3002
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 1999
-    }
-   ],
-   "currentAskCents": 2799,
-   "listingUrl": "https://www.ebay.com/itm/287745915729"
-  },
-  "17": {
-   "asked": [
-    {
-     "observed_on": "2026-12-29",
-     "reported_ask_cents": 6499
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 6489
-    }
-   ],
-   "currentAskCents": 6499,
-   "listingUrl": "https://www.ebay.com/p/22057056050"
-  },
-  "18": {
-   "asked": [
-    {
-     "observed_on": "2026-12-29",
-     "reported_ask_cents": 10800
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": 13118
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 9399
-    }
-   ],
-   "currentAskCents": 10800,
-   "listingUrl": "https://www.ebay.com/itm/287775708463"
+  ],
+  "counts": {
+    "series": 26,
+    "ask_observations": 244,
+    "monthly_slots": 312,
+    "monthly_medians": 99,
+    "anniversary_pairs": 6,
+    "seller_groupings": 4,
+    "monthly_gaps": 213
   }
- },
- "anniversaryPairs": [
-  {
-   "name": "Articuno — Illustration Rare",
-   "sourceDate": "2026-12-29",
-   "mapping": "EN 132/128 → CN 107/103",
-   "languages": [
-    {
-     "language": "en",
-     "card_number_source": "132/128",
-     "ask_cents": 299,
-     "market_cents": 349
-    },
-    {
-     "language": "zh-CN",
-     "card_number_source": "107/103",
-     "ask_cents": 239,
-     "market_cents": 187
-    }
-   ]
-  },
-  {
-   "name": "Pikachu ex — Pika-Pika Parade SIR",
-   "sourceDate": "2026-12-29",
-   "mapping": "EN 149/128 → CN 126/103",
-   "languages": [
-    {
-     "language": "en",
-     "card_number_source": "149/128",
-     "ask_cents": 3202,
-     "market_cents": 3500
-    },
-    {
-     "language": "zh-CN",
-     "card_number_source": "126/103",
-     "ask_cents": 1949,
-     "market_cents": 938
-    }
-   ]
-  },
-  {
-   "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-   "sourceDate": "2026-12-29",
-   "mapping": "EN 150/128 → CN 127/103",
-   "languages": [
-    {
-     "language": "en",
-     "card_number_source": "150/128",
-     "ask_cents": 3705,
-     "market_cents": 3805
-    },
-    {
-     "language": "zh-CN",
-     "card_number_source": "127/103",
-     "ask_cents": 1949,
-     "market_cents": 1075
-    }
-   ]
-  },
-  {
-   "name": "Sylveon ex SIR",
-   "sourceDate": "2026-12-29",
-   "mapping": "EN 153/128 → CN 130/103",
-   "languages": [
-    {
-     "language": "en",
-     "card_number_source": "153/128",
-     "ask_cents": 3127,
-     "market_cents": 3003
-    },
-    {
-     "language": "zh-CN",
-     "card_number_source": "130/103",
-     "ask_cents": 1749,
-     "market_cents": 888
-    }
-   ]
-  },
-  {
-   "name": "Gengar ex SIR",
-   "sourceDate": "2026-12-29",
-   "mapping": "EN 154/128 → CN 131/103",
-   "languages": [
-    {
-     "language": "en",
-     "card_number_source": "154/128",
-     "ask_cents": 4602,
-     "market_cents": 5042
-    },
-    {
-     "language": "zh-CN",
-     "card_number_source": "131/103",
-     "ask_cents": 1599,
-     "market_cents": 1019
-    }
-   ]
-  },
-  {
-   "name": "Dark Tyranitar — Classic Collection",
-   "sourceDate": "2026-12-29",
-   "mapping": "EN 19/109 (Classic) → CN 144/103",
-   "languages": [
-    {
-     "language": "en",
-     "card_number_source": "19/109 (Classic)",
-     "ask_cents": 697,
-     "market_cents": 899
-    },
-    {
-     "language": "zh-CN",
-     "card_number_source": "144/103",
-     "ask_cents": 607,
-     "market_cents": 380
-    }
-   ]
-  }
- ],
- "sellerGroupings": [
-  {
-   "id": "b30cn-3",
-   "language": "zh-CN",
-   "sourceDate": "2026-12-28",
-   "sellerCount": 3,
-   "totalCents": 8342,
-   "sellers": [
-    {
-     "name": "cangkacards",
-     "subtotalCents": 7496,
-     "items": [
-      {
-       "name": "Pikachu ex — Pika-Pika Parade SIR",
-       "cents": 1949
-      },
-      {
-       "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-       "cents": 1949
-      },
-      {
-       "name": "Sylveon ex SIR",
-       "cents": 1749
-      },
-      {
-       "name": "Gengar ex SIR",
-       "cents": 1849
-      }
-     ]
-    },
-    {
-     "name": "dpconstruction",
-     "subtotalCents": 239,
-     "items": [
-      {
-       "name": "Articuno — Illustration Rare",
-       "cents": 239
-      }
-     ]
-    },
-    {
-     "name": "brdo-2377",
-     "subtotalCents": 607,
-     "items": [
-      {
-       "name": "Dark Tyranitar — Classic Collection",
-       "cents": 607
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "b30cn-4",
-   "language": "zh-CN",
-   "sourceDate": "2026-12-28",
-   "sellerCount": 4,
-   "totalCents": 8242,
-   "sellers": [
-    {
-     "name": "cacardbot",
-     "subtotalCents": 5797,
-     "items": [
-      {
-       "name": "Pikachu ex — Pika-Pika Parade SIR",
-       "cents": 1999
-      },
-      {
-       "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-       "cents": 1999
-      },
-      {
-       "name": "Sylveon ex SIR",
-       "cents": 1799
-      }
-     ]
-    },
-    {
-     "name": "dpconstruction",
-     "subtotalCents": 239,
-     "items": [
-      {
-       "name": "Articuno — Illustration Rare",
-       "cents": 239
-      }
-     ]
-    },
-    {
-     "name": "fuzhoufengningjie-0",
-     "subtotalCents": 1599,
-     "items": [
-      {
-       "name": "Gengar ex SIR",
-       "cents": 1599
-      }
-     ]
-    },
-    {
-     "name": "brdo-2377",
-     "subtotalCents": 607,
-     "items": [
-      {
-       "name": "Dark Tyranitar — Classic Collection",
-       "cents": 607
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "b30cn-5",
-   "language": "zh-CN",
-   "sourceDate": "2026-12-28",
-   "sellerCount": 5,
-   "totalCents": 8231,
-   "sellers": [
-    {
-     "name": "cacardbot",
-     "subtotalCents": 3798,
-     "items": [
-      {
-       "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-       "cents": 1999
-      },
-      {
-       "name": "Sylveon ex SIR",
-       "cents": 1799
-      }
-     ]
-    },
-    {
-     "name": "dpconstruction",
-     "subtotalCents": 239,
-     "items": [
-      {
-       "name": "Articuno — Illustration Rare",
-       "cents": 239
-      }
-     ]
-    },
-    {
-     "name": "deckndicehaven",
-     "subtotalCents": 1988,
-     "items": [
-      {
-       "name": "Pikachu ex — Pika-Pika Parade SIR",
-       "cents": 1988
-      }
-     ]
-    },
-    {
-     "name": "fuzhoufengningjie-0",
-     "subtotalCents": 1599,
-     "items": [
-      {
-       "name": "Gengar ex SIR",
-       "cents": 1599
-      }
-     ]
-    },
-    {
-     "name": "brdo-2377",
-     "subtotalCents": 607,
-     "items": [
-      {
-       "name": "Dark Tyranitar — Classic Collection",
-       "cents": 607
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "b30en-6",
-   "language": "en",
-   "sourceDate": "2026-12-28",
-   "sellerCount": 6,
-   "totalCents": 15632,
-   "sellers": [
-    {
-     "name": "empyre_sh",
-     "subtotalCents": 299,
-     "items": [
-      {
-       "name": "Articuno — Illustration Rare",
-       "cents": 299
-      }
-     ]
-    },
-    {
-     "name": "keboo3501",
-     "subtotalCents": 3202,
-     "items": [
-      {
-       "name": "Pikachu ex — Pika-Pika Parade SIR",
-       "cents": 3202
-      }
-     ]
-    },
-    {
-     "name": "jux33",
-     "subtotalCents": 3705,
-     "items": [
-      {
-       "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-       "cents": 3705
-      }
-     ]
-    },
-    {
-     "name": "josircollectibles",
-     "subtotalCents": 3127,
-     "items": [
-      {
-       "name": "Sylveon ex SIR",
-       "cents": 3127
-      }
-     ]
-    },
-    {
-     "name": "rnicybr_61",
-     "subtotalCents": 4602,
-     "items": [
-      {
-       "name": "Gengar ex SIR",
-       "cents": 4602
-      }
-     ]
-    },
-    {
-     "name": "bussinorbustintradingcardlounge",
-     "subtotalCents": 697,
-     "items": [
-      {
-       "name": "Dark Tyranitar — Classic Collection",
-       "cents": 697
-      }
-     ]
-    }
-   ]
-  }
- ],
- "counts": {
-  "series": 17,
-  "ask_observations": 244,
-  "monthly_slots": 204,
-  "monthly_medians": 99,
-  "anniversary_pairs": 6,
-  "seller_groupings": 4,
-  "monthly_gaps": 105
- }
 }

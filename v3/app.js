@@ -26,10 +26,11 @@ function buildCards(){const activeViews=(typeof POKEWATCH_CATALOG_VIEWS!=='undef
   const data=POKEWATCH_RELEASE.series[key]; if(!data)throw new Error('Missing release series '+key);
   const pref=preferences[id]||{};
   const priority=pref.tracking==='Priority',long=pref.tracking==='Long-term';
+  const pending=data.asked.length===0&&data.months.every(m=>m.reported_median_cents===null);
   const language=[...new Set(data.components.map(c=>c.language))].map(l=>({'zh-CN':'Simplified Chinese','ja':'Japanese','en':'English'}[l]||l)).join(' / ');
   return {key,id,name,code,group,art,bg,assets,data,language,call:call||null,targetText:targetText||null,tracking:priority?'Priority':long?'Long-term':'Legacy',
-    status:long?'Long-term watch':priority?'Keep watching':(call||'Watching'),statusClass:priority?'':'long',
-    comment:targetText?'Target: '+targetText+'. Targets are set manually with Muse, not on this page. Historical prices inform patient decisions; no current qualifying listing is verified.':'No target set. Targets are set manually with Muse, not on this page.'};
+    status:pending?'Awaiting research':long?'Long-term watch':priority?'Keep watching':(call||'Watching'),statusClass:priority?'':'long',
+    comment:pending?'Awaiting the first verified market check. No purchase recommendation or target has been set.':targetText?'Target: '+targetText+'. Targets are set manually with Muse, not on this page. Historical prices inform patient decisions; no current qualifying listing is verified.':'No target set. Targets are set manually with Muse, not on this page.'};
 })}
 let cards=buildCards();
 const card=id=>cards.find(c=>c.id===id);

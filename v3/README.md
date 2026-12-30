@@ -72,3 +72,5 @@ This is a static companion at /pokecards-tracker/v3/. Muse's original tracker, a
   (CS6aC 154/131 SAR) in Simplified Chinese as the new "Legendary beasts"
   collection, plus Charizard VSTAR SAR and Mewtwo VSTAR SAR as separate
   series in their cheapest language printing. 18 active series.
+
+- Catalog v5 (Dec 30, 2026): 9 English Sylveon Collection promos, series 19–27, added pending first research. Empty ask histories are valid only for new non-baseline series; null medians are gaps, not zero prices. Existing market history and date unchanged. Muse builder synchronization: see [handoff](../data/sylveon-collection-handoff.md).

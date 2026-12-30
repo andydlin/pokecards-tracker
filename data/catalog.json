@@ -1,916 +1,1312 @@
 {
- "schemaVersion": 1,
- "catalogVersion": 4,
- "asOf": "2026-12-29",
- "checkedLabel": "Tue Dec 29, 2026",
- "series": [
-  {
-   "id": "13",
-   "status": "active",
-   "displayOrder": 0,
-   "slug": "pikachu",
-   "name": "Pikachu",
-   "code": "151C · 171/151",
-   "group": "Special releases",
-   "background": "#efe4c4",
-   "artwork": {
-    "note": "Simplified Chinese printing",
-    "v3Assets": [
-     "pikachu.jpg"
-    ],
-    "trackerFiles": [
-     "pikachu-171.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:151C:171/151:AR",
-      "quantity": 1,
+  "schemaVersion": 1,
+  "catalogVersion": 5,
+  "asOf": "2026-12-29",
+  "checkedLabel": "Tue Dec 29, 2026",
+  "series": [
+    {
+      "id": "13",
+      "status": "active",
+      "displayOrder": 0,
+      "slug": "pikachu",
       "name": "Pikachu",
-      "language": "zh-CN",
-      "set_code": "151C",
-      "card_number": "171/151",
-      "rarity": "AR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Pikachu — 151C 171/151 AR",
-    "short": "Pikachu 171",
-    "call": "WAIT",
-    "trend": "Easing from 2026 peak",
-    "medianText": "~$585",
-    "coverage": "Sep–Dec 2026 · 46 sales (eBay totals + PriceCharting headlines); Terapeak back to Apr 2025",
-    "targetText": "≤ $200 — user waiting for ~$200"
-   }
-  },
-  {
-   "id": "1",
-   "status": "active",
-   "displayOrder": 1,
-   "slug": "charizard-v",
-   "name": "Charizard V",
-   "code": "CS5aC · 132/127",
-   "group": "Favorite artwork",
-   "background": "#eaded0",
-   "artwork": {
-    "note": "Japanese printing (same artwork)",
-    "v3Assets": [
-     "charizard-v.jpg"
-    ],
-    "trackerFiles": [
-     "charizard-v.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CS5aC:132/127:alt-art",
-      "quantity": 1,
+      "code": "151C · 171/151",
+      "group": "Special releases",
+      "background": "#efe4c4",
+      "artwork": {
+        "note": "Simplified Chinese printing",
+        "v3Assets": [
+          "pikachu.jpg"
+        ],
+        "trackerFiles": [
+          "pikachu-171.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:151C:171/151:AR",
+            "quantity": 1,
+            "name": "Pikachu",
+            "language": "zh-CN",
+            "set_code": "151C",
+            "card_number": "171/151",
+            "rarity": "AR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Pikachu — 151C 171/151 AR",
+        "short": "Pikachu 171",
+        "call": "WAIT",
+        "trend": "Easing from 2026 peak",
+        "medianText": "~$585",
+        "coverage": "Sep–Dec 2026 · 46 sales (eBay totals + PriceCharting headlines); Terapeak back to Apr 2025",
+        "targetText": "≤ $200 — user waiting for ~$200"
+      }
+    },
+    {
+      "id": "1",
+      "status": "active",
+      "displayOrder": 1,
+      "slug": "charizard-v",
       "name": "Charizard V",
-      "language": "zh-CN",
-      "set_code": "CS5aC",
-      "card_number": "132/127",
-      "rarity": "SR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Charizard V — cs5aC 132/127 SR Alt Art",
-    "short": "Charizard",
-    "call": "FAIR",
-    "trend": "Cheap copy gone",
-    "medianText": "$83.07",
-    "coverage": "Jun–Oct 2026 · 26 sales",
-    "targetText": "≤ $70 — $74.59 does not qualify"
-   }
-  },
-  {
-   "id": "2",
-   "status": "active",
-   "displayOrder": 2,
-   "slug": "glaceon-vmax",
-   "name": "Glaceon VMAX",
-   "code": "CS4aC · 168/132",
-   "group": "Eeveelutions",
-   "background": "#dbe7e8",
-   "artwork": {
-    "note": "English printing (same artwork)",
-    "v3Assets": [
-     "glaceon-vmax.jpg"
-    ],
-    "trackerFiles": [
-     "glaceon-vmax.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CS4aC:168/132:alt-art",
-      "quantity": 1,
+      "code": "CS5aC · 132/127",
+      "group": "Favorite artwork",
+      "background": "#eaded0",
+      "artwork": {
+        "note": "Japanese printing (same artwork)",
+        "v3Assets": [
+          "charizard-v.jpg"
+        ],
+        "trackerFiles": [
+          "charizard-v.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CS5aC:132/127:alt-art",
+            "quantity": 1,
+            "name": "Charizard V",
+            "language": "zh-CN",
+            "set_code": "CS5aC",
+            "card_number": "132/127",
+            "rarity": "SR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Charizard V — cs5aC 132/127 SR Alt Art",
+        "short": "Charizard",
+        "call": "FAIR",
+        "trend": "Cheap copy gone",
+        "medianText": "$83.07",
+        "coverage": "Jun–Oct 2026 · 26 sales",
+        "targetText": "≤ $70 — $74.59 does not qualify"
+      }
+    },
+    {
+      "id": "2",
+      "status": "active",
+      "displayOrder": 2,
+      "slug": "glaceon-vmax",
       "name": "Glaceon VMAX",
-      "language": "zh-CN",
-      "set_code": "CS4aC",
-      "card_number": "168/132",
-      "rarity": "HR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Glaceon VMAX — CS4aC 168/132 HR",
-    "short": "Glaceon VMAX",
-    "call": "BUY NOW",
-    "trend": "Flat to rising",
-    "medianText": "$138.88",
-    "coverage": "Jan–Oct 2026 · 23 sales",
-    "targetText": "Buy at ≤ $130 — $116.09 qualifies"
-   }
-  },
-  {
-   "id": "5",
-   "status": "active",
-   "displayOrder": 3,
-   "slug": "glaceon-v",
-   "name": "Glaceon V",
-   "code": "CS4aC · 141/132",
-   "group": "Eeveelutions",
-   "background": "#d7e6e2",
-   "artwork": {
-    "note": "Reference printing; same artwork",
-    "v3Assets": [
-     "glaceon-v.jpg"
-    ],
-    "trackerFiles": [
-     "glaceon-v.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CS4aC:141/132:alt-art",
-      "quantity": 1,
+      "code": "CS4aC · 168/132",
+      "group": "Eeveelutions",
+      "background": "#dbe7e8",
+      "artwork": {
+        "note": "English printing (same artwork)",
+        "v3Assets": [
+          "glaceon-vmax.jpg"
+        ],
+        "trackerFiles": [
+          "glaceon-vmax.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CS4aC:168/132:alt-art",
+            "quantity": 1,
+            "name": "Glaceon VMAX",
+            "language": "zh-CN",
+            "set_code": "CS4aC",
+            "card_number": "168/132",
+            "rarity": "HR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Glaceon VMAX — CS4aC 168/132 HR",
+        "short": "Glaceon VMAX",
+        "call": "BUY NOW",
+        "trend": "Flat to rising",
+        "medianText": "$138.88",
+        "coverage": "Jan–Oct 2026 · 23 sales",
+        "targetText": "Buy at ≤ $130 — $116.09 qualifies"
+      }
+    },
+    {
+      "id": "5",
+      "status": "active",
+      "displayOrder": 3,
+      "slug": "glaceon-v",
       "name": "Glaceon V",
-      "language": "zh-CN",
-      "set_code": "CS4aC",
-      "card_number": "141/132",
-      "rarity": "SR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Glaceon V — CS4aC 141/132 SR",
-    "short": "Glaceon V",
-    "call": "FAIR",
-    "trend": "Cooled, now flat",
-    "medianText": "$47.50",
-    "coverage": "Jan–Oct 2026 · 29 sales",
-    "targetText": "≤ $50 — $52.15 does not qualify"
-   }
-  },
-  {
-   "id": "6",
-   "status": "active",
-   "displayOrder": 4,
-   "slug": "vaporeon-v",
-   "name": "Vaporeon V",
-   "code": "CS4aC · 139/132",
-   "group": "Eeveelutions",
-   "background": "#e0e8e1",
-   "artwork": {
-    "note": "Reference printing; same artwork",
-    "v3Assets": [
-     "vaporeon-v.jpg"
-    ],
-    "trackerFiles": [
-     "vaporeon-v.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CS4aC:139/132:alt-art",
-      "quantity": 1,
+      "code": "CS4aC · 141/132",
+      "group": "Eeveelutions",
+      "background": "#d7e6e2",
+      "artwork": {
+        "note": "Reference printing; same artwork",
+        "v3Assets": [
+          "glaceon-v.jpg"
+        ],
+        "trackerFiles": [
+          "glaceon-v.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CS4aC:141/132:alt-art",
+            "quantity": 1,
+            "name": "Glaceon V",
+            "language": "zh-CN",
+            "set_code": "CS4aC",
+            "card_number": "141/132",
+            "rarity": "SR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Glaceon V — CS4aC 141/132 SR",
+        "short": "Glaceon V",
+        "call": "FAIR",
+        "trend": "Cooled, now flat",
+        "medianText": "$47.50",
+        "coverage": "Jan–Oct 2026 · 29 sales",
+        "targetText": "≤ $50 — $52.15 does not qualify"
+      }
+    },
+    {
+      "id": "6",
+      "status": "active",
+      "displayOrder": 4,
+      "slug": "vaporeon-v",
       "name": "Vaporeon V",
-      "language": "zh-CN",
-      "set_code": "CS4aC",
-      "card_number": "139/132",
-      "rarity": "SR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Vaporeon V — CS4aC 139/132 SR",
-    "short": "Vaporeon V",
-    "call": "BUYABLE",
-    "trend": "Flat, volatile",
-    "medianText": "$54.49",
-    "coverage": "Jun–Oct 2026 · 18 sales",
-    "targetText": "Buy at ≤ $52 — $49.56 qualifies (flagged seller)"
-   }
-  },
-  {
-   "id": "7",
-   "status": "active",
-   "displayOrder": 5,
-   "slug": "flareon-v",
-   "name": "Flareon V",
-   "code": "CS4aC · 137/132",
-   "group": "Eeveelutions",
-   "background": "#ecdfd1",
-   "artwork": {
-    "note": "Reference printing; same artwork",
-    "v3Assets": [
-     "flareon-v.jpg"
-    ],
-    "trackerFiles": [
-     "flareon-v.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CS4aC:137/132:alt-art",
-      "quantity": 1,
+      "code": "CS4aC · 139/132",
+      "group": "Eeveelutions",
+      "background": "#e0e8e1",
+      "artwork": {
+        "note": "Reference printing; same artwork",
+        "v3Assets": [
+          "vaporeon-v.jpg"
+        ],
+        "trackerFiles": [
+          "vaporeon-v.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CS4aC:139/132:alt-art",
+            "quantity": 1,
+            "name": "Vaporeon V",
+            "language": "zh-CN",
+            "set_code": "CS4aC",
+            "card_number": "139/132",
+            "rarity": "SR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Vaporeon V — CS4aC 139/132 SR",
+        "short": "Vaporeon V",
+        "call": "BUYABLE",
+        "trend": "Flat, volatile",
+        "medianText": "$54.49",
+        "coverage": "Jun–Oct 2026 · 18 sales",
+        "targetText": "Buy at ≤ $52 — $49.56 qualifies (flagged seller)"
+      }
+    },
+    {
+      "id": "7",
+      "status": "active",
+      "displayOrder": 5,
+      "slug": "flareon-v",
       "name": "Flareon V",
-      "language": "zh-CN",
-      "set_code": "CS4aC",
-      "card_number": "137/132",
-      "rarity": "SR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Flareon V — CS4aC 137/132 SR",
-    "short": "Flareon V",
-    "call": "BUY NOW",
-    "trend": "Rising",
-    "medianText": "$44.39",
-    "coverage": "May–Oct 2026 · 23 sales",
-    "targetText": "Buy at ≤ $50 — $43.49 qualifies (flagged seller)"
-   }
-  },
-  {
-   "id": "8",
-   "status": "active",
-   "displayOrder": 6,
-   "slug": "cshc-vmax",
-   "name": "CSHC VMAX set",
-   "code": "003 + 006 + 009",
-   "group": "Special releases",
-   "background": "#dbe7e8",
-   "artwork": {
-    "note": "Historical reference images; exact printings unverified",
-    "v3Assets": [
-     "cshc-vmax-1.jpg",
-     "cshc-vmax-2.jpg",
-     "cshc-vmax-3.jpg"
-    ],
-    "trackerFiles": [
-     "flareon-vmax.jpg",
-     "vaporeon-vmax.jpg",
-     "jolteon-vmax.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CSHC:003:promo",
-      "quantity": 1,
-      "name": "CSHC VMAX 003",
-      "language": "zh-CN",
-      "set_code": "CSHC",
-      "card_number": "003",
-      "rarity": "Promo",
-      "identity_status": "source-mapped"
-     },
-     {
-      "card_id": "zh-CN:CSHC:006:promo",
-      "quantity": 1,
-      "name": "CSHC VMAX 006",
-      "language": "zh-CN",
-      "set_code": "CSHC",
-      "card_number": "006",
-      "rarity": "Promo",
-      "identity_status": "source-mapped"
-     },
-     {
-      "card_id": "zh-CN:CSHC:009:promo",
-      "quantity": 1,
-      "name": "CSHC VMAX 009",
-      "language": "zh-CN",
-      "set_code": "CSHC",
-      "card_number": "009",
-      "rarity": "Promo",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "CSHC VMAX 3-Card Set",
-    "short": "CSHC Set",
-    "call": "BUYABLE",
-    "trend": "Dipped below typical range",
-    "medianText": "$69.90",
-    "coverage": "2026 · Terapeak trio rows $54–$71",
-    "targetText": "≤ $66 typical — $51.63 qualifies (photo-evidence)"
-   }
-  },
-  {
-   "id": "9-single",
-   "status": "active",
-   "displayOrder": 7,
-   "slug": "eevee-ex-245",
-   "name": "Eevee ex",
-   "code": "CSV9.5C · 245/208",
-   "group": "Eeveelutions",
-   "background": "#eaddcc",
-   "artwork": {
-    "note": "Reference printing; same artwork",
-    "v3Assets": [
-     "eevee-ex-245.jpg"
-    ],
-    "trackerFiles": [
-     "eevee-ex-245.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CSV9.5C:245/208:SAR",
-      "quantity": 1,
-      "name": "Eevee ex 245",
-      "language": "zh-CN",
-      "set_code": "CSV9.5C",
-      "card_number": "245/208",
-      "rarity": "SAR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Eevee ex — CSV9.5C 245 SAR (single)",
-    "short": "Eevee ex",
-    "call": "BUY NOW",
-    "trend": "Dropped below target",
-    "medianText": "$18.50",
-    "coverage": "Oct–Nov 2026 · 30 sales",
-    "targetText": "≤ $17 — $15.00 qualifies (condition unspecified)"
-   }
-  },
-  {
-   "id": "9-set",
-   "status": "active",
-   "displayOrder": 8,
-   "slug": "eevee-set",
-   "name": "Eevee ex SAR set",
-   "code": "245/208 + 246/208",
-   "group": "Eeveelutions",
-   "background": "#eaddcc",
-   "artwork": {
-    "note": "Historical reference images; exact printings unverified",
-    "v3Assets": [
-     "eevee-set-1.jpg",
-     "eevee-set-2.jpg"
-    ],
-    "trackerFiles": [
-     "eevee-ex-245.jpg",
-     "eevee-ex-246.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CSV9.5C:245/208:SAR",
-      "quantity": 1,
-      "name": "Eevee ex 245",
-      "language": "zh-CN",
-      "set_code": "CSV9.5C",
-      "card_number": "245/208",
-      "rarity": "SAR",
-      "identity_status": "source-mapped"
-     },
-     {
-      "card_id": "zh-CN:CSV9.5C:246/208:SAR",
-      "quantity": 1,
-      "name": "Eevee ex 246",
-      "language": "zh-CN",
-      "set_code": "CSV9.5C",
-      "card_number": "246/208",
-      "rarity": "SAR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Eevee ex — 245 & 246 SAR 2-Card Set",
-    "short": "Eevee Set",
-    "call": "BUYABLE",
-    "trend": "Dropped below the fair band",
-    "medianText": "$42.03",
-    "coverage": "Jul–Oct 2026 · 15 raw set sales (Terapeak)",
-    "targetText": "Buy at ≤ $42 — $33.98 qualifies (flagged seller)"
-   }
-  },
-  {
-   "id": "10",
-   "status": "active",
-   "displayOrder": 9,
-   "slug": "sylveon-ex",
-   "name": "Sylveon ex",
-   "code": "CSV9.5C · 233/208",
-   "group": "Eeveelutions",
-   "background": "#e9dfe4",
-   "artwork": {
-    "note": "Reference printing; same artwork",
-    "v3Assets": [
-     "sylveon-ex.jpg"
-    ],
-    "trackerFiles": [
-     "sylveon-ex.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CSV9.5C:233/208:SAR",
-      "quantity": 1,
+      "code": "CS4aC · 137/132",
+      "group": "Eeveelutions",
+      "background": "#ecdfd1",
+      "artwork": {
+        "note": "Reference printing; same artwork",
+        "v3Assets": [
+          "flareon-v.jpg"
+        ],
+        "trackerFiles": [
+          "flareon-v.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CS4aC:137/132:alt-art",
+            "quantity": 1,
+            "name": "Flareon V",
+            "language": "zh-CN",
+            "set_code": "CS4aC",
+            "card_number": "137/132",
+            "rarity": "SR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Flareon V — CS4aC 137/132 SR",
+        "short": "Flareon V",
+        "call": "BUY NOW",
+        "trend": "Rising",
+        "medianText": "$44.39",
+        "coverage": "May–Oct 2026 · 23 sales",
+        "targetText": "Buy at ≤ $50 — $43.49 qualifies (flagged seller)"
+      }
+    },
+    {
+      "id": "8",
+      "status": "active",
+      "displayOrder": 6,
+      "slug": "cshc-vmax",
+      "name": "CSHC VMAX set",
+      "code": "003 + 006 + 009",
+      "group": "Special releases",
+      "background": "#dbe7e8",
+      "artwork": {
+        "note": "Historical reference images; exact printings unverified",
+        "v3Assets": [
+          "cshc-vmax-1.jpg",
+          "cshc-vmax-2.jpg",
+          "cshc-vmax-3.jpg"
+        ],
+        "trackerFiles": [
+          "flareon-vmax.jpg",
+          "vaporeon-vmax.jpg",
+          "jolteon-vmax.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CSHC:003:promo",
+            "quantity": 1,
+            "name": "CSHC VMAX 003",
+            "language": "zh-CN",
+            "set_code": "CSHC",
+            "card_number": "003",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          },
+          {
+            "card_id": "zh-CN:CSHC:006:promo",
+            "quantity": 1,
+            "name": "CSHC VMAX 006",
+            "language": "zh-CN",
+            "set_code": "CSHC",
+            "card_number": "006",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          },
+          {
+            "card_id": "zh-CN:CSHC:009:promo",
+            "quantity": 1,
+            "name": "CSHC VMAX 009",
+            "language": "zh-CN",
+            "set_code": "CSHC",
+            "card_number": "009",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "CSHC VMAX 3-Card Set",
+        "short": "CSHC Set",
+        "call": "BUYABLE",
+        "trend": "Dipped below typical range",
+        "medianText": "$69.90",
+        "coverage": "2026 · Terapeak trio rows $54–$71",
+        "targetText": "≤ $66 typical — $51.63 qualifies (photo-evidence)"
+      }
+    },
+    {
+      "id": "9-single",
+      "status": "active",
+      "displayOrder": 7,
+      "slug": "eevee-ex-245",
+      "name": "Eevee ex",
+      "code": "CSV9.5C · 245/208",
+      "group": "Eeveelutions",
+      "background": "#eaddcc",
+      "artwork": {
+        "note": "Reference printing; same artwork",
+        "v3Assets": [
+          "eevee-ex-245.jpg"
+        ],
+        "trackerFiles": [
+          "eevee-ex-245.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CSV9.5C:245/208:SAR",
+            "quantity": 1,
+            "name": "Eevee ex 245",
+            "language": "zh-CN",
+            "set_code": "CSV9.5C",
+            "card_number": "245/208",
+            "rarity": "SAR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Eevee ex — CSV9.5C 245 SAR (single)",
+        "short": "Eevee ex",
+        "call": "BUY NOW",
+        "trend": "Dropped below target",
+        "medianText": "$18.50",
+        "coverage": "Oct–Nov 2026 · 30 sales",
+        "targetText": "≤ $17 — $15.00 qualifies (condition unspecified)"
+      }
+    },
+    {
+      "id": "9-set",
+      "status": "active",
+      "displayOrder": 8,
+      "slug": "eevee-set",
+      "name": "Eevee ex SAR set",
+      "code": "245/208 + 246/208",
+      "group": "Eeveelutions",
+      "background": "#eaddcc",
+      "artwork": {
+        "note": "Historical reference images; exact printings unverified",
+        "v3Assets": [
+          "eevee-set-1.jpg",
+          "eevee-set-2.jpg"
+        ],
+        "trackerFiles": [
+          "eevee-ex-245.jpg",
+          "eevee-ex-246.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CSV9.5C:245/208:SAR",
+            "quantity": 1,
+            "name": "Eevee ex 245",
+            "language": "zh-CN",
+            "set_code": "CSV9.5C",
+            "card_number": "245/208",
+            "rarity": "SAR",
+            "identity_status": "source-mapped"
+          },
+          {
+            "card_id": "zh-CN:CSV9.5C:246/208:SAR",
+            "quantity": 1,
+            "name": "Eevee ex 246",
+            "language": "zh-CN",
+            "set_code": "CSV9.5C",
+            "card_number": "246/208",
+            "rarity": "SAR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Eevee ex — 245 & 246 SAR 2-Card Set",
+        "short": "Eevee Set",
+        "call": "BUYABLE",
+        "trend": "Dropped below the fair band",
+        "medianText": "$42.03",
+        "coverage": "Jul–Oct 2026 · 15 raw set sales (Terapeak)",
+        "targetText": "Buy at ≤ $42 — $33.98 qualifies (flagged seller)"
+      }
+    },
+    {
+      "id": "10",
+      "status": "active",
+      "displayOrder": 9,
+      "slug": "sylveon-ex",
       "name": "Sylveon ex",
-      "language": "zh-CN",
-      "set_code": "CSV9.5C",
-      "card_number": "233/208",
-      "rarity": "SAR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Sylveon ex — CSV9.5C 233/208 SAR",
-    "short": "Sylveon ex",
-    "call": "BUY NOW",
-    "trend": "Crossed below target",
-    "medianText": "$46.26",
-    "coverage": "Oct–Nov 2026 · 59 sales; Jun launch avg ~$102 (Terapeak)",
-    "targetText": "≤ $43 — $38.99 qualifies (flagged seller)"
-   }
-  },
-  {
-   "id": "11",
-   "status": "active",
-   "displayOrder": 10,
-   "slug": "vstar-set",
-   "name": "Charizard & Mewtwo VSTAR",
-   "code": "143/S-P + 144/S-P",
-   "group": "Special releases",
-   "background": "#e9dfd2",
-   "artwork": {
-    "note": "Historical reference images; exact printings unverified",
-    "v3Assets": [
-     "vstar-set-1.jpg",
-     "vstar-set-2.jpg"
-    ],
-    "trackerFiles": [
-     "charizard-vstar.jpg",
-     "mewtwo-vstar.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "ja:S-P:143/S-P:promo",
-      "quantity": 1,
-      "name": "Charizard VSTAR",
-      "language": "ja",
-      "set_code": "S-P",
-      "card_number": "143/S-P",
-      "rarity": "Promo",
-      "identity_status": "source-mapped"
-     },
-     {
-      "card_id": "ja:S-P:144/S-P:promo",
-      "quantity": 1,
-      "name": "Mewtwo VSTAR",
-      "language": "ja",
-      "set_code": "S-P",
-      "card_number": "144/S-P",
-      "rarity": "Promo",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Charizard & Mewtwo VSTAR — 143/S-P & 144/S-P Set",
-    "short": "Zard & Mewtwo",
-    "call": "BUY NOW",
-    "trend": "Rising, with a caution",
-    "medianText": "$165.00",
-    "coverage": "May–Oct 2026 · 9 sales",
-    "targetText": "Buy at ≤ $175 — $159.22 qualifies"
-   }
-  },
-  {
-   "id": "12",
-   "status": "active",
-   "displayOrder": 11,
-   "slug": "umbreon-vmax",
-   "name": "Umbreon VMAX",
-   "code": "CS4aC · 173/132",
-   "group": "Eeveelutions",
-   "background": "#e1e4e2",
-   "artwork": {
-    "note": "English printing (same artwork)",
-    "v3Assets": [
-     "umbreon-vmax.jpg"
-    ],
-    "trackerFiles": [
-     "umbreon-vmax.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CS4aC:173/132:alt-art",
-      "quantity": 1,
+      "code": "CSV9.5C · 233/208",
+      "group": "Eeveelutions",
+      "background": "#e9dfe4",
+      "artwork": {
+        "note": "Reference printing; same artwork",
+        "v3Assets": [
+          "sylveon-ex.jpg"
+        ],
+        "trackerFiles": [
+          "sylveon-ex.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CSV9.5C:233/208:SAR",
+            "quantity": 1,
+            "name": "Sylveon ex",
+            "language": "zh-CN",
+            "set_code": "CSV9.5C",
+            "card_number": "233/208",
+            "rarity": "SAR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Sylveon ex — CSV9.5C 233/208 SAR",
+        "short": "Sylveon ex",
+        "call": "BUY NOW",
+        "trend": "Crossed below target",
+        "medianText": "$46.26",
+        "coverage": "Oct–Nov 2026 · 59 sales; Jun launch avg ~$102 (Terapeak)",
+        "targetText": "≤ $43 — $38.99 qualifies (flagged seller)"
+      }
+    },
+    {
+      "id": "11",
+      "status": "active",
+      "displayOrder": 10,
+      "slug": "vstar-set",
+      "name": "Charizard & Mewtwo VSTAR",
+      "code": "143/S-P + 144/S-P",
+      "group": "Special releases",
+      "background": "#e9dfd2",
+      "artwork": {
+        "note": "Historical reference images; exact printings unverified",
+        "v3Assets": [
+          "vstar-set-1.jpg",
+          "vstar-set-2.jpg"
+        ],
+        "trackerFiles": [
+          "charizard-vstar.jpg",
+          "mewtwo-vstar.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "ja:S-P:143/S-P:promo",
+            "quantity": 1,
+            "name": "Charizard VSTAR",
+            "language": "ja",
+            "set_code": "S-P",
+            "card_number": "143/S-P",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          },
+          {
+            "card_id": "ja:S-P:144/S-P:promo",
+            "quantity": 1,
+            "name": "Mewtwo VSTAR",
+            "language": "ja",
+            "set_code": "S-P",
+            "card_number": "144/S-P",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Charizard & Mewtwo VSTAR — 143/S-P & 144/S-P Set",
+        "short": "Zard & Mewtwo",
+        "call": "BUY NOW",
+        "trend": "Rising, with a caution",
+        "medianText": "$165.00",
+        "coverage": "May–Oct 2026 · 9 sales",
+        "targetText": "Buy at ≤ $175 — $159.22 qualifies"
+      }
+    },
+    {
+      "id": "12",
+      "status": "active",
+      "displayOrder": 11,
+      "slug": "umbreon-vmax",
       "name": "Umbreon VMAX",
-      "language": "zh-CN",
-      "set_code": "CS4aC",
-      "card_number": "173/132",
-      "rarity": "HR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Umbreon VMAX — CS4aC 173/132 HR (Moonbreon)",
-    "short": "Moonbreon",
-    "call": "BUY NOW",
-    "trend": "Back below target",
-    "medianText": "~$820",
-    "coverage": "2026 · ~1 sale/week (PriceCharting)",
-    "targetText": "≤ $750 — $749.88 qualifies (condition unspecified)"
-   }
-  },
-  {
-   "id": "14",
-   "status": "active",
-   "displayOrder": 12,
-   "slug": "suicune-v",
-   "name": "Suicune V",
-   "code": "CS5bC · 156/128",
-   "group": "Legendary beasts",
-   "background": "#d9e4ec",
-   "artwork": {
-    "note": "Simplified Chinese printing",
-    "v3Assets": [
-     "suicune-v.jpg"
-    ],
-    "trackerFiles": [
-     "suicune-v.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CS5bC:156/128:SAR",
-      "quantity": 1,
+      "code": "CS4aC · 173/132",
+      "group": "Eeveelutions",
+      "background": "#e1e4e2",
+      "artwork": {
+        "note": "English printing (same artwork)",
+        "v3Assets": [
+          "umbreon-vmax.jpg"
+        ],
+        "trackerFiles": [
+          "umbreon-vmax.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CS4aC:173/132:alt-art",
+            "quantity": 1,
+            "name": "Umbreon VMAX",
+            "language": "zh-CN",
+            "set_code": "CS4aC",
+            "card_number": "173/132",
+            "rarity": "HR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Umbreon VMAX — CS4aC 173/132 HR (Moonbreon)",
+        "short": "Moonbreon",
+        "call": "BUY NOW",
+        "trend": "Back below target",
+        "medianText": "~$820",
+        "coverage": "2026 · ~1 sale/week (PriceCharting)",
+        "targetText": "≤ $750 — $749.88 qualifies (condition unspecified)"
+      }
+    },
+    {
+      "id": "14",
+      "status": "active",
+      "displayOrder": 12,
+      "slug": "suicune-v",
       "name": "Suicune V",
-      "language": "zh-CN",
-      "set_code": "CS5bC",
-      "card_number": "156/128",
-      "rarity": "SAR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Suicune V — CS5bC 156/128 SAR",
-    "short": "Suicune V",
-    "call": "FAIR",
-    "trend": "Added Dec 29 — Chinese cheaper",
-    "medianText": "$34.39 (Sep–Dec, headline)",
-    "coverage": "Jan–Dec 2026 · 23 sales (PikaQian headlines)",
-    "targetText": "≤ $34 provisional — $37.96 does not qualify"
-   }
-  },
-  {
-   "id": "15",
-   "status": "active",
-   "displayOrder": 13,
-   "slug": "raikou-v",
-   "name": "Raikou V",
-   "code": "CS6aC · 156/131",
-   "group": "Legendary beasts",
-   "background": "#e8e2cf",
-   "artwork": {
-    "note": "Simplified Chinese printing",
-    "v3Assets": [
-     "raikou-v.jpg"
-    ],
-    "trackerFiles": [
-     "raikou-v.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CS6aC:156/131:SAR",
-      "quantity": 1,
+      "code": "CS5bC · 156/128",
+      "group": "Legendary beasts",
+      "background": "#d9e4ec",
+      "artwork": {
+        "note": "Simplified Chinese printing",
+        "v3Assets": [
+          "suicune-v.jpg"
+        ],
+        "trackerFiles": [
+          "suicune-v.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CS5bC:156/128:SAR",
+            "quantity": 1,
+            "name": "Suicune V",
+            "language": "zh-CN",
+            "set_code": "CS5bC",
+            "card_number": "156/128",
+            "rarity": "SAR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Suicune V — CS5bC 156/128 SAR",
+        "short": "Suicune V",
+        "call": "FAIR",
+        "trend": "Added Dec 29 — Chinese cheaper",
+        "medianText": "$34.39 (Sep–Dec, headline)",
+        "coverage": "Jan–Dec 2026 · 23 sales (PikaQian headlines)",
+        "targetText": "≤ $34 provisional — $37.96 does not qualify"
+      }
+    },
+    {
+      "id": "15",
+      "status": "active",
+      "displayOrder": 13,
+      "slug": "raikou-v",
       "name": "Raikou V",
-      "language": "zh-CN",
-      "set_code": "CS6aC",
-      "card_number": "156/131",
-      "rarity": "SAR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Raikou V — CS6aC 156/131 SAR",
-    "short": "Raikou V",
-    "call": "WAIT",
-    "trend": "Added Dec 29 — ask above solds",
-    "medianText": "$19.50 (Sep–Dec, headline)",
-    "coverage": "Jan–Dec 2026 · 22 sales (PikaQian headlines)",
-    "targetText": "≤ $23 provisional — $28.77 does not qualify"
-   }
-  },
-  {
-   "id": "16",
-   "status": "active",
-   "displayOrder": 14,
-   "slug": "entei-v",
-   "name": "Entei V",
-   "code": "CS6aC · 154/131",
-   "group": "Legendary beasts",
-   "background": "#ecdfd1",
-   "artwork": {
-    "note": "Simplified Chinese printing",
-    "v3Assets": [
-     "entei-v.jpg"
-    ],
-    "trackerFiles": [
-     "entei-v.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CS6aC:154/131:SAR",
-      "quantity": 1,
+      "code": "CS6aC · 156/131",
+      "group": "Legendary beasts",
+      "background": "#e8e2cf",
+      "artwork": {
+        "note": "Simplified Chinese printing",
+        "v3Assets": [
+          "raikou-v.jpg"
+        ],
+        "trackerFiles": [
+          "raikou-v.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CS6aC:156/131:SAR",
+            "quantity": 1,
+            "name": "Raikou V",
+            "language": "zh-CN",
+            "set_code": "CS6aC",
+            "card_number": "156/131",
+            "rarity": "SAR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Raikou V — CS6aC 156/131 SAR",
+        "short": "Raikou V",
+        "call": "WAIT",
+        "trend": "Added Dec 29 — ask above solds",
+        "medianText": "$19.50 (Sep–Dec, headline)",
+        "coverage": "Jan–Dec 2026 · 22 sales (PikaQian headlines)",
+        "targetText": "≤ $23 provisional — $28.77 does not qualify"
+      }
+    },
+    {
+      "id": "16",
+      "status": "active",
+      "displayOrder": 14,
+      "slug": "entei-v",
       "name": "Entei V",
-      "language": "zh-CN",
-      "set_code": "CS6aC",
-      "card_number": "154/131",
-      "rarity": "SAR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Entei V — CS6aC 154/131 SAR",
-    "short": "Entei V",
-    "call": "FAIR",
-    "trend": "Added Dec 29 — Chinese cheaper",
-    "medianText": "$21.00 (2026, headline)",
-    "coverage": "Jan–Dec 2026 · 21 sales (PikaQian headlines)",
-    "targetText": "≤ $24 provisional — $27.99 does not qualify"
-   }
-  },
-  {
-   "id": "17",
-   "status": "active",
-   "displayOrder": 15,
-   "slug": "charizard-vstar-sar",
-   "name": "Charizard VSTAR SAR",
-   "code": "SWSH262 · Promo (EN)",
-   "group": "Special releases",
-   "background": "#eaded0",
-   "artwork": {
-    "note": "English printing",
-    "v3Assets": [
-     "charizard-vstar-sar.jpg"
-    ],
-    "trackerFiles": [
-     "charizard-vstar-sar.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "en:SWSH262:promo:SAR-art",
-      "quantity": 1,
-      "name": "Charizard VSTAR",
-      "language": "en",
-      "set_code": "SWSH Promo",
-      "card_number": "SWSH262",
-      "rarity": "Promo",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Charizard VSTAR SAR — SWSH262 Promo (English)",
-    "short": "Charizard VSTAR",
-    "call": "FAIR",
-    "trend": "Added Dec 29 — English cheapest",
-    "medianText": "$64.95 (30d eBay sold median)",
-    "coverage": "Dec 2026 dated sales (13) + 30d aggregators",
-    "targetText": "≤ $60 provisional — $64.99 headline does not qualify"
-   }
-  },
-  {
-   "id": "18",
-   "status": "active",
-   "displayOrder": 16,
-   "slug": "mewtwo-vstar-sar",
-   "name": "Mewtwo VSTAR SAR",
-   "code": "s12a · 221/172 (JP)",
-   "group": "Special releases",
-   "background": "#e3dcec",
-   "artwork": {
-    "note": "English printing (same artwork)",
-    "v3Assets": [
-     "mewtwo-vstar-sar.jpg"
-    ],
-    "trackerFiles": [
-     "mewtwo-vstar-sar.jpg"
-    ]
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "ja:s12a:221/172:SAR",
-      "quantity": 1,
-      "name": "Mewtwo VSTAR",
-      "language": "ja",
-      "set_code": "s12a",
-      "card_number": "221/172",
-      "rarity": "SAR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Mewtwo VSTAR SAR — s12a 221/172 (Japanese)",
-    "short": "Mewtwo VSTAR",
-    "call": "FAIR",
-    "trend": "Added Dec 29 — Japanese cheapest",
-    "medianText": "$93.99 (Dec, headline)",
-    "coverage": "Jun + Dec 2026 aggregator sales",
-    "targetText": "≤ $98 provisional — $108.00 does not qualify"
-   }
-  },
-  {
-   "id": "3",
-   "status": "archived",
-   "displayOrder": null,
-   "slug": "pikachu-vw",
-   "name": "Pikachu VW ID.3",
-   "code": "066/S-P · Promo",
-   "group": "Special releases",
-   "background": "#eee3c6",
-   "archivedOn": "2026-12-29",
-   "archiveReason": "Removed at user request Dec 29, 2026",
-   "artwork": {
-    "note": "No artwork available in the source snapshot",
-    "v3Assets": [],
-    "trackerFiles": []
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "ja:promo:066/S-P:vw-id3",
-      "quantity": 1,
+      "code": "CS6aC · 154/131",
+      "group": "Legendary beasts",
+      "background": "#ecdfd1",
+      "artwork": {
+        "note": "Simplified Chinese printing",
+        "v3Assets": [
+          "entei-v.jpg"
+        ],
+        "trackerFiles": [
+          "entei-v.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CS6aC:154/131:SAR",
+            "quantity": 1,
+            "name": "Entei V",
+            "language": "zh-CN",
+            "set_code": "CS6aC",
+            "card_number": "154/131",
+            "rarity": "SAR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Entei V — CS6aC 154/131 SAR",
+        "short": "Entei V",
+        "call": "FAIR",
+        "trend": "Added Dec 29 — Chinese cheaper",
+        "medianText": "$21.00 (2026, headline)",
+        "coverage": "Jan–Dec 2026 · 21 sales (PikaQian headlines)",
+        "targetText": "≤ $24 provisional — $27.99 does not qualify"
+      }
+    },
+    {
+      "id": "17",
+      "status": "active",
+      "displayOrder": 15,
+      "slug": "charizard-vstar-sar",
+      "name": "Charizard VSTAR SAR",
+      "code": "SWSH262 · Promo (EN)",
+      "group": "Special releases",
+      "background": "#eaded0",
+      "artwork": {
+        "note": "English printing",
+        "v3Assets": [
+          "charizard-vstar-sar.jpg"
+        ],
+        "trackerFiles": [
+          "charizard-vstar-sar.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "en:SWSH262:promo:SAR-art",
+            "quantity": 1,
+            "name": "Charizard VSTAR",
+            "language": "en",
+            "set_code": "SWSH Promo",
+            "card_number": "SWSH262",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Charizard VSTAR SAR — SWSH262 Promo (English)",
+        "short": "Charizard VSTAR",
+        "call": "FAIR",
+        "trend": "Added Dec 29 — English cheapest",
+        "medianText": "$64.95 (30d eBay sold median)",
+        "coverage": "Dec 2026 dated sales (13) + 30d aggregators",
+        "targetText": "≤ $60 provisional — $64.99 headline does not qualify"
+      }
+    },
+    {
+      "id": "18",
+      "status": "active",
+      "displayOrder": 16,
+      "slug": "mewtwo-vstar-sar",
+      "name": "Mewtwo VSTAR SAR",
+      "code": "s12a · 221/172 (JP)",
+      "group": "Special releases",
+      "background": "#e3dcec",
+      "artwork": {
+        "note": "English printing (same artwork)",
+        "v3Assets": [
+          "mewtwo-vstar-sar.jpg"
+        ],
+        "trackerFiles": [
+          "mewtwo-vstar-sar.jpg"
+        ]
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "ja:s12a:221/172:SAR",
+            "quantity": 1,
+            "name": "Mewtwo VSTAR",
+            "language": "ja",
+            "set_code": "s12a",
+            "card_number": "221/172",
+            "rarity": "SAR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Mewtwo VSTAR SAR — s12a 221/172 (Japanese)",
+        "short": "Mewtwo VSTAR",
+        "call": "FAIR",
+        "trend": "Added Dec 29 — Japanese cheapest",
+        "medianText": "$93.99 (Dec, headline)",
+        "coverage": "Jun + Dec 2026 aggregator sales",
+        "targetText": "≤ $98 provisional — $108.00 does not qualify"
+      }
+    },
+    {
+      "id": "3",
+      "status": "archived",
+      "displayOrder": null,
+      "slug": "pikachu-vw",
       "name": "Pikachu VW ID.3",
-      "language": "ja",
-      "set_code": "S-P",
-      "card_number": "066/S-P",
-      "rarity": "Promo",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Pikachu — 066/S-P VW ID.3 Promo",
-    "short": "Pikachu"
-   }
-  },
-  {
-   "id": "4",
-   "status": "archived",
-   "displayOrder": null,
-   "slug": "sylveon-v",
-   "name": "Sylveon V",
-   "code": "CS4aC · 148/132",
-   "group": "Eeveelutions",
-   "background": "#e9dfe4",
-   "archivedOn": "2026-12-22",
-   "archiveReason": "Purchased by user Dec 20, 2026",
-   "artwork": {
-    "note": "Reference printing; same artwork",
-    "v3Assets": [],
-    "trackerFiles": []
-   },
-   "identity": {
-    "components": [
-     {
-      "card_id": "zh-CN:CS4aC:148/132:SR",
-      "quantity": 1,
+      "code": "066/S-P · Promo",
+      "group": "Special releases",
+      "background": "#eee3c6",
+      "archivedOn": "2026-12-29",
+      "archiveReason": "Removed at user request Dec 29, 2026",
+      "artwork": {
+        "note": "No artwork available in the source snapshot",
+        "v3Assets": [],
+        "trackerFiles": []
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "ja:promo:066/S-P:vw-id3",
+            "quantity": 1,
+            "name": "Pikachu VW ID.3",
+            "language": "ja",
+            "set_code": "S-P",
+            "card_number": "066/S-P",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Pikachu — 066/S-P VW ID.3 Promo",
+        "short": "Pikachu"
+      }
+    },
+    {
+      "id": "4",
+      "status": "archived",
+      "displayOrder": null,
+      "slug": "sylveon-v",
       "name": "Sylveon V",
-      "language": "zh-CN",
-      "set_code": "CS4aC",
-      "card_number": "148/132",
-      "rarity": "SR",
-      "identity_status": "source-mapped"
-     }
-    ]
-   },
-   "tracker": {
-    "name": "Sylveon V — CS4aC 148/132 SR",
-    "short": "Sylveon V"
-   }
-  }
- ],
- "anniversary": [
-  {
-   "key": "articuno",
-   "name": "Articuno — Illustration Rare",
-   "status": "active",
-   "enSeries": "30EN-132",
-   "cnSeries": "30CN-107",
-   "enNumber": "132/128",
-   "cnNumber": "107/103"
-  },
-  {
-   "key": "pika149",
-   "name": "Pikachu ex — Pika-Pika Parade SIR",
-   "status": "active",
-   "enSeries": "30EN-149",
-   "cnSeries": "30CN-126",
-   "enNumber": "149/128",
-   "cnNumber": "126/103"
-  },
-  {
-   "key": "pika150",
-   "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-   "status": "active",
-   "enSeries": "30EN-150",
-   "cnSeries": "30CN-127",
-   "enNumber": "150/128",
-   "cnNumber": "127/103"
-  },
-  {
-   "key": "sylveon153",
-   "name": "Sylveon ex SIR",
-   "status": "active",
-   "enSeries": "30EN-153",
-   "cnSeries": "30CN-130",
-   "enNumber": "153/128",
-   "cnNumber": "130/103"
-  },
-  {
-   "key": "gengar154",
-   "name": "Gengar ex SIR",
-   "status": "active",
-   "enSeries": "30EN-154",
-   "cnSeries": "30CN-131",
-   "enNumber": "154/128",
-   "cnNumber": "131/103"
-  },
-  {
-   "key": "tyranitar",
-   "name": "Dark Tyranitar — Classic Collection",
-   "status": "active",
-   "enSeries": "30EN-TAR",
-   "cnSeries": "30CN-144",
-   "enNumber": "19/109 (Classic)",
-   "cnNumber": "144/103"
-  },
-  {
-   "key": "pikachu028",
-   "name": "Pikachu (sowsow) — Illustration Rare",
-   "status": "archived",
-   "archived_on": "2026-11-01",
-   "en_series": "30EN-028",
-   "cn_series": "30CN-028",
-   "en_number": "028/128",
-   "cn_number": "028/103"
-  },
-  {
-   "key": "mew152",
-   "name": "Mew ex SIR",
-   "status": "archived",
-   "archived_on": "2026-11-01",
-   "en_series": "30EN-152",
-   "cn_series": "30CN-129",
-   "en_number": "152/128",
-   "cn_number": "129/103"
-  }
- ]
+      "code": "CS4aC · 148/132",
+      "group": "Eeveelutions",
+      "background": "#e9dfe4",
+      "archivedOn": "2026-12-22",
+      "archiveReason": "Purchased by user Dec 20, 2026",
+      "artwork": {
+        "note": "Reference printing; same artwork",
+        "v3Assets": [],
+        "trackerFiles": []
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "zh-CN:CS4aC:148/132:SR",
+            "quantity": 1,
+            "name": "Sylveon V",
+            "language": "zh-CN",
+            "set_code": "CS4aC",
+            "card_number": "148/132",
+            "rarity": "SR",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Sylveon V — CS4aC 148/132 SR",
+        "short": "Sylveon V"
+      }
+    },
+    {
+      "id": "19",
+      "status": "active",
+      "displayOrder": 17,
+      "slug": "leafeon-bw87",
+      "name": "Leafeon",
+      "code": "BW87 · English promo",
+      "group": "Sylveon Collection (2013)",
+      "background": "#dce8d3",
+      "addedOn": "2026-12-30",
+      "artwork": {
+        "note": "English printing (official card scan)",
+        "v3Assets": [
+          "leafeon-bw87.jpg"
+        ],
+        "trackerFiles": [
+          "leafeon-bw87.jpg"
+        ],
+        "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/BWP/BWP_EN_BW87.png"
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "en:BWP:BW87:promo",
+            "quantity": 1,
+            "name": "Leafeon",
+            "language": "en",
+            "set_code": "BWP",
+            "card_number": "BW87",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Leafeon — BW87 English promo",
+        "short": "Leafeon BW87",
+        "call": "WAIT",
+        "trend": "Awaiting first verified market check",
+        "medianText": "Not yet researched",
+        "coverage": "Added Dec 30, 2026; raw English sold comps and delivered asks pending",
+        "targetText": null
+      }
+    },
+    {
+      "id": "20",
+      "status": "active",
+      "displayOrder": 18,
+      "slug": "flareon-bw88",
+      "name": "Flareon",
+      "code": "BW88 · English promo",
+      "group": "Sylveon Collection (2013)",
+      "background": "#f0dfd3",
+      "addedOn": "2026-12-30",
+      "artwork": {
+        "note": "English printing (official card scan)",
+        "v3Assets": [
+          "flareon-bw88.jpg"
+        ],
+        "trackerFiles": [
+          "flareon-bw88.jpg"
+        ],
+        "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/BWP/BWP_EN_BW88.png"
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "en:BWP:BW88:promo",
+            "quantity": 1,
+            "name": "Flareon",
+            "language": "en",
+            "set_code": "BWP",
+            "card_number": "BW88",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Flareon — BW88 English promo",
+        "short": "Flareon BW88",
+        "call": "WAIT",
+        "trend": "Awaiting first verified market check",
+        "medianText": "Not yet researched",
+        "coverage": "Added Dec 30, 2026; raw English sold comps and delivered asks pending",
+        "targetText": null
+      }
+    },
+    {
+      "id": "21",
+      "status": "active",
+      "displayOrder": 19,
+      "slug": "vaporeon-bw89",
+      "name": "Vaporeon",
+      "code": "BW89 · English promo",
+      "group": "Sylveon Collection (2013)",
+      "background": "#dae8ef",
+      "addedOn": "2026-12-30",
+      "artwork": {
+        "note": "English printing (official card scan)",
+        "v3Assets": [
+          "vaporeon-bw89.jpg"
+        ],
+        "trackerFiles": [
+          "vaporeon-bw89.jpg"
+        ],
+        "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/BWP/BWP_EN_BW89.png"
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "en:BWP:BW89:promo",
+            "quantity": 1,
+            "name": "Vaporeon",
+            "language": "en",
+            "set_code": "BWP",
+            "card_number": "BW89",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Vaporeon — BW89 English promo",
+        "short": "Vaporeon BW89",
+        "call": "WAIT",
+        "trend": "Awaiting first verified market check",
+        "medianText": "Not yet researched",
+        "coverage": "Added Dec 30, 2026; raw English sold comps and delivered asks pending",
+        "targetText": null
+      }
+    },
+    {
+      "id": "22",
+      "status": "active",
+      "displayOrder": 20,
+      "slug": "glaceon-bw90",
+      "name": "Glaceon",
+      "code": "BW90 · English promo",
+      "group": "Sylveon Collection (2013)",
+      "background": "#dcebec",
+      "addedOn": "2026-12-30",
+      "artwork": {
+        "note": "English printing (official card scan)",
+        "v3Assets": [
+          "glaceon-bw90.jpg"
+        ],
+        "trackerFiles": [
+          "glaceon-bw90.jpg"
+        ],
+        "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/BWP/BWP_EN_BW90.png"
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "en:BWP:BW90:promo",
+            "quantity": 1,
+            "name": "Glaceon",
+            "language": "en",
+            "set_code": "BWP",
+            "card_number": "BW90",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Glaceon — BW90 English promo",
+        "short": "Glaceon BW90",
+        "call": "WAIT",
+        "trend": "Awaiting first verified market check",
+        "medianText": "Not yet researched",
+        "coverage": "Added Dec 30, 2026; raw English sold comps and delivered asks pending",
+        "targetText": null
+      }
+    },
+    {
+      "id": "23",
+      "status": "active",
+      "displayOrder": 21,
+      "slug": "jolteon-bw91",
+      "name": "Jolteon",
+      "code": "BW91 · English promo",
+      "group": "Sylveon Collection (2013)",
+      "background": "#f1e8cd",
+      "addedOn": "2026-12-30",
+      "artwork": {
+        "note": "English printing (official card scan)",
+        "v3Assets": [
+          "jolteon-bw91.jpg"
+        ],
+        "trackerFiles": [
+          "jolteon-bw91.jpg"
+        ],
+        "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/BWP/BWP_EN_BW91.png"
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "en:BWP:BW91:promo",
+            "quantity": 1,
+            "name": "Jolteon",
+            "language": "en",
+            "set_code": "BWP",
+            "card_number": "BW91",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Jolteon — BW91 English promo",
+        "short": "Jolteon BW91",
+        "call": "WAIT",
+        "trend": "Awaiting first verified market check",
+        "medianText": "Not yet researched",
+        "coverage": "Added Dec 30, 2026; raw English sold comps and delivered asks pending",
+        "targetText": null
+      }
+    },
+    {
+      "id": "24",
+      "status": "active",
+      "displayOrder": 22,
+      "slug": "espeon-bw92",
+      "name": "Espeon",
+      "code": "BW92 · English promo",
+      "group": "Sylveon Collection (2013)",
+      "background": "#e6dfed",
+      "addedOn": "2026-12-30",
+      "artwork": {
+        "note": "English printing (official card scan)",
+        "v3Assets": [
+          "espeon-bw92.jpg"
+        ],
+        "trackerFiles": [
+          "espeon-bw92.jpg"
+        ],
+        "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/BWP/BWP_EN_BW92.png"
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "en:BWP:BW92:promo",
+            "quantity": 1,
+            "name": "Espeon",
+            "language": "en",
+            "set_code": "BWP",
+            "card_number": "BW92",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Espeon — BW92 English promo",
+        "short": "Espeon BW92",
+        "call": "WAIT",
+        "trend": "Awaiting first verified market check",
+        "medianText": "Not yet researched",
+        "coverage": "Added Dec 30, 2026; raw English sold comps and delivered asks pending",
+        "targetText": null
+      }
+    },
+    {
+      "id": "25",
+      "status": "active",
+      "displayOrder": 23,
+      "slug": "umbreon-bw93",
+      "name": "Umbreon",
+      "code": "BW93 · English promo",
+      "group": "Sylveon Collection (2013)",
+      "background": "#e0e4e6",
+      "addedOn": "2026-12-30",
+      "artwork": {
+        "note": "English printing (official card scan)",
+        "v3Assets": [
+          "umbreon-bw93.jpg"
+        ],
+        "trackerFiles": [
+          "umbreon-bw93.jpg"
+        ],
+        "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/BWP/BWP_EN_BW93.png"
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "en:BWP:BW93:promo",
+            "quantity": 1,
+            "name": "Umbreon",
+            "language": "en",
+            "set_code": "BWP",
+            "card_number": "BW93",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Umbreon — BW93 English promo",
+        "short": "Umbreon BW93",
+        "call": "WAIT",
+        "trend": "Awaiting first verified market check",
+        "medianText": "Not yet researched",
+        "coverage": "Added Dec 30, 2026; raw English sold comps and delivered asks pending",
+        "targetText": null
+      }
+    },
+    {
+      "id": "26",
+      "status": "active",
+      "displayOrder": 24,
+      "slug": "eevee-bw94",
+      "name": "Eevee",
+      "code": "BW94 · English promo",
+      "group": "Sylveon Collection (2013)",
+      "background": "#eddfd0",
+      "addedOn": "2026-12-30",
+      "artwork": {
+        "note": "English printing (official card scan)",
+        "v3Assets": [
+          "eevee-bw94.jpg"
+        ],
+        "trackerFiles": [
+          "eevee-bw94.jpg"
+        ],
+        "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/BWP/BWP_EN_BW94.png"
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "en:BWP:BW94:promo",
+            "quantity": 1,
+            "name": "Eevee",
+            "language": "en",
+            "set_code": "BWP",
+            "card_number": "BW94",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Eevee — BW94 English promo",
+        "short": "Eevee BW94",
+        "call": "WAIT",
+        "trend": "Awaiting first verified market check",
+        "medianText": "Not yet researched",
+        "coverage": "Added Dec 30, 2026; raw English sold comps and delivered asks pending",
+        "targetText": null
+      }
+    },
+    {
+      "id": "27",
+      "status": "active",
+      "displayOrder": 25,
+      "slug": "sylveon-xy04",
+      "name": "Sylveon",
+      "code": "XY04 · English promo",
+      "group": "Sylveon Collection (2013)",
+      "background": "#f0e1e7",
+      "addedOn": "2026-12-30",
+      "artwork": {
+        "note": "English printing (official card scan)",
+        "v3Assets": [
+          "sylveon-xy04.jpg"
+        ],
+        "trackerFiles": [
+          "sylveon-xy04.jpg"
+        ],
+        "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/XYP/XYP_EN_XY04.png"
+      },
+      "identity": {
+        "components": [
+          {
+            "card_id": "en:XYP:XY04:promo",
+            "quantity": 1,
+            "name": "Sylveon",
+            "language": "en",
+            "set_code": "XYP",
+            "card_number": "XY04",
+            "rarity": "Promo",
+            "identity_status": "source-mapped"
+          }
+        ]
+      },
+      "tracker": {
+        "name": "Sylveon — XY04 English promo",
+        "short": "Sylveon XY04",
+        "call": "WAIT",
+        "trend": "Awaiting first verified market check",
+        "medianText": "Not yet researched",
+        "coverage": "Added Dec 30, 2026; raw English sold comps and delivered asks pending",
+        "targetText": null
+      }
+    }
+  ],
+  "anniversary": [
+    {
+      "key": "articuno",
+      "name": "Articuno — Illustration Rare",
+      "status": "active",
+      "enSeries": "30EN-132",
+      "cnSeries": "30CN-107",
+      "enNumber": "132/128",
+      "cnNumber": "107/103"
+    },
+    {
+      "key": "pika149",
+      "name": "Pikachu ex — Pika-Pika Parade SIR",
+      "status": "active",
+      "enSeries": "30EN-149",
+      "cnSeries": "30CN-126",
+      "enNumber": "149/128",
+      "cnNumber": "126/103"
+    },
+    {
+      "key": "pika150",
+      "name": "Pikachu ex — Zip-Zap Frenzy SIR",
+      "status": "active",
+      "enSeries": "30EN-150",
+      "cnSeries": "30CN-127",
+      "enNumber": "150/128",
+      "cnNumber": "127/103"
+    },
+    {
+      "key": "sylveon153",
+      "name": "Sylveon ex SIR",
+      "status": "active",
+      "enSeries": "30EN-153",
+      "cnSeries": "30CN-130",
+      "enNumber": "153/128",
+      "cnNumber": "130/103"
+    },
+    {
+      "key": "gengar154",
+      "name": "Gengar ex SIR",
+      "status": "active",
+      "enSeries": "30EN-154",
+      "cnSeries": "30CN-131",
+      "enNumber": "154/128",
+      "cnNumber": "131/103"
+    },
+    {
+      "key": "tyranitar",
+      "name": "Dark Tyranitar — Classic Collection",
+      "status": "active",
+      "enSeries": "30EN-TAR",
+      "cnSeries": "30CN-144",
+      "enNumber": "19/109 (Classic)",
+      "cnNumber": "144/103"
+    },
+    {
+      "key": "pikachu028",
+      "name": "Pikachu (sowsow) — Illustration Rare",
+      "status": "archived",
+      "archived_on": "2026-11-01",
+      "en_series": "30EN-028",
+      "cn_series": "30CN-028",
+      "en_number": "028/128",
+      "cn_number": "028/103"
+    },
+    {
+      "key": "mew152",
+      "name": "Mew ex SIR",
+      "status": "archived",
+      "archived_on": "2026-11-01",
+      "en_series": "30EN-152",
+      "cn_series": "30CN-129",
+      "en_number": "152/128",
+      "cn_number": "129/103"
+    }
+  ]
 }
