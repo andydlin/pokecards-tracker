@@ -87,6 +87,25 @@ function parseMuseSnapshot(html,baseline){
 // index.html extraction -> immutable Dec 28, 2026 baseline.
 let POKEWATCH_CATALOG_VIEWS=null;
 function isCents(v){return Number.isSafeInteger(v)&&v>0&&v<=100000000}
+function isCentsOrZero(v){return Number.isSafeInteger(v)&&v>=0&&v<=100000000}
+// Recorded listings (Dec 30, 2026): additive market.json field. Absent in
+// older market data / legacy / baseline paths -> empty list, never a crash.
+// Each row is date-labelled evidence, not a live-verified offer.
+function parseListings(row){
+  if(row.listings===undefined)return[];
+  requireMuse(Array.isArray(row.listings)&&row.listings.length<=20,'invalid listings');
+  return row.listings.map(l=>{
+    requireMuse(l&&typeof l.seller==='string'&&l.seller&&isCents(l.totalCents),'invalid listing');
+    requireMuse(l.itemCents===null||isCentsOrZero(l.itemCents),'invalid listing item price');
+    requireMuse(l.shippingCents===null||isCentsOrZero(l.shippingCents),'invalid listing shipping');
+    requireMuse(l.condition===null||typeof l.condition==='string','invalid listing condition');
+    requireMuse(l.url===null||(typeof l.url==='string'&&l.url.startsWith('https://www.ebay.com/')),'invalid listing url');
+    requireMuse(isISODate(l.checkedOn),'invalid listing checked date');
+    requireMuse(['last-recorded','runner-up','headline-only'].includes(l.status),'invalid listing status');
+    requireMuse(l.note===null||typeof l.note==='string','invalid listing note');
+    return {seller:l.seller,totalCents:l.totalCents,itemCents:l.itemCents,shippingCents:l.shippingCents,condition:l.condition,url:l.url,checkedOn:l.checkedOn,status:l.status,note:l.note};
+  });
+}
 function isPeriod(s){return typeof s==='string'&&/^\d{4}-(0[1-9]|1[0-2])$/.test(s)}
 function nextPeriod(p){let y=Number(p.slice(0,4)),m=Number(p.slice(5,7))+1;if(m>12){y++;m=1}return y+'-'+String(m).padStart(2,'0')}
 function parseSharedCatalog(catalog,market,baseline){
@@ -157,7 +176,8 @@ function parseSharedCatalog(catalog,market,baseline){
       asked,months,
       changeSincePrevious:changeMeasure(asked.at(-2),asked.at(-1)),
       changeSinceFirst:changeMeasure(asked[0],asked.at(-1)),
-      verified30dMedianCents:null,verified90dMedianCents:null
+      verified30dMedianCents:null,verified90dMedianCents:null,
+      listings:parseListings(row)
     };
   }
   requireMuse(Array.isArray(market.anniversaryPairs),'invalid anniversary pairs');
@@ -190,7 +210,7 @@ function parseSharedCatalog(catalog,market,baseline){
     verified_transactions:0
   };
   out.counts.monthly_gaps=out.counts.monthly_slots-out.counts.monthly_medians;
-  const views=active.map(e=>[e.id,e.slug,e.name,e.code,e.group,e.artwork.note,e.background,e.artwork.v3Assets,e.tracker?.call||null,e.tracker?.targetText||null]);
+  const views=active.map(e=>[e.id,e.slug,e.name,e.code,e.group,e.artwork.note,e.background,e.artwork.v3Assets,e.tracker?.call||null,e.tracker?.targetText||null,e.tracker?.idealCents??null,e.tracker?.maximumCents??null]);
   return {release:out,views};
 }
 async function fetchJson(path){

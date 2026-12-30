@@ -67,7 +67,31 @@
     }
    ],
    "currentAskCents": 55705,
-   "listingUrl": "https://www.ebay.com/itm/860270305357"
+   "listingUrl": "https://www.ebay.com/itm/860270305357",
+   "listings": [
+    {
+     "seller": "col_797504",
+     "totalCents": 55705,
+     "itemCents": 55000,
+     "shippingCents": 705,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/860270305357",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Or Best Offer; photo-verified SC 171/151 AR; seller 100% but only 4 feedback"
+    },
+    {
+     "seller": "NovaMint TCG",
+     "totalCents": 58090,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": "UK pokehaunters $574.13 import not shown skipped"
+    }
+   ]
   },
   "1": {
    "asked": [
@@ -215,7 +239,42 @@
     }
    ],
    "currentAskCents": 7459,
-   "listingUrl": "https://www.ebay.com/itm/287773896606"
+   "listingUrl": "https://www.ebay.com/itm/287773896606",
+   "listings": [
+    {
+     "seller": "dwgaming",
+     "totalCents": 7459,
+     "itemCents": 6489,
+     "shippingCents": 970,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/287773896606",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Photo-verified 132/127 SR alt art"
+    },
+    {
+     "seller": "vanvalkenburg",
+     "totalCents": 7499,
+     "itemCents": 7499,
+     "shippingCents": 0,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": "Free shipping, Or Best Offer"
+    },
+    {
+     "seller": "TCGcard-China",
+     "totalCents": 7770,
+     "itemCents": 7770,
+     "shippingCents": 0,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/157479086358",
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": "Reference listing, Last one, Or Best Offer, photo-verified"
+    }
+   ]
   },
   "2": {
    "asked": [
@@ -363,7 +422,31 @@
     }
    ],
    "currentAskCents": 11609,
-   "listingUrl": "https://www.ebay.com/itm/397222608955"
+   "listingUrl": "https://www.ebay.com/itm/397222608955",
+   "listings": [
+    {
+     "seller": "pokevalut8",
+     "totalCents": 11609,
+     "itemCents": 11609,
+     "shippingCents": 0,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/397222608955",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Free shipping"
+    },
+    {
+     "seller": "benisfwm (FWM)",
+     "totalCents": 11799,
+     "itemCents": 11799,
+     "shippingCents": 0,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": "Free shipping, Or Best Offer"
+    }
+   ]
   },
   "5": {
    "asked": [
@@ -511,7 +594,31 @@
     }
    ],
    "currentAskCents": 5215,
-   "listingUrl": "https://www.ebay.com/itm/820519872750"
+   "listingUrl": "https://www.ebay.com/itm/820519872750",
+   "listings": [
+    {
+     "seller": "fuzhoufengningjie-0",
+     "totalCents": 5215,
+     "itemCents": 5215,
+     "shippingCents": 0,
+     "condition": "NM or better",
+     "url": "https://www.ebay.com/itm/820519872750",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Free shipping; FLAG 0-feedback seller"
+    },
+    {
+     "seller": "benisfwm",
+     "totalCents": 5499,
+     "itemCents": 5499,
+     "shippingCents": 0,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": "Free shipping, Or Best Offer"
+    }
+   ]
   },
   "6": {
    "asked": [
@@ -659,7 +766,31 @@
     }
    ],
    "currentAskCents": 4956,
-   "listingUrl": "https://www.ebay.com/itm/206795748078"
+   "listingUrl": "https://www.ebay.com/itm/206795748078",
+   "listings": [
+    {
+     "seller": "zova-tcg",
+     "totalCents": 4956,
+     "itemCents": 4956,
+     "shippingCents": 0,
+     "condition": "NM (title)",
+     "url": "https://www.ebay.com/itm/206795748078",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Free shipping, Or Best Offer; FLAG 0% seller"
+    },
+    {
+     "seller": "benisfwm",
+     "totalCents": 5299,
+     "itemCents": 5299,
+     "shippingCents": 0,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": "Established seller; free shipping, Or Best Offer (fuzhoufengningjie-0 $51.49 0-feedback also recorded)"
+    }
+   ]
   },
   "7": {
    "asked": [
@@ -807,7 +938,31 @@
     }
    ],
    "currentAskCents": 4349,
-   "listingUrl": "https://www.ebay.com/itm/820524039693"
+   "listingUrl": "https://www.ebay.com/itm/820524039693",
+   "listings": [
+    {
+     "seller": "fuzhoufengningjie-0",
+     "totalCents": 4349,
+     "itemCents": 4349,
+     "shippingCents": 0,
+     "condition": "NM or better",
+     "url": "https://www.ebay.com/itm/820524039693",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Free shipping; FLAG 0-feedback seller"
+    },
+    {
+     "seller": "a1860618",
+     "totalCents": 4859,
+     "itemCents": 4859,
+     "shippingCents": 0,
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": "Free shipping"
+    }
+   ]
   },
   "8": {
    "asked": [
@@ -955,7 +1110,31 @@
     }
    ],
    "currentAskCents": 5163,
-   "listingUrl": "https://www.ebay.com/itm/227288665529"
+   "listingUrl": "https://www.ebay.com/itm/227288665529",
+   "listings": [
+    {
+     "seller": "dr_raffy",
+     "totalCents": 5163,
+     "itemCents": 4500,
+     "shippingCents": 663,
+     "condition": "sealed (numbers not legible in photo)",
+     "url": "https://www.ebay.com/itm/227288665529",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Or Best Offer; photo shows all three sealed Chinese VMAX cards, numbers not legible — flag"
+    },
+    {
+     "seller": "Deck&Dice Haven HK",
+     "totalCents": 5676,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "confirmed-text",
+     "url": null,
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": "Confirmed-text listing"
+    }
+   ]
   },
   "9-single": {
    "asked": [
@@ -1103,7 +1282,31 @@
     }
    ],
    "currentAskCents": 1500,
-   "listingUrl": "https://www.ebay.com/itm/860269911924"
+   "listingUrl": "https://www.ebay.com/itm/860269911924",
+   "listings": [
+    {
+     "seller": "cv3d-86",
+     "totalCents": 1500,
+     "itemCents": 1500,
+     "shippingCents": 0,
+     "condition": "unspecified",
+     "url": "https://www.ebay.com/itm/860269911924",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Free shipping, Or Best Offer; photo-verified single SC 245/208; seller 100%, 45 feedback; condition unspecified"
+    },
+    {
+     "seller": "ctptcg-50",
+     "totalCents": 1933,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": null
+    }
+   ]
   },
   "9-set": {
    "asked": [
@@ -1247,7 +1450,20 @@
     }
    ],
    "currentAskCents": 3398,
-   "listingUrl": "https://www.ebay.com/itm/168877532472"
+   "listingUrl": "https://www.ebay.com/itm/168877532472",
+   "listings": [
+    {
+     "seller": "Juan_Store_PTCG",
+     "totalCents": 3398,
+     "itemCents": 3398,
+     "shippingCents": 0,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/168877532472",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Free shipping, Or Best Offer; photo-verified both SARs, 4 lots"
+    }
+   ]
   },
   "10": {
    "asked": [
@@ -1395,7 +1611,31 @@
     }
    ],
    "currentAskCents": 3899,
-   "listingUrl": "https://www.ebay.com/itm/840220605414"
+   "listingUrl": "https://www.ebay.com/itm/840220605414",
+   "listings": [
+    {
+     "seller": "pop1collectibles",
+     "totalCents": 3899,
+     "itemCents": 3899,
+     "shippingCents": 0,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/840220605414",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Free shipping, Or Best Offer; FLAG 0-feedback seller"
+    },
+    {
+     "seller": "fuzhou_5",
+     "totalCents": 3949,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": "1 feedback"
+    }
+   ]
   },
   "11": {
    "asked": [
@@ -1543,7 +1783,31 @@
     }
    ],
    "currentAskCents": 15922,
-   "listingUrl": "https://www.ebay.com/itm/376799777922"
+   "listingUrl": "https://www.ebay.com/itm/376799777922",
+   "listings": [
+    {
+     "seller": "cardsau_0",
+     "totalCents": 15922,
+     "itemCents": 15922,
+     "shippingCents": 0,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/376799777922",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Free shipping, Last one; possibly new seller"
+    },
+    {
+     "seller": "PremeCollectibles",
+     "totalCents": 17069,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": "Code PREMEHOLIDAY26 to $165.69, expires Jan 5, 2027"
+    }
+   ]
   },
   "12": {
    "asked": [
@@ -1631,7 +1895,31 @@
     }
    ],
    "currentAskCents": 74988,
-   "listingUrl": "https://www.ebay.com/itm/376678032929"
+   "listingUrl": "https://www.ebay.com/itm/376678032929",
+   "listings": [
+    {
+     "seller": "benisfwm",
+     "totalCents": 74988,
+     "itemCents": 74988,
+     "shippingCents": 0,
+     "condition": "unspecified",
+     "url": "https://www.ebay.com/itm/376678032929",
+     "checkedOn": "2026-12-28",
+     "status": "last-recorded",
+     "note": "Free shipping, Or Best Offer; photo-verified SC 173/132 Moonbreon; seller 100%, 670 feedback; condition unspecified"
+    },
+    {
+     "seller": "KirinVault",
+     "totalCents": 78799,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2026-12-28",
+     "status": "runner-up",
+     "note": "Repriced up"
+    }
+   ]
   },
   "14": {
    "asked": [
@@ -1691,7 +1979,20 @@
     }
    ],
    "currentAskCents": 3796,
-   "listingUrl": "https://www.ebay.com/itm/357660930894"
+   "listingUrl": "https://www.ebay.com/itm/357660930894",
+   "listings": [
+    {
+     "seller": "PremeCards",
+     "totalCents": 3796,
+     "itemCents": 3796,
+     "shippingCents": 0,
+     "condition": "NM or better",
+     "url": "https://www.ebay.com/itm/357660930894",
+     "checkedOn": "2026-12-29",
+     "status": "last-recorded",
+     "note": "Free shipping, Or Best Offer; Shenzhen, 3756 feedback, Top Rated Plus; 5 available/4 sold"
+    }
+   ]
   },
   "15": {
    "asked": [
@@ -1751,7 +2052,31 @@
     }
    ],
    "currentAskCents": 2877,
-   "listingUrl": "https://www.ebay.com/itm/840050220714"
+   "listingUrl": "https://www.ebay.com/itm/840050220714",
+   "listings": [
+    {
+     "seller": "Shenzhen seller (1256 feedback)",
+     "totalCents": 2877,
+     "itemCents": 2478,
+     "shippingCents": 399,
+     "condition": "NM or better",
+     "url": "https://www.ebay.com/itm/840050220714",
+     "checkedOn": "2026-12-29",
+     "status": "last-recorded",
+     "note": "Or Best Offer; 10%-off sale ending ~Dec 31; 5 available"
+    },
+    {
+     "seller": "established seller",
+     "totalCents": 3130,
+     "itemCents": 3130,
+     "shippingCents": 0,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/157525975224",
+     "checkedOn": "2026-12-29",
+     "status": "runner-up",
+     "note": "Free shipping"
+    }
+   ]
   },
   "16": {
    "asked": [
@@ -1811,7 +2136,20 @@
     }
    ],
    "currentAskCents": 2799,
-   "listingUrl": "https://www.ebay.com/itm/287745915729"
+   "listingUrl": "https://www.ebay.com/itm/287745915729",
+   "listings": [
+    {
+     "seller": "Wuhan seller (44 feedback)",
+     "totalCents": 2799,
+     "itemCents": 2799,
+     "shippingCents": 0,
+     "condition": "NM or better",
+     "url": "https://www.ebay.com/itm/287745915729",
+     "checkedOn": "2026-12-29",
+     "status": "last-recorded",
+     "note": "Free shipping, Or Best Offer; FLAG low feedback, no returns; 2 available"
+    }
+   ]
   },
   "17": {
    "asked": [
@@ -1871,7 +2209,20 @@
     }
    ],
    "currentAskCents": 6499,
-   "listingUrl": "https://www.ebay.com/p/22057056050"
+   "listingUrl": "https://www.ebay.com/p/22057056050",
+   "listings": [
+    {
+     "seller": "eBay lowest (PokeFocus)",
+     "totalCents": 6499,
+     "itemCents": 6499,
+     "shippingCents": null,
+     "condition": "NM",
+     "url": "https://www.ebay.com/p/22057056050",
+     "checkedOn": "2026-12-29",
+     "status": "headline-only",
+     "note": "FLAG shipping not verified — headline only, not delivered total; TCGplayer low $52.00 / NM market $64.59"
+    }
+   ]
   },
   "18": {
    "asked": [
@@ -1931,7 +2282,20 @@
     }
    ],
    "currentAskCents": 10800,
-   "listingUrl": "https://www.ebay.com/itm/287775708463"
+   "listingUrl": "https://www.ebay.com/itm/287775708463",
+   "listings": [
+    {
+     "seller": "fla.cards305",
+     "totalCents": 10800,
+     "itemCents": 10000,
+     "shippingCents": 800,
+     "condition": "NM or better",
+     "url": "https://www.ebay.com/itm/287775708463",
+     "checkedOn": "2026-12-29",
+     "status": "last-recorded",
+     "note": "Seller 50 feedback 100%; no returns; cheaper headlines shipping-unverified ($85 eBay NM, TCGplayer low $89.89)"
+    }
+   ]
   },
   "19": {
    "asked": [],
@@ -1986,7 +2350,8 @@
     }
    ],
    "currentAskCents": null,
-   "listingUrl": null
+   "listingUrl": null,
+   "listings": []
   },
   "20": {
    "asked": [],
@@ -2041,7 +2406,8 @@
     }
    ],
    "currentAskCents": null,
-   "listingUrl": null
+   "listingUrl": null,
+   "listings": []
   },
   "21": {
    "asked": [],
@@ -2096,7 +2462,8 @@
     }
    ],
    "currentAskCents": null,
-   "listingUrl": null
+   "listingUrl": null,
+   "listings": []
   },
   "22": {
    "asked": [],
@@ -2151,7 +2518,8 @@
     }
    ],
    "currentAskCents": null,
-   "listingUrl": null
+   "listingUrl": null,
+   "listings": []
   },
   "23": {
    "asked": [],
@@ -2206,7 +2574,8 @@
     }
    ],
    "currentAskCents": null,
-   "listingUrl": null
+   "listingUrl": null,
+   "listings": []
   },
   "24": {
    "asked": [],
@@ -2261,7 +2630,8 @@
     }
    ],
    "currentAskCents": null,
-   "listingUrl": null
+   "listingUrl": null,
+   "listings": []
   },
   "25": {
    "asked": [],
@@ -2316,7 +2686,8 @@
     }
    ],
    "currentAskCents": null,
-   "listingUrl": null
+   "listingUrl": null,
+   "listings": []
   },
   "26": {
    "asked": [],
@@ -2371,7 +2742,8 @@
     }
    ],
    "currentAskCents": null,
-   "listingUrl": null
+   "listingUrl": null,
+   "listings": []
   },
   "27": {
    "asked": [],
@@ -2426,7 +2798,8 @@
     }
    ],
    "currentAskCents": null,
-   "listingUrl": null
+   "listingUrl": null,
+   "listings": []
   }
  },
  "anniversaryPairs": [

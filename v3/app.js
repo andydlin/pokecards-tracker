@@ -22,13 +22,13 @@ const legacyViews=[
 const preferenceKey='pokewatch-v3-local-preferences';
 let preferences={};
 try{const saved=JSON.parse(localStorage.getItem(preferenceKey)||'{}');if(saved&&typeof saved==='object'&&!Array.isArray(saved))preferences=saved}catch{}
-function buildCards(){const activeViews=(typeof POKEWATCH_CATALOG_VIEWS!=='undefined'&&POKEWATCH_CATALOG_VIEWS)||legacyViews;return activeViews.map(([key,id,name,code,group,art,bg,assets,call,targetText])=>{
+function buildCards(){const activeViews=(typeof POKEWATCH_CATALOG_VIEWS!=='undefined'&&POKEWATCH_CATALOG_VIEWS)||legacyViews;return activeViews.map(([key,id,name,code,group,art,bg,assets,call,targetText,idealCents,maximumCents])=>{
   const data=POKEWATCH_RELEASE.series[key]; if(!data)throw new Error('Missing release series '+key);
   const pref=preferences[id]||{};
   const priority=pref.tracking==='Priority',long=pref.tracking==='Long-term';
   const pending=data.asked.length===0;
   const language=[...new Set(data.components.map(c=>c.language))].map(l=>({'zh-CN':'Simplified Chinese','ja':'Japanese','en':'English'}[l]||l)).join(' / ');
-  return {key,id,name,code,group,art,bg,assets,data,language,call:call||null,targetText:targetText||null,tracking:priority?'Priority':long?'Long-term':'Legacy',
+  return {key,id,name,code,group,art,bg,assets,data,language,call:call||null,targetText:targetText||null,idealCents:idealCents??null,maximumCents:maximumCents??null,tracking:priority?'Priority':long?'Long-term':'Legacy',
     status:pending?(call||'Awaiting research'):long?'Long-term watch':priority?'Keep watching':(call||'Watching'),statusClass:priority?'':'long',
     comment:pending?('PENDING — insufficient reliable evidence: no validated qualifying listing yet.'+(targetText?' Approved thresholds: '+targetText+' (incl. shipping, before tax), shown read-only and never raised without approval.':' No target has been set.')):targetText?'Target: '+targetText+'. Targets are set manually with Muse, not on this page. Historical prices inform patient decisions; no current qualifying listing is verified.':'No target set. Targets are set manually with Muse, not on this page.'};
 })}
@@ -72,10 +72,51 @@ function research(){
 }
 function render(){renderNav();$('#main').innerHTML='<div class="source-banner" role="status"><span>'+esc(sourceState.message)+'</span><a href="../#summary">Original tracker</a></div>'+(page==='research'?research():watchlist());if($('#collection'))$('#collection').onchange=e=>{collection=e.target.value;render()};if($('#sort'))$('#sort').onchange=e=>{sort=e.target.value;render()};if($('#research-select'))$('#research-select').onchange=e=>{researchCard=e.target.value;render()}}
 function navigate(p){if(!navs.some(n=>n[0]===p)){p='watchlist';try{history.replaceState(null,'','#watchlist')}catch{}}page=p;render();window.scrollTo({top:0,behavior:'instant'})}
+// Listings tab (Dec 30, 2026): recorded listings from market.json
+// (listings.csv via the builder), lowest first. Every row is date-labelled
+// evidence from its checked date — never presented as live-verified today.
+// Legacy/baseline paths carry no listings field, so they land on the honest
+// empty state below; pending Sylveon Collection cards show thresholds and
+// the December sold median instead of invented listings.
+function listingStatusLabel(l){
+  const d=fullDate(l.checkedOn);
+  if(l.status==='runner-up')return 'Runner-up · recorded '+d+' — verify live before buying';
+  if(l.status==='headline-only')return 'Headline only · recorded '+d+' — shipping not verified, not a delivered total';
+  return 'Last recorded '+d+' — verify live before buying';
+}
+function listingsTab(c){
+  const listings=[...(c.data.listings||[])].sort((a,b)=>a.totalCents-b.totalCents);
+  if(!listings.length){
+    const pending=c.data.asked.length===0,median=latestMedian(c);
+    const rows=[];
+    if(c.idealCents!=null&&c.maximumCents!=null){
+      rows.push(['Ideal (incl. shipping, before tax)','≤ '+moneyCents(c.idealCents)]);
+      rows.push(['Maximum (incl. shipping, before tax)',moneyCents(c.maximumCents)]);
+    }else if(c.targetText)rows.push(['Target',c.targetText]);
+    rows.push([median?medianLabel(c):'Sold median',median?moneyCents(median.reported_median_cents):'Insufficient data yet']);
+    return '<h2>'+(pending?'Pending validation':'No recorded listings')+'</h2><p>'+
+      (pending?'No validated qualifying listing yet — stock, condition, shipping, seller and photo still need a live check, so no listing is shown here. Approved thresholds are read-only and are never raised without approval.'
+              :'No recorded listings are available from this data source. Historical asks are under History; live availability, condition, seller and exact delivered price must be checked before buying.')+
+      '</p><div class="listing-pending">'+rows.map(([a,b])=>'<div class="tile-market-row"><span>'+esc(a)+'</span><b>'+esc(b)+'</b></div>').join('')+'</div>';
+  }
+  return '<h2>Recorded listings</h2><p class="listing-intro">Lowest recorded first, raw/ungraded only. Each listing is labelled with the date it was recorded — it is not live-verified today, so verify availability, condition, seller and delivered price on eBay before buying.</p><div class="listing-list">'+
+  listings.map(l=>{
+    const priceKind=l.status==='headline-only'?'headline price — shipping not verified':l.shippingCents==null?'recorded total — shipping split not recorded':'delivered total (incl. shipping, before tax)';
+    const breakdown=(l.itemCents!=null||l.shippingCents!=null)?'<div class="listing-breakdown">'+
+      [l.itemCents!=null?'Item '+moneyCents(l.itemCents):null,
+       l.shippingCents!=null?'Shipping '+(l.shippingCents===0?'free':moneyCents(l.shippingCents)):null].filter(Boolean).join(' · ')+'</div>':'';
+    return '<article class="listing-row"><div class="listing-main">'+
+      '<div class="listing-price"><strong>'+moneyCents(l.totalCents)+'</strong><span>'+esc(priceKind)+'</span></div>'+
+      '<div class="listing-meta"><span class="listing-seller">'+esc(l.seller)+'</span><span>Condition: '+esc(l.condition||'not recorded')+'</span><span class="listing-status">'+esc(listingStatusLabel(l))+'</span></div>'+
+      breakdown+(l.note?'<p class="listing-note">'+esc(l.note)+'</p>':'')+'</div>'+
+      (l.url?'<a class="primary-button listing-link" href="'+esc(l.url)+'" target="_blank" rel="noopener">View on eBay</a>'
+            :'<span class="listing-nolink">No direct link recorded</span>')+'</article>';
+  }).join('')+'</div>';
+}
 function detailBody(){
  const c=activeCard,target=c.targetText||'Not set',printing=c.language,criteria=c.language+' · Raw Near Mint · Target: '+target;
  let body=detailTab==='overview'?'<h2>'+esc(c.status)+'</h2><p>'+esc(c.comment)+'</p><div class="panel section-gap"><h3>Collection criteria</h3><p>'+esc(criteria)+'</p>'+preferenceForm(c)+'</div><div class="overview-evidence"><div class="tile-market-row"><span>'+medianLabel(c)+'</span><b>'+moneyCents(latestMedian(c)?.reported_median_cents)+'</b></div><div class="tile-market-row"><span>Since previous listing check</span><b>'+changeLabel(c.data.changeSincePrevious)+'</b></div><button class="text-button" data-tab="history">View full price history</button></div>':
- detailTab==='listings'?'<h2>No verified listings</h2><p>Live availability, seller reputation, condition, photos and exact delivered price must be checked before recommending a purchase. Historical asks are visible under History.</p>':
+ detailTab==='listings'?listingsTab(c):
  detailTab==='history'?priceHistory(c,detailPeriod,'detail')+'<div class="notice">Original transaction-level sales await export from Muse. Verified 30/90-day medians are unavailable.</div>':
  '<div class="table-wrap"><table><tbody>'+[['Target printing',c.code],['Language',printing],['Condition wanted','Raw Near Mint'],['Artwork displayed',c.art],['Target',target],['Snapshot date',sourceDate()],['Reference basis','Historical asks and reported monthly medians'],['Identity status','Source-mapped; confirm printing before buying'],['Components',c.data.components.map(p=>p.name+' '+p.card_number+' × '+p.quantity).join('; ')],['Owned quantity','Unknown — inventory not imported']].map(([a,b])=>'<tr><td>'+esc(a)+'</td><td>'+esc(b)+'</td></tr>').join('')+'</tbody></table></div>';
  $('#dialog-content').innerHTML='<div class="dialog-head"><h2>Card details</h2><button class="icon-button" data-close aria-label="Close card details">×</button></div><div class="detail-body"><div class="detail-top"><div><div class="art-area" style="--card-bg:'+c.bg+'">'+image(c)+'</div><div class="art-caption">'+esc(c.art)+'</div></div><div><div class="eyebrow">'+esc(c.group)+'</div><h1>'+esc(c.name)+'</h1><p class="card-meta">'+esc(c.code+' · '+printing)+'</p><div class="price-grid"><div class="target"><span>Target</span><strong>'+esc(target)+'</strong></div><div><span>Last recorded ask</span><strong>'+moneyCents(lastAsk(c)?.reported_ask_cents)+'</strong></div></div><span class="status '+c.statusClass+'">'+esc(c.status)+'</span></div></div><div class="detail-tabs" aria-label="Card detail sections">'+[['overview','Overview'],['listings','Listings'],['history','History'],['details','Details']].map(([id,n])=>'<button data-tab="'+id+'" class="'+(detailTab===id?'active':'')+'" aria-pressed="'+(detailTab===id)+'">'+n+'</button>').join('')+'</div><div class="detail-content">'+body+'</div></div>'
