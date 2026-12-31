@@ -1,0 +1,221 @@
+{
+ "schemaVersion": 1,
+ "archivedOn": "2026-12-31",
+ "archiveReason": "Purchased by user",
+ "sourceCatalogVersion": 8,
+ "sourceAsOf": "2026-12-30",
+ "catalogEntry": {
+  "id": "25",
+  "status": "active",
+  "displayOrder": 23,
+  "slug": "umbreon-bw93",
+  "name": "Umbreon",
+  "code": "BW93 · English promo",
+  "group": "Sylveon Collection (2013)",
+  "background": "#e0e4e6",
+  "addedOn": "2026-12-30",
+  "artwork": {
+   "note": "English printing (official card scan)",
+   "v3Assets": [
+    "umbreon-bw93.jpg"
+   ],
+   "trackerFiles": [
+    "umbreon-bw93.jpg"
+   ],
+   "sourceUrl": "https://assets.pokemon.com/assets/cms2/img/cards/web/BWP/BWP_EN_BW93.png"
+  },
+  "identity": {
+   "components": [
+    {
+     "card_id": "en:BWP:BW93:promo",
+     "quantity": 1,
+     "name": "Umbreon",
+     "language": "en",
+     "set_code": "BWP",
+     "card_number": "BW93",
+     "rarity": "Promo",
+     "identity_status": "source-mapped"
+    }
+   ]
+  },
+  "tracker": {
+   "name": "Umbreon — BW93 English promo",
+   "short": "Umbreon BW93",
+   "call": "PENDING",
+   "trend": "Awaiting first verified ask check",
+   "medianText": "$200.00 (Dec, headline, n=11)",
+   "coverage": "Dec 2026 stated-NM sales · 11 (headline, shipping unknown); verified ask check pending",
+   "targetText": "Ideal ≤ $175 · Max $200",
+   "idealCents": 17500,
+   "maximumCents": 20000
+  }
+ },
+ "marketSeries": {
+  "asked": [],
+  "months": [
+   {
+    "period": "2026-01",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-02",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-03",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-04",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-05",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-06",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-07",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-08",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-09",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-10",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-11",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-12",
+    "reported_median_cents": 20000
+   }
+  ],
+  "currentAskCents": null,
+  "listingUrl": null,
+  "listings": [],
+  "estimateMonthly": [
+   {
+    "period": "2025-12",
+    "estimateCents": 15000,
+    "source": "UltraBall"
+   },
+   {
+    "period": "2026-01",
+    "estimateCents": 17200,
+    "source": "UltraBall"
+   },
+   {
+    "period": "2026-02",
+    "estimateCents": 13800,
+    "source": "UltraBall"
+   },
+   {
+    "period": "2026-03",
+    "estimateCents": 17300,
+    "source": "UltraBall"
+   },
+   {
+    "period": "2026-04",
+    "estimateCents": 17200,
+    "source": "UltraBall"
+   },
+   {
+    "period": "2026-05",
+    "estimateCents": 18300,
+    "source": "UltraBall"
+   },
+   {
+    "period": "2026-07",
+    "estimateCents": 27200,
+    "source": "UltraBall"
+   },
+   {
+    "period": "2026-08",
+    "estimateCents": 22000,
+    "source": "UltraBall"
+   },
+   {
+    "period": "2026-09",
+    "estimateCents": 20700,
+    "source": "UltraBall"
+   },
+   {
+    "period": "2026-10",
+    "estimateCents": 31600,
+    "source": "UltraBall"
+   },
+   {
+    "period": "2026-11",
+    "estimateCents": 31200,
+    "source": "UltraBall"
+   },
+   {
+    "period": "2026-12",
+    "estimateCents": 30000,
+    "source": "UltraBall"
+   }
+  ]
+ },
+ "legacyChartSeries": {
+  "labels": [
+   "Dec 2025",
+   "Jan 2026",
+   "Feb 2026",
+   "Mar 2026",
+   "Apr 2026",
+   "May 2026",
+   "Jun 2026",
+   "Jul 2026",
+   "Aug 2026",
+   "Sep 2026",
+   "Oct 2026",
+   "Nov 2026",
+   "Dec 2026"
+  ],
+  "medians": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   200
+  ],
+  "estimates": [
+   150,
+   172,
+   138,
+   173,
+   172,
+   183,
+   null,
+   272,
+   220,
+   207,
+   316,
+   312,
+   300
+  ],
+  "current": null,
+  "dailyLabels": [],
+  "daily": []
+ }
+}

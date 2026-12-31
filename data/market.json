@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 8,
+ "catalogVersion": 9,
  "asOf": "2026-12-30",
  "checkedLabel": "Wed Dec 30, 2026",
  "basketCents": 220934,
@@ -3022,124 +3022,6 @@
     }
    ]
   },
-  "25": {
-   "asked": [],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 20000
-    }
-   ],
-   "currentAskCents": null,
-   "listingUrl": null,
-   "listings": [],
-   "estimateMonthly": [
-    {
-     "period": "2025-12",
-     "estimateCents": 15000,
-     "source": "UltraBall"
-    },
-    {
-     "period": "2026-01",
-     "estimateCents": 17200,
-     "source": "UltraBall"
-    },
-    {
-     "period": "2026-02",
-     "estimateCents": 13800,
-     "source": "UltraBall"
-    },
-    {
-     "period": "2026-03",
-     "estimateCents": 17300,
-     "source": "UltraBall"
-    },
-    {
-     "period": "2026-04",
-     "estimateCents": 17200,
-     "source": "UltraBall"
-    },
-    {
-     "period": "2026-05",
-     "estimateCents": 18300,
-     "source": "UltraBall"
-    },
-    {
-     "period": "2026-07",
-     "estimateCents": 27200,
-     "source": "UltraBall"
-    },
-    {
-     "period": "2026-08",
-     "estimateCents": 22000,
-     "source": "UltraBall"
-    },
-    {
-     "period": "2026-09",
-     "estimateCents": 20700,
-     "source": "UltraBall"
-    },
-    {
-     "period": "2026-10",
-     "estimateCents": 31600,
-     "source": "UltraBall"
-    },
-    {
-     "period": "2026-11",
-     "estimateCents": 31200,
-     "source": "UltraBall"
-    },
-    {
-     "period": "2026-12",
-     "estimateCents": 30000,
-     "source": "UltraBall"
-    }
-   ]
-  },
   "26": {
    "asked": [],
    "months": [
@@ -3736,12 +3618,12 @@
   }
  ],
  "counts": {
-  "series": 26,
+  "series": 25,
   "ask_observations": 244,
-  "monthly_slots": 312,
-  "monthly_medians": 107,
+  "monthly_slots": 300,
+  "monthly_medians": 106,
   "anniversary_pairs": 6,
   "seller_groupings": 4,
-  "monthly_gaps": 205
+  "monthly_gaps": 194
  }
 }
