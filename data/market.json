@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "catalogVersion": 10,
- "asOf": "2026-12-30",
- "checkedLabel": "Wed Dec 30, 2026",
- "basketCents": 220934,
+ "asOf": "2026-12-31",
+ "checkedLabel": "Thu Dec 31, 2026",
+ "basketCents": 252364,
  "series": {
   "13": {
    "asked": [
@@ -14,6 +14,10 @@
     {
      "observed_on": "2026-12-28",
      "reported_ask_cents": 55705
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 57080
     }
    ],
    "months": [
@@ -66,50 +70,50 @@
      "reported_median_cents": 57888
     }
    ],
-   "currentAskCents": 55705,
-   "listingUrl": "https://www.ebay.com/itm/860270305357",
+   "currentAskCents": 57080,
+   "listingUrl": "https://www.ebay.com/itm/267855077254",
    "listings": [
     {
-     "seller": "col_797504",
-     "totalCents": 55705,
-     "itemCents": 55000,
-     "shippingCents": 705,
+     "seller": "pokehaunters",
+     "totalCents": 57080,
+     "itemCents": 53982,
+     "shippingCents": 3098,
      "condition": "NM",
-     "url": "https://www.ebay.com/itm/860270305357",
-     "checkedOn": "2026-12-28",
+     "url": "https://www.ebay.com/itm/267855077254",
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Or Best Offer; photo-verified SC 171/151 AR; seller 100% but only 4 feedback",
+     "note": "Or Best Offer; SC 171/151 AR",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "100% positive, only 4 feedback",
+     "sellerReputation": "100%, 41.3K feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": 44000,
+     "proposedOfferCents": 43186,
      "offerDiscountPct": 20,
-     "offerTotalCents": 44705,
+     "offerTotalCents": 46284,
      "offerWithinMaximum": false,
      "offerWithinIdeal": false
     },
     {
-     "seller": "NovaMint TCG",
+     "seller": "novamint_tcg",
      "totalCents": 58090,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "not recorded",
-     "url": null,
-     "checkedOn": "2026-12-28",
+     "itemCents": 58090,
+     "shippingCents": 0,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/178189746719",
+     "checkedOn": "2026-12-31",
      "status": "runner-up",
-     "note": "UK pokehaunters $574.13 import not shown skipped",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "note": "Free shipping, Or Best Offer",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 156 feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
+     "proposedOfferCents": 46472,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 46472,
+     "offerWithinMaximum": false,
+     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": []
@@ -207,6 +211,10 @@
     {
      "observed_on": "2026-12-28",
      "reported_ask_cents": 7459
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 7459
     }
    ],
    "months": [
@@ -267,14 +275,14 @@
      "totalCents": 7459,
      "itemCents": 6489,
      "shippingCents": 970,
-     "condition": "not recorded",
+     "condition": "NM",
      "url": "https://www.ebay.com/itm/287773896606",
-     "checkedOn": "2026-12-28",
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Photo-verified 132/127 SR alt art",
+     "note": "Photo spot-checked 132/127 SR alt art Dec 31",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "99.6%, 1.7K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -284,23 +292,23 @@
      "offerWithinIdeal": null
     },
     {
-     "seller": "vanvalkenburg",
-     "totalCents": 7499,
-     "itemCents": 7499,
-     "shippingCents": 0,
-     "condition": "not recorded",
+     "seller": "xilancollectibles",
+     "totalCents": 7689,
+     "itemCents": 6999,
+     "shippingCents": 690,
+     "condition": "unspecified",
      "url": null,
-     "checkedOn": "2026-12-28",
+     "checkedOn": "2026-12-31",
      "status": "runner-up",
-     "note": "Free shipping, Or Best Offer",
+     "note": "Or Best Offer; item id not retained in check notes",
      "bestOffer": true,
      "conditionTier": "not recorded",
-     "sellerReputation": "not recorded",
+     "sellerReputation": "100%, 345 feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": 5999,
+     "proposedOfferCents": 5599,
      "offerDiscountPct": 20,
-     "offerTotalCents": 5999,
+     "offerTotalCents": 6289,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
     },
@@ -309,13 +317,13 @@
      "totalCents": 7770,
      "itemCents": 7770,
      "shippingCents": 0,
-     "condition": "not recorded",
+     "condition": "NM",
      "url": "https://www.ebay.com/itm/157479086358",
-     "checkedOn": "2026-12-28",
+     "checkedOn": "2026-12-31",
      "status": "runner-up",
      "note": "Reference listing, Last one, Or Best Offer, photo-verified",
      "bestOffer": true,
-     "conditionTier": "not recorded",
+     "conditionTier": "NM",
      "sellerReputation": "not recorded",
      "binderNote": null,
      "damageFlags": null,
@@ -421,6 +429,10 @@
     {
      "observed_on": "2026-12-28",
      "reported_ask_cents": 11609
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 11609
     }
    ],
    "months": [
@@ -481,35 +493,35 @@
      "totalCents": 11609,
      "itemCents": 11609,
      "shippingCents": 0,
-     "condition": "not recorded",
+     "condition": "NM",
      "url": "https://www.ebay.com/itm/397222608955",
-     "checkedOn": "2026-12-28",
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "note": "Free shipping, Or Best Offer, Last one",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "99.7%, 3K feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
+     "proposedOfferCents": 9868,
+     "offerDiscountPct": 15,
+     "offerTotalCents": 9868,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     },
     {
-     "seller": "benisfwm (FWM)",
+     "seller": "benisfwm",
      "totalCents": 11799,
      "itemCents": 11799,
      "shippingCents": 0,
-     "condition": "not recorded",
+     "condition": "NM",
      "url": null,
-     "checkedOn": "2026-12-28",
+     "checkedOn": "2026-12-31",
      "status": "runner-up",
-     "note": "Free shipping, Or Best Offer",
+     "note": "Free shipping, Or Best Offer; item id not retained",
      "bestOffer": true,
-     "conditionTier": "not recorded",
-     "sellerReputation": "not recorded",
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 680 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 10029,
@@ -614,6 +626,10 @@
     {
      "observed_on": "2026-12-28",
      "reported_ask_cents": 5215
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 5200
     }
    ],
    "months": [
@@ -666,22 +682,43 @@
      "reported_median_cents": 4949
     }
    ],
-   "currentAskCents": 5215,
-   "listingUrl": "https://www.ebay.com/itm/820519872750",
+   "currentAskCents": 5200,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "fuzhoufengningjie-0",
-     "totalCents": 5215,
-     "itemCents": 5215,
+     "seller": "pokard",
+     "totalCents": 5200,
+     "itemCents": 5200,
      "shippingCents": 0,
-     "condition": "NM or better",
-     "url": "https://www.ebay.com/itm/820519872750",
-     "checkedOn": "2026-12-28",
+     "condition": "unspecified",
+     "url": null,
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping; FLAG 0-feedback seller",
+     "note": "Or Best Offer; item id not retained",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "100%, 45 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 4160,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 4160,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "brooke2022",
+     "totalCents": 5296,
+     "itemCents": 4997,
+     "shippingCents": 299,
+     "condition": "unspecified",
+     "url": null,
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Item id not retained",
      "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
+     "conditionTier": "not recorded",
+     "sellerReputation": "100%, 715 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -689,27 +726,6 @@
      "offerTotalCents": null,
      "offerWithinMaximum": null,
      "offerWithinIdeal": null
-    },
-    {
-     "seller": "benisfwm",
-     "totalCents": 5499,
-     "itemCents": 5499,
-     "shippingCents": 0,
-     "condition": "not recorded",
-     "url": null,
-     "checkedOn": "2026-12-28",
-     "status": "runner-up",
-     "note": "Free shipping, Or Best Offer",
-     "bestOffer": true,
-     "conditionTier": "not recorded",
-     "sellerReputation": "not recorded",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 4399,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 4399,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -807,6 +823,10 @@
     {
      "observed_on": "2026-12-28",
      "reported_ask_cents": 4956
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 4386
     }
    ],
    "months": [
@@ -859,18 +879,39 @@
      "reported_median_cents": 5035
     }
    ],
-   "currentAskCents": 4956,
-   "listingUrl": "https://www.ebay.com/itm/206795748078",
+   "currentAskCents": 4386,
+   "listingUrl": "",
    "listings": [
+    {
+     "seller": "fuzhoufengningjie-0",
+     "totalCents": 4386,
+     "itemCents": 4386,
+     "shippingCents": 0,
+     "condition": "unspecified",
+     "url": null,
+     "checkedOn": "2026-12-31",
+     "status": "last-recorded",
+     "note": "Free shipping, Or Best Offer; FLAG 0% seller; item id not retained",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "0% seller — flag",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 3947,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 3947,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
     {
      "seller": "zova-tcg",
      "totalCents": 4956,
      "itemCents": 4956,
      "shippingCents": 0,
-     "condition": "NM (title)",
+     "condition": "NM",
      "url": "https://www.ebay.com/itm/206795748078",
-     "checkedOn": "2026-12-28",
-     "status": "last-recorded",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
      "note": "Free shipping, Or Best Offer; FLAG 0% seller",
      "bestOffer": true,
      "conditionTier": "NM",
@@ -880,27 +921,6 @@
      "proposedOfferCents": 4213,
      "offerDiscountPct": 15,
      "offerTotalCents": 4213,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
-     "seller": "benisfwm",
-     "totalCents": 5299,
-     "itemCents": 5299,
-     "shippingCents": 0,
-     "condition": "not recorded",
-     "url": null,
-     "checkedOn": "2026-12-28",
-     "status": "runner-up",
-     "note": "Established seller; free shipping, Or Best Offer (fuzhoufengningjie-0 $51.49 0-feedback also recorded)",
-     "bestOffer": true,
-     "conditionTier": "not recorded",
-     "sellerReputation": "not recorded",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 4239,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 4239,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
     }
@@ -1000,6 +1020,10 @@
     {
      "observed_on": "2026-12-28",
      "reported_ask_cents": 4349
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 4349
     }
    ],
    "months": [
@@ -1060,14 +1084,14 @@
      "totalCents": 4349,
      "itemCents": 4349,
      "shippingCents": 0,
-     "condition": "NM or better",
+     "condition": "unspecified",
      "url": "https://www.ebay.com/itm/820524039693",
-     "checkedOn": "2026-12-28",
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping; FLAG 0-feedback seller",
+     "note": "Free shipping; FLAG 0% seller",
      "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
+     "conditionTier": "not recorded",
+     "sellerReputation": "0% seller — flag",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -1077,25 +1101,25 @@
      "offerWithinIdeal": null
     },
     {
-     "seller": "a1860618",
-     "totalCents": 4859,
-     "itemCents": 4859,
+     "seller": "deckndicehaven",
+     "totalCents": 4696,
+     "itemCents": 4696,
      "shippingCents": 0,
-     "condition": "NM",
+     "condition": "unspecified",
      "url": null,
-     "checkedOn": "2026-12-28",
+     "checkedOn": "2026-12-31",
      "status": "runner-up",
-     "note": "Free shipping",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
+     "note": "Free shipping, Or Best Offer, Last one; item id not retained",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "99.7%, 10.5K feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
+     "proposedOfferCents": 3757,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 3757,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -1193,6 +1217,10 @@
     {
      "observed_on": "2026-12-28",
      "reported_ask_cents": 5163
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 5163
     }
    ],
    "months": [
@@ -1255,12 +1283,12 @@
      "shippingCents": 663,
      "condition": "sealed (numbers not legible in photo)",
      "url": "https://www.ebay.com/itm/227288665529",
-     "checkedOn": "2026-12-28",
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
      "note": "Or Best Offer; photo shows all three sealed Chinese VMAX cards, numbers not legible — flag",
      "bestOffer": true,
      "conditionTier": "sealed",
-     "sellerReputation": "not recorded",
+     "sellerReputation": "100%, 53 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 4050,
@@ -1268,27 +1296,6 @@
      "offerTotalCents": 4713,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
-    },
-    {
-     "seller": "Deck&Dice Haven HK",
-     "totalCents": 5676,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "confirmed-text",
-     "url": null,
-     "checkedOn": "2026-12-28",
-     "status": "runner-up",
-     "note": "Confirmed-text listing",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -1386,6 +1393,10 @@
     {
      "observed_on": "2026-12-28",
      "reported_ask_cents": 1500
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 1595
     }
    ],
    "months": [
@@ -1438,43 +1449,43 @@
      "reported_median_cents": 2099
     }
    ],
-   "currentAskCents": 1500,
-   "listingUrl": "https://www.ebay.com/itm/860269911924",
+   "currentAskCents": 1595,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "cv3d-86",
-     "totalCents": 1500,
-     "itemCents": 1500,
-     "shippingCents": 0,
+     "seller": "patchkings",
+     "totalCents": 1595,
+     "itemCents": 1459,
+     "shippingCents": 136,
      "condition": "unspecified",
-     "url": "https://www.ebay.com/itm/860269911924",
-     "checkedOn": "2026-12-28",
+     "url": null,
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; photo-verified single SC 245/208; seller 100%, 45 feedback; condition unspecified",
+     "note": "Or Best Offer, just listed; item id not retained",
      "bestOffer": true,
      "conditionTier": "not recorded",
-     "sellerReputation": "100%, 45 feedback",
+     "sellerReputation": "100%, 291 feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": 1350,
+     "proposedOfferCents": 1313,
      "offerDiscountPct": 10,
-     "offerTotalCents": 1350,
+     "offerTotalCents": 1449,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
     },
     {
-     "seller": "ctptcg-50",
-     "totalCents": 1933,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "not recorded",
+     "seller": "brooke2022",
+     "totalCents": 1988,
+     "itemCents": 1988,
+     "shippingCents": 0,
+     "condition": "NM",
      "url": null,
-     "checkedOn": "2026-12-28",
+     "checkedOn": "2026-12-31",
      "status": "runner-up",
-     "note": null,
+     "note": "Free shipping; item id not retained",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 715 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -1575,6 +1586,10 @@
     {
      "observed_on": "2026-12-28",
      "reported_ask_cents": 3398
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 3599
     }
    ],
    "months": [
@@ -1627,29 +1642,29 @@
      "reported_median_cents": 2756
     }
    ],
-   "currentAskCents": 3398,
-   "listingUrl": "https://www.ebay.com/itm/168877532472",
+   "currentAskCents": 3599,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "Juan_Store_PTCG",
-     "totalCents": 3398,
-     "itemCents": 3398,
+     "seller": "sunyu* (full name not retained)",
+     "totalCents": 3599,
+     "itemCents": 3599,
      "shippingCents": 0,
      "condition": "NM",
-     "url": "https://www.ebay.com/itm/168877532472",
-     "checkedOn": "2026-12-28",
+     "url": null,
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; photo-verified both SARs, 4 lots",
-     "bestOffer": true,
+     "note": "Free shipping; seller name/item id not fully retained",
+     "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": "not recorded",
+     "sellerReputation": "100%",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": 2718,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 2718,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": false
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -1747,6 +1762,10 @@
     {
      "observed_on": "2026-12-28",
      "reported_ask_cents": 3899
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 3949
     }
    ],
    "months": [
@@ -1799,43 +1818,43 @@
      "reported_median_cents": 4541
     }
    ],
-   "currentAskCents": 3899,
-   "listingUrl": "https://www.ebay.com/itm/840220605414",
+   "currentAskCents": 3949,
+   "listingUrl": "",
    "listings": [
-    {
-     "seller": "pop1collectibles",
-     "totalCents": 3899,
-     "itemCents": 3899,
-     "shippingCents": 0,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/840220605414",
-     "checkedOn": "2026-12-28",
-     "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; FLAG 0-feedback seller",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "0-feedback seller — flag",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 3509,
-     "offerDiscountPct": 10,
-     "offerTotalCents": 3509,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
     {
      "seller": "fuzhou_5",
      "totalCents": 3949,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "not recorded",
+     "itemCents": 3949,
+     "shippingCents": 0,
+     "condition": "NM",
      "url": null,
-     "checkedOn": "2026-12-28",
-     "status": "runner-up",
-     "note": "1 feedback",
+     "checkedOn": "2026-12-31",
+     "status": "last-recorded",
+     "note": "Free shipping; FLAG 1 feedback; item id not retained",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 1 feedback — flag",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "kangfudatra",
+     "totalCents": 4165,
+     "itemCents": 3866,
+     "shippingCents": 299,
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Item id not retained",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 397 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -1940,6 +1959,10 @@
     {
      "observed_on": "2026-12-28",
      "reported_ask_cents": 15922
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 17069
     }
    ],
    "months": [
@@ -1992,50 +2015,50 @@
      "reported_median_cents": 17069
     }
    ],
-   "currentAskCents": 15922,
-   "listingUrl": "https://www.ebay.com/itm/376799777922",
+   "currentAskCents": 17069,
+   "listingUrl": "https://www.ebay.com/itm/396912586191",
    "listings": [
     {
-     "seller": "cardsau_0",
-     "totalCents": 15922,
-     "itemCents": 15922,
+     "seller": "premecollectibles",
+     "totalCents": 17069,
+     "itemCents": 17069,
      "shippingCents": 0,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/376799777922",
-     "checkedOn": "2026-12-28",
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/396912586191",
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping, Last one; possibly new seller",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "note": "Free shipping, Or Best Offer; coupon-only total $165.69, list $170.69",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "99.9%, 20.2K feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
+     "proposedOfferCents": 13655,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 13655,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     },
     {
-     "seller": "PremeCollectibles",
+     "seller": "ctptcg-50",
      "totalCents": 17069,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "not recorded",
-     "url": null,
-     "checkedOn": "2026-12-28",
+     "itemCents": 17069,
+     "shippingCents": 0,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/146569401105",
+     "checkedOn": "2026-12-31",
      "status": "runner-up",
-     "note": "Code PREMEHOLIDAY26 to $165.69, expires Jan 5, 2027",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "note": "Free shipping, Or Best Offer, Almost gone",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "99.7%, 6.9K feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
+     "proposedOfferCents": 13655,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 13655,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -2072,6 +2095,10 @@
     },
     {
      "observed_on": "2026-12-28",
+     "reported_ask_cents": 74988
+    },
+    {
+     "observed_on": "2026-12-31",
      "reported_ask_cents": 74988
     }
    ],
@@ -2133,14 +2160,14 @@
      "totalCents": 74988,
      "itemCents": 74988,
      "shippingCents": 0,
-     "condition": "unspecified",
+     "condition": "NM or better",
      "url": "https://www.ebay.com/itm/376678032929",
-     "checkedOn": "2026-12-28",
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; photo-verified SC 173/132 Moonbreon; seller 100%, 670 feedback; condition unspecified",
+     "note": "Free shipping, Or Best Offer; photo-verified SC 173/132 Moonbreon; 5 available",
      "bestOffer": true,
-     "conditionTier": "not recorded",
-     "sellerReputation": "100%, 670 feedback",
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 680 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 67489,
@@ -2150,18 +2177,18 @@
      "offerWithinIdeal": true
     },
     {
-     "seller": "KirinVault",
+     "seller": "kirinvaulttcg",
      "totalCents": 78799,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "not recorded",
-     "url": null,
-     "checkedOn": "2026-12-28",
+     "itemCents": 78000,
+     "shippingCents": 799,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/377678868869",
+     "checkedOn": "2026-12-31",
      "status": "runner-up",
-     "note": "Repriced up",
+     "note": null,
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 121 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -2178,6 +2205,10 @@
     {
      "observed_on": "2026-12-29",
      "reported_ask_cents": 3796
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 3762
     }
    ],
    "months": [
@@ -2230,27 +2261,48 @@
      "reported_median_cents": 2800
     }
    ],
-   "currentAskCents": 3796,
-   "listingUrl": "https://www.ebay.com/itm/357660930894",
+   "currentAskCents": 3762,
+   "listingUrl": "https://www.ebay.com/itm/257777471751",
    "listings": [
     {
-     "seller": "PremeCards",
-     "totalCents": 3796,
-     "itemCents": 3796,
-     "shippingCents": 0,
-     "condition": "NM or better",
-     "url": "https://www.ebay.com/itm/357660930894",
-     "checkedOn": "2026-12-29",
+     "seller": "tdl-tcg",
+     "totalCents": 3762,
+     "itemCents": 2999,
+     "shippingCents": 763,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/257777471751",
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; Shenzhen, 3756 feedback, Top Rated Plus; 5 available/4 sold",
-     "bestOffer": true,
+     "note": null,
+     "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": "3,756 feedback, Top Rated Plus",
+     "sellerReputation": "99.9%, 1K feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": 3037,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "benisfwm",
+     "totalCents": 3988,
+     "itemCents": 3988,
+     "shippingCents": 0,
+     "condition": "unspecified",
+     "url": "https://www.ebay.com/itm/377404854056",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Free shipping, Or Best Offer",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "100%, 680 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 3190,
      "offerDiscountPct": 20,
-     "offerTotalCents": 3037,
+     "offerTotalCents": 3190,
      "offerWithinMaximum": true,
      "offerWithinIdeal": false
     }
@@ -2262,6 +2314,10 @@
     {
      "observed_on": "2026-12-29",
      "reported_ask_cents": 2877
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 2598
     }
    ],
    "months": [
@@ -2314,50 +2370,50 @@
      "reported_median_cents": 1617
     }
    ],
-   "currentAskCents": 2877,
-   "listingUrl": "https://www.ebay.com/itm/840050220714",
+   "currentAskCents": 2598,
+   "listingUrl": "https://www.ebay.com/itm/168800387930",
    "listings": [
     {
-     "seller": "Shenzhen seller (1256 feedback)",
-     "totalCents": 2877,
-     "itemCents": 2478,
-     "shippingCents": 399,
-     "condition": "NM or better",
-     "url": "https://www.ebay.com/itm/840050220714",
-     "checkedOn": "2026-12-29",
+     "seller": "tuobay51",
+     "totalCents": 2598,
+     "itemCents": 2598,
+     "shippingCents": 0,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/168800387930",
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Or Best Offer; 10%-off sale ending ~Dec 31; 5 available",
+     "note": "Free shipping, Or Best Offer; FLAG low feedback",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "1,256 feedback",
+     "sellerReputation": "100%, 17 feedback — flag",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": 1982,
+     "proposedOfferCents": 2078,
      "offerDiscountPct": 20,
-     "offerTotalCents": 2381,
-     "offerWithinMaximum": false,
+     "offerTotalCents": 2078,
+     "offerWithinMaximum": true,
      "offerWithinIdeal": false
     },
     {
-     "seller": "established seller",
-     "totalCents": 3130,
-     "itemCents": 3130,
+     "seller": "benisfwm",
+     "totalCents": 2599,
+     "itemCents": 2599,
      "shippingCents": 0,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/157525975224",
-     "checkedOn": "2026-12-29",
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/377412434063",
+     "checkedOn": "2026-12-31",
      "status": "runner-up",
-     "note": "Free shipping",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "note": "Free shipping, Or Best Offer",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 647 feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
+     "proposedOfferCents": 2079,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 2079,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": []
@@ -2366,6 +2422,10 @@
    "asked": [
     {
      "observed_on": "2026-12-29",
+     "reported_ask_cents": 2799
+    },
+    {
+     "observed_on": "2026-12-31",
      "reported_ask_cents": 2799
     }
    ],
@@ -2420,21 +2480,42 @@
     }
    ],
    "currentAskCents": 2799,
-   "listingUrl": "https://www.ebay.com/itm/287745915729",
+   "listingUrl": "https://www.ebay.com/itm/365687021192",
    "listings": [
     {
-     "seller": "Wuhan seller (44 feedback)",
+     "seller": "cardverse_toyhub_1",
      "totalCents": 2799,
      "itemCents": 2799,
      "shippingCents": 0,
-     "condition": "NM or better",
-     "url": "https://www.ebay.com/itm/287745915729",
-     "checkedOn": "2026-12-29",
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/365687021192",
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; FLAG low feedback, no returns; 2 available",
+     "note": "Free shipping, Or Best Offer",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "44 feedback, no returns — flag",
+     "sellerReputation": "99.9%, 1.7K feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 2239,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 2239,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
+    },
+    {
+     "seller": "tcgbiaocang",
+     "totalCents": 2799,
+     "itemCents": 2799,
+     "shippingCents": 0,
+     "condition": "unspecified",
+     "url": "https://www.ebay.com/itm/287745915729",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Free shipping, Or Best Offer",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "100%, 43 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 2239,
@@ -2451,6 +2532,10 @@
     {
      "observed_on": "2026-12-29",
      "reported_ask_cents": 6499
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 6385
     }
    ],
    "months": [
@@ -2503,22 +2588,43 @@
      "reported_median_cents": 6489
     }
    ],
-   "currentAskCents": 6499,
-   "listingUrl": "https://www.ebay.com/p/22057056050",
+   "currentAskCents": 6385,
+   "listingUrl": "https://www.ebay.com/itm/840209185337",
    "listings": [
     {
-     "seller": "eBay lowest (PokeFocus)",
-     "totalCents": 6499,
-     "itemCents": 6499,
-     "shippingCents": null,
+     "seller": "heritage_yard_sale",
+     "totalCents": 6385,
+     "itemCents": 5700,
+     "shippingCents": 685,
      "condition": "NM",
-     "url": "https://www.ebay.com/p/22057056050",
-     "checkedOn": "2026-12-29",
-     "status": "headline-only",
-     "note": "FLAG shipping not verified — headline only, not delivered total; TCGplayer low $52.00 / NM market $64.59",
+     "url": "https://www.ebay.com/itm/840209185337",
+     "checkedOn": "2026-12-31",
+     "status": "last-recorded",
+     "note": "Verified delivered total (replaces headline-only baseline)",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": null,
+     "sellerReputation": "100%, 49 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "banana.collects",
+     "totalCents": 6549,
+     "itemCents": 6549,
+     "shippingCents": 0,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/407466776827",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Free shipping, just listed",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 58 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -2535,6 +2641,10 @@
     {
      "observed_on": "2026-12-29",
      "reported_ask_cents": 10800
+    },
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 8083
     }
    ],
    "months": [
@@ -2587,29 +2697,50 @@
      "reported_median_cents": 9399
     }
    ],
-   "currentAskCents": 10800,
-   "listingUrl": "https://www.ebay.com/itm/287775708463",
+   "currentAskCents": 8083,
+   "listingUrl": "https://www.ebay.com/itm/820542751728",
    "listings": [
     {
-     "seller": "fla.cards305",
-     "totalCents": 10800,
-     "itemCents": 10000,
-     "shippingCents": 800,
-     "condition": "NM or better",
-     "url": "https://www.ebay.com/itm/287775708463",
-     "checkedOn": "2026-12-29",
+     "seller": "de.real.17",
+     "totalCents": 8083,
+     "itemCents": 7500,
+     "shippingCents": 583,
+     "condition": "unspecified",
+     "url": "https://www.ebay.com/itm/820542751728",
+     "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Seller 50 feedback 100%; no returns; cheaper headlines shipping-unverified ($85 eBay NM, TCGplayer low $89.89)",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
+     "note": "Or Best Offer; FLAG low feedback, condition unspecified",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "100%, 18 feedback — flag",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
+     "proposedOfferCents": 6750,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 7333,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "future_tokyo",
+     "totalCents": 8649,
+     "itemCents": 7349,
+     "shippingCents": 1300,
+     "condition": "unspecified",
+     "url": "https://www.ebay.com/itm/168952591363",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Or Best Offer",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "100%, 168 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 6247,
+     "offerDiscountPct": 15,
+     "offerTotalCents": 7547,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -2668,7 +2799,29 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": [],
+   "listings": [
+    {
+     "seller": "eBay seller (159 feedback)",
+     "totalCents": 4700,
+     "itemCents": 4000,
+     "shippingCents": 700,
+     "condition": "MP",
+     "url": "https://www.ebay.com/itm/860275712329",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Or Best Offer; 9 photos, BW87 visible",
+     "bestOffer": true,
+     "conditionTier": "MP",
+     "sellerReputation": "159 feedback",
+     "binderNote": "Artwork clean; left-edge whitening; no crease/dent noted",
+     "damageFlags": null,
+     "proposedOfferCents": 3600,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 4300,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    }
+   ],
    "estimateMonthly": [
     {
      "period": "2025-12",
@@ -2733,7 +2886,12 @@
    ]
   },
   "20": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 4205
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -2784,9 +2942,52 @@
      "reported_median_cents": 7203
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
-   "listings": [],
+   "currentAskCents": 4205,
+   "listingUrl": "https://www.ebay.com/itm/407291247015",
+   "listings": [
+    {
+     "seller": "conerstoregolf",
+     "totalCents": 4205,
+     "itemCents": 3500,
+     "shippingCents": 705,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/407291247015",
+     "checkedOn": "2026-12-31",
+     "status": "last-recorded",
+     "note": "Or Best Offer; 5 photos front/back, BW88 visible, artwork clean; neutral feedback re shipping sleeve on another card",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 21 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 3150,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 3855,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "eBay seller (5 feedback)",
+     "totalCents": 3365,
+     "itemCents": 2800,
+     "shippingCents": 565,
+     "condition": "LP",
+     "url": "https://www.ebay.com/itm/287773272404",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Single cropped front photo — back/damage unverified",
+     "bestOffer": false,
+     "conditionTier": "LP",
+     "sellerReputation": "100%, 5 feedback",
+     "binderNote": "Binder candidate, unverified back/damage",
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
    "estimateMonthly": [
     {
      "period": "2025-12",
@@ -2851,7 +3052,12 @@
    ]
   },
   "21": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 5756
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -2902,9 +3108,52 @@
      "reported_median_cents": 5792
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
-   "listings": [],
+   "currentAskCents": 5756,
+   "listingUrl": "https://www.ebay.com/itm/820226253790",
+   "listings": [
+    {
+     "seller": "evolvedphoenix",
+     "totalCents": 5756,
+     "itemCents": 5100,
+     "shippingCents": 656,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/820226253790",
+     "checkedOn": "2026-12-31",
+     "status": "last-recorded",
+     "note": "Or Best Offer; 3 photos",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "19 feedback, % not shown",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 4335,
+     "offerDiscountPct": 15,
+     "offerTotalCents": 4991,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "isgo-5918",
+     "totalCents": 4871,
+     "itemCents": 4215,
+     "shippingCents": 656,
+     "condition": "LP",
+     "url": "https://www.ebay.com/itm/237263382556",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Or Best Offer; 10 photos",
+     "bestOffer": true,
+     "conditionTier": "LP",
+     "sellerReputation": "100%, 16 feedback",
+     "binderNote": "Artwork clean",
+     "damageFlags": null,
+     "proposedOfferCents": 3794,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 4450,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    }
+   ],
    "estimateMonthly": [
     {
      "period": "2025-12",
@@ -3022,7 +3271,29 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": [],
+   "listings": [
+    {
+     "seller": "eBay seller (103 feedback)",
+     "totalCents": 3000,
+     "itemCents": 3000,
+     "shippingCents": 0,
+     "condition": "LP",
+     "url": "https://www.ebay.com/itm/900205362533",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Free shipping, Or Best Offer; 10 photos",
+     "bestOffer": true,
+     "conditionTier": "LP",
+     "sellerReputation": "103 feedback",
+     "binderNote": "Artwork clean — strong binder value",
+     "damageFlags": null,
+     "proposedOfferCents": 2700,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 2700,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    }
+   ],
    "estimateMonthly": [
     {
      "period": "2026-01",
@@ -3087,7 +3358,12 @@
    ]
   },
   "23": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 5705
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -3138,9 +3414,52 @@
      "reported_median_cents": 7481
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
-   "listings": [],
+   "currentAskCents": 5705,
+   "listingUrl": "https://www.ebay.com/itm/128164955552",
+   "listings": [
+    {
+     "seller": "8039as",
+     "totalCents": 5705,
+     "itemCents": 5000,
+     "shippingCents": 705,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/128164955552",
+     "checkedOn": "2026-12-31",
+     "status": "last-recorded",
+     "note": "Or Best Offer; 2 photos, BW91 visible",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 247 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 4500,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 5205,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "sponge-821",
+     "totalCents": 5605,
+     "itemCents": 4900,
+     "shippingCents": 705,
+     "condition": "LP",
+     "url": "https://www.ebay.com/itm/820546122890",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Title says NM but specifics LP",
+     "bestOffer": false,
+     "conditionTier": "LP",
+     "sellerReputation": "2 feedback",
+     "binderNote": "Artwork clean",
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
    "estimateMonthly": [
     {
      "period": "2025-12",
@@ -3205,7 +3524,12 @@
    ]
   },
   "24": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 9205
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -3256,9 +3580,52 @@
      "reported_median_cents": 8700
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
-   "listings": [],
+   "currentAskCents": 9205,
+   "listingUrl": "https://www.ebay.com/itm/227673211478",
+   "listings": [
+    {
+     "seller": "wibr_81",
+     "totalCents": 9205,
+     "itemCents": 8500,
+     "shippingCents": 705,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/227673211478",
+     "checkedOn": "2026-12-31",
+     "status": "last-recorded",
+     "note": "Or Best Offer; 2 photos, above max",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 83 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 6800,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 7505,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
+    },
+    {
+     "seller": "isellpokemontcg",
+     "totalCents": 6087,
+     "itemCents": 5500,
+     "shippingCents": 587,
+     "condition": "LP",
+     "url": "https://www.ebay.com/itm/377380238571",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Or Best Offer; 10 photos; FLAG negative 'never shipped' feedback",
+     "bestOffer": true,
+     "conditionTier": "LP",
+     "sellerReputation": "95%, 18 feedback — flag",
+     "binderNote": "Artwork clean",
+     "damageFlags": null,
+     "proposedOfferCents": 4950,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 5537,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    }
+   ],
    "estimateMonthly": [
     {
      "period": "2025-12",
@@ -3376,7 +3743,71 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": [],
+   "listings": [
+    {
+     "seller": "ja712260",
+     "totalCents": 7705,
+     "itemCents": 7000,
+     "shippingCents": 705,
+     "condition": "LP",
+     "url": "https://www.ebay.com/itm/358902283306",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Or Best Offer; no valid NM copy found Dec 31 — NM pending",
+     "bestOffer": true,
+     "conditionTier": "LP",
+     "sellerReputation": "96.1%, 47 feedback",
+     "binderNote": "Closest binder copy; NM pending",
+     "damageFlags": null,
+     "proposedOfferCents": 6300,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 7005,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "zyl-2841",
+     "totalCents": 5705,
+     "itemCents": 5000,
+     "shippingCents": 705,
+     "condition": "MP",
+     "url": "https://www.ebay.com/itm/366850154395",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Or Best Offer; 8 photos",
+     "bestOffer": true,
+     "conditionTier": "MP",
+     "sellerReputation": "100%, 48 feedback",
+     "binderNote": "Artwork clean",
+     "damageFlags": null,
+     "proposedOfferCents": 4500,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 5205,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "Rue's Cards",
+     "totalCents": 5103,
+     "itemCents": 4500,
+     "shippingCents": 603,
+     "condition": "HP",
+     "url": "https://www.ebay.com/itm/307304311060",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Or Best Offer",
+     "bestOffer": true,
+     "conditionTier": "HP",
+     "sellerReputation": "100%, 1,432 feedback",
+     "binderNote": "Front artwork presentable; substantial discount vs NM median",
+     "damageFlags": "HP — check photos for creases/dents/peeling before buying",
+     "proposedOfferCents": 4050,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 4653,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    }
+   ],
    "estimateMonthly": [
     {
      "period": "2025-12",
@@ -3441,7 +3872,12 @@
    ]
   },
   "27": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 7420
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -3492,9 +3928,52 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
-   "listings": [],
+   "currentAskCents": 7420,
+   "listingUrl": "https://www.ebay.com/itm/800834939102",
+   "listings": [
+    {
+     "seller": "Pennys Emporium NC",
+     "totalCents": 7420,
+     "itemCents": 7420,
+     "shippingCents": 0,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/800834939102",
+     "checkedOn": "2026-12-31",
+     "status": "last-recorded",
+     "note": "Free shipping, Or Best Offer; seller away until Jan 4; Standard Envelope flag on $74 item",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "99.8%, 848 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 5936,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 5936,
+     "offerWithinMaximum": false,
+     "offerWithinIdeal": false
+    },
+    {
+     "seller": "FindersKeepersNJ",
+     "totalCents": 4649,
+     "itemCents": 3999,
+     "shippingCents": 650,
+     "condition": "LP",
+     "url": "https://www.ebay.com/itm/327520089011",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "6 photos; seller states back left-edge whitening, front presents nicely",
+     "bestOffer": false,
+     "conditionTier": "LP",
+     "sellerReputation": "100%, 8,055 feedback",
+     "binderNote": "Clean artwork, back whitening only; no crease/dent/peeling stated",
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
    "estimateMonthly": [
     {
      "period": "2026-01",
@@ -3562,51 +4041,51 @@
  "anniversaryPairs": [
   {
    "name": "Articuno — Illustration Rare",
-   "sourceDate": "2026-12-30",
+   "sourceDate": "2026-12-31",
    "mapping": "EN 132/128 → CN 107/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "132/128",
-     "ask_cents": 299,
+     "ask_cents": 350,
      "market_cents": 349
     },
     {
      "language": "zh-CN",
      "card_number_source": "107/103",
-     "ask_cents": 239,
+     "ask_cents": 199,
      "market_cents": 187
     }
    ]
   },
   {
    "name": "Pikachu ex — Pika-Pika Parade SIR",
-   "sourceDate": "2026-12-30",
+   "sourceDate": "2026-12-31",
    "mapping": "EN 149/128 → CN 126/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "149/128",
-     "ask_cents": 3202,
+     "ask_cents": 3705,
      "market_cents": 3500
     },
     {
      "language": "zh-CN",
      "card_number_source": "126/103",
-     "ask_cents": 1949,
+     "ask_cents": 1878,
      "market_cents": 938
     }
    ]
   },
   {
    "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-   "sourceDate": "2026-12-30",
+   "sourceDate": "2026-12-31",
    "mapping": "EN 150/128 → CN 127/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "150/128",
-     "ask_cents": 3705,
+     "ask_cents": 4156,
      "market_cents": 3805
     },
     {
@@ -3619,57 +4098,57 @@
   },
   {
    "name": "Sylveon ex SIR",
-   "sourceDate": "2026-12-30",
+   "sourceDate": "2026-12-31",
    "mapping": "EN 153/128 → CN 130/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "153/128",
-     "ask_cents": 3127,
+     "ask_cents": 3295,
      "market_cents": 3003
     },
     {
      "language": "zh-CN",
      "card_number_source": "130/103",
-     "ask_cents": 1749,
+     "ask_cents": 1699,
      "market_cents": 888
     }
    ]
   },
   {
    "name": "Gengar ex SIR",
-   "sourceDate": "2026-12-30",
+   "sourceDate": "2026-12-31",
    "mapping": "EN 154/128 → CN 131/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "154/128",
-     "ask_cents": 4602,
+     "ask_cents": 5781,
      "market_cents": 5042
     },
     {
      "language": "zh-CN",
      "card_number_source": "131/103",
-     "ask_cents": 1599,
+     "ask_cents": 1790,
      "market_cents": 1019
     }
    ]
   },
   {
    "name": "Dark Tyranitar — Classic Collection",
-   "sourceDate": "2026-12-30",
+   "sourceDate": "2026-12-31",
    "mapping": "EN 19/109 (Classic) → CN 144/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "19/109 (Classic)",
-     "ask_cents": 697,
+     "ask_cents": 935,
      "market_cents": 899
     },
     {
      "language": "zh-CN",
      "card_number_source": "144/103",
-     "ask_cents": 607,
+     "ask_cents": 786,
      "market_cents": 380
     }
    ]
@@ -3679,9 +4158,9 @@
   {
    "id": "b30cn-3",
    "language": "zh-CN",
-   "sourceDate": "2026-12-28",
+   "sourceDate": "2026-12-31",
    "sellerCount": 3,
-   "totalCents": 8342,
+   "totalCents": 8481,
    "sellers": [
     {
      "name": "cangkacards",
@@ -3706,22 +4185,22 @@
      ]
     },
     {
-     "name": "dpconstruction",
-     "subtotalCents": 239,
+     "name": "sut-card-co",
+     "subtotalCents": 199,
      "items": [
       {
        "name": "Articuno — Illustration Rare",
-       "cents": 239
+       "cents": 199
       }
      ]
     },
     {
-     "name": "brdo-2377",
-     "subtotalCents": 607,
+     "name": "onmp45_2",
+     "subtotalCents": 786,
      "items": [
       {
        "name": "Dark Tyranitar — Classic Collection",
-       "cents": 607
+       "cents": 786
       }
      ]
     }
@@ -3730,118 +4209,244 @@
   {
    "id": "b30cn-4",
    "language": "zh-CN",
-   "sourceDate": "2026-12-28",
+   "sourceDate": "2026-12-31",
    "sellerCount": 4,
-   "totalCents": 8242,
+   "totalCents": 8410,
    "sellers": [
     {
-     "name": "cacardbot",
-     "subtotalCents": 5797,
+     "name": "cangkacards",
+     "subtotalCents": 5547,
      "items": [
       {
-       "name": "Pikachu ex — Pika-Pika Parade SIR",
-       "cents": 1999
-      },
-      {
        "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-       "cents": 1999
+       "cents": 1949
       },
       {
        "name": "Sylveon ex SIR",
-       "cents": 1799
+       "cents": 1749
+      },
+      {
+       "name": "Gengar ex SIR",
+       "cents": 1849
       }
      ]
     },
     {
-     "name": "dpconstruction",
-     "subtotalCents": 239,
+     "name": "sut-card-co",
+     "subtotalCents": 199,
      "items": [
       {
        "name": "Articuno — Illustration Rare",
-       "cents": 239
+       "cents": 199
       }
      ]
     },
     {
-     "name": "fuzhoufengningjie-0",
-     "subtotalCents": 1599,
+     "name": "almayyll",
+     "subtotalCents": 1878,
      "items": [
       {
-       "name": "Gengar ex SIR",
-       "cents": 1599
+       "name": "Pikachu ex — Pika-Pika Parade SIR",
+       "cents": 1878
       }
      ]
     },
     {
-     "name": "brdo-2377",
-     "subtotalCents": 607,
+     "name": "onmp45_2",
+     "subtotalCents": 786,
      "items": [
       {
        "name": "Dark Tyranitar — Classic Collection",
-       "cents": 607
+       "cents": 786
       }
      ]
     }
    ]
   },
   {
-   "id": "b30cn-5",
+   "id": "b30cn-6",
    "language": "zh-CN",
-   "sourceDate": "2026-12-28",
-   "sellerCount": 5,
-   "totalCents": 8231,
+   "sourceDate": "2026-12-31",
+   "sellerCount": 6,
+   "totalCents": 8351,
    "sellers": [
     {
+     "name": "sut-card-co",
+     "subtotalCents": 199,
+     "items": [
+      {
+       "name": "Articuno — Illustration Rare",
+       "cents": 199
+      }
+     ]
+    },
+    {
+     "name": "almayyll",
+     "subtotalCents": 1878,
+     "items": [
+      {
+       "name": "Pikachu ex — Pika-Pika Parade SIR",
+       "cents": 1878
+      }
+     ]
+    },
+    {
      "name": "cacardbot",
-     "subtotalCents": 3798,
+     "subtotalCents": 1999,
      "items": [
       {
        "name": "Pikachu ex — Zip-Zap Frenzy SIR",
        "cents": 1999
-      },
+      }
+     ]
+    },
+    {
+     "name": "neweaglejenny",
+     "subtotalCents": 1699,
+     "items": [
       {
        "name": "Sylveon ex SIR",
-       "cents": 1799
+       "cents": 1699
       }
      ]
     },
     {
-     "name": "dpconstruction",
-     "subtotalCents": 239,
-     "items": [
-      {
-       "name": "Articuno — Illustration Rare",
-       "cents": 239
-      }
-     ]
-    },
-    {
-     "name": "deckndicehaven",
-     "subtotalCents": 1988,
-     "items": [
-      {
-       "name": "Pikachu ex — Pika-Pika Parade SIR",
-       "cents": 1988
-      }
-     ]
-    },
-    {
-     "name": "fuzhoufengningjie-0",
-     "subtotalCents": 1599,
+     "name": "ctptcg-50",
+     "subtotalCents": 1790,
      "items": [
       {
        "name": "Gengar ex SIR",
-       "cents": 1599
+       "cents": 1790
       }
      ]
     },
     {
-     "name": "brdo-2377",
-     "subtotalCents": 607,
+     "name": "onmp45_2",
+     "subtotalCents": 786,
      "items": [
       {
        "name": "Dark Tyranitar — Classic Collection",
-       "cents": 607
+       "cents": 786
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b30en-4",
+   "language": "en",
+   "sourceDate": "2026-12-31",
+   "sellerCount": 4,
+   "totalCents": 19163,
+   "sellers": [
+    {
+     "name": "superstackbros_1",
+     "subtotalCents": 8598,
+     "items": [
+      {
+       "name": "Pikachu ex — Pika-Pika Parade SIR",
+       "cents": 3999
+      },
+      {
+       "name": "Pikachu ex — Zip-Zap Frenzy SIR",
+       "cents": 4599
+      }
+     ]
+    },
+    {
+     "name": "grezachollection_on_ig",
+     "subtotalCents": 4434,
+     "items": [
+      {
+       "name": "Sylveon ex SIR",
+       "cents": 3499
+      },
+      {
+       "name": "Dark Tyranitar — Classic Collection",
+       "cents": 935
+      }
+     ]
+    },
+    {
+     "name": "schwakstradingcards",
+     "subtotalCents": 350,
+     "items": [
+      {
+       "name": "Articuno — Illustration Rare",
+       "cents": 350
+      }
+     ]
+    },
+    {
+     "name": "nxtlevel_finds",
+     "subtotalCents": 5781,
+     "items": [
+      {
+       "name": "Gengar ex SIR",
+       "cents": 5781
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b30en-5",
+   "language": "en",
+   "sourceDate": "2026-12-31",
+   "sellerCount": 5,
+   "totalCents": 18426,
+   "sellers": [
+    {
+     "name": "grezachollection_on_ig",
+     "subtotalCents": 4434,
+     "items": [
+      {
+       "name": "Sylveon ex SIR",
+       "cents": 3499
+      },
+      {
+       "name": "Dark Tyranitar — Classic Collection",
+       "cents": 935
+      }
+     ]
+    },
+    {
+     "name": "schwakstradingcards",
+     "subtotalCents": 350,
+     "items": [
+      {
+       "name": "Articuno — Illustration Rare",
+       "cents": 350
+      }
+     ]
+    },
+    {
+     "name": "eyedocandcards",
+     "subtotalCents": 3705,
+     "items": [
+      {
+       "name": "Pikachu ex — Pika-Pika Parade SIR",
+       "cents": 3705
+      }
+     ]
+    },
+    {
+     "name": "booogeysteve",
+     "subtotalCents": 4156,
+     "items": [
+      {
+       "name": "Pikachu ex — Zip-Zap Frenzy SIR",
+       "cents": 4156
+      }
+     ]
+    },
+    {
+     "name": "nxtlevel_finds",
+     "subtotalCents": 5781,
+     "items": [
+      {
+       "name": "Gengar ex SIR",
+       "cents": 5781
       }
      ]
     }
@@ -3850,67 +4455,67 @@
   {
    "id": "b30en-6",
    "language": "en",
-   "sourceDate": "2026-12-28",
+   "sourceDate": "2026-12-31",
    "sellerCount": 6,
-   "totalCents": 15632,
+   "totalCents": 18222,
    "sellers": [
     {
-     "name": "empyre_sh",
-     "subtotalCents": 299,
+     "name": "schwakstradingcards",
+     "subtotalCents": 350,
      "items": [
       {
        "name": "Articuno — Illustration Rare",
-       "cents": 299
+       "cents": 350
       }
      ]
     },
     {
-     "name": "keboo3501",
-     "subtotalCents": 3202,
-     "items": [
-      {
-       "name": "Pikachu ex — Pika-Pika Parade SIR",
-       "cents": 3202
-      }
-     ]
-    },
-    {
-     "name": "jux33",
+     "name": "eyedocandcards",
      "subtotalCents": 3705,
      "items": [
       {
-       "name": "Pikachu ex — Zip-Zap Frenzy SIR",
+       "name": "Pikachu ex — Pika-Pika Parade SIR",
        "cents": 3705
       }
      ]
     },
     {
-     "name": "josircollectibles",
-     "subtotalCents": 3127,
+     "name": "booogeysteve",
+     "subtotalCents": 4156,
+     "items": [
+      {
+       "name": "Pikachu ex — Zip-Zap Frenzy SIR",
+       "cents": 4156
+      }
+     ]
+    },
+    {
+     "name": "midweststation",
+     "subtotalCents": 3295,
      "items": [
       {
        "name": "Sylveon ex SIR",
-       "cents": 3127
+       "cents": 3295
       }
      ]
     },
     {
-     "name": "rnicybr_61",
-     "subtotalCents": 4602,
-     "items": [
-      {
-       "name": "Gengar ex SIR",
-       "cents": 4602
-      }
-     ]
-    },
-    {
-     "name": "bussinorbustintradingcardlounge",
-     "subtotalCents": 697,
+     "name": "grezachollection_on_ig",
+     "subtotalCents": 935,
      "items": [
       {
        "name": "Dark Tyranitar — Classic Collection",
-       "cents": 697
+       "cents": 935
+      }
+     ]
+    },
+    {
+     "name": "nxtlevel_finds",
+     "subtotalCents": 5781,
+     "items": [
+      {
+       "name": "Gengar ex SIR",
+       "cents": 5781
       }
      ]
     }
@@ -3919,11 +4524,11 @@
  ],
  "counts": {
   "series": 25,
-  "ask_observations": 244,
+  "ask_observations": 266,
   "monthly_slots": 300,
   "monthly_medians": 106,
   "anniversary_pairs": 6,
-  "seller_groupings": 4,
+  "seller_groupings": 6,
   "monthly_gaps": 194
  }
 }
