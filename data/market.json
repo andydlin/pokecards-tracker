@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 7,
+ "catalogVersion": 8,
  "asOf": "2026-12-30",
  "checkedLabel": "Wed Dec 30, 2026",
  "basketCents": 220934,
@@ -91,7 +91,8 @@
      "status": "runner-up",
      "note": "UK pokehaunters $574.13 import not shown skipped"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "1": {
    "asked": [
@@ -274,7 +275,8 @@
      "status": "runner-up",
      "note": "Reference listing, Last one, Or Best Offer, photo-verified"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "2": {
    "asked": [
@@ -446,7 +448,8 @@
      "status": "runner-up",
      "note": "Free shipping, Or Best Offer"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "5": {
    "asked": [
@@ -618,7 +621,8 @@
      "status": "runner-up",
      "note": "Free shipping, Or Best Offer"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "6": {
    "asked": [
@@ -790,7 +794,8 @@
      "status": "runner-up",
      "note": "Established seller; free shipping, Or Best Offer (fuzhoufengningjie-0 $51.49 0-feedback also recorded)"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "7": {
    "asked": [
@@ -962,7 +967,8 @@
      "status": "runner-up",
      "note": "Free shipping"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "8": {
    "asked": [
@@ -1134,7 +1140,8 @@
      "status": "runner-up",
      "note": "Confirmed-text listing"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "9-single": {
    "asked": [
@@ -1306,7 +1313,8 @@
      "status": "runner-up",
      "note": null
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "9-set": {
    "asked": [
@@ -1463,7 +1471,8 @@
      "status": "last-recorded",
      "note": "Free shipping, Or Best Offer; photo-verified both SARs, 4 lots"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "10": {
    "asked": [
@@ -1635,7 +1644,8 @@
      "status": "runner-up",
      "note": "1 feedback"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "11": {
    "asked": [
@@ -1807,7 +1817,8 @@
      "status": "runner-up",
      "note": "Code PREMEHOLIDAY26 to $165.69, expires Jan 5, 2027"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "12": {
    "asked": [
@@ -1919,7 +1930,8 @@
      "status": "runner-up",
      "note": "Repriced up"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "14": {
    "asked": [
@@ -1992,7 +2004,8 @@
      "status": "last-recorded",
      "note": "Free shipping, Or Best Offer; Shenzhen, 3756 feedback, Top Rated Plus; 5 available/4 sold"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "15": {
    "asked": [
@@ -2076,7 +2089,8 @@
      "status": "runner-up",
      "note": "Free shipping"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "16": {
    "asked": [
@@ -2149,7 +2163,8 @@
      "status": "last-recorded",
      "note": "Free shipping, Or Best Offer; FLAG low feedback, no returns; 2 available"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "17": {
    "asked": [
@@ -2222,7 +2237,8 @@
      "status": "headline-only",
      "note": "FLAG shipping not verified — headline only, not delivered total; TCGplayer low $52.00 / NM market $64.59"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "18": {
    "asked": [
@@ -2295,7 +2311,8 @@
      "status": "last-recorded",
      "note": "Seller 50 feedback 100%; no returns; cheaper headlines shipping-unverified ($85 eBay NM, TCGplayer low $89.89)"
     }
-   ]
+   ],
+   "estimateMonthly": []
   },
   "19": {
    "asked": [],
@@ -2351,7 +2368,69 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": []
+   "listings": [],
+   "estimateMonthly": [
+    {
+     "period": "2025-12",
+     "estimateCents": 4349,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-01",
+     "estimateCents": 5724,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-02",
+     "estimateCents": 4838,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-03",
+     "estimateCents": 5850,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-04",
+     "estimateCents": 5294,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-05",
+     "estimateCents": 6000,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-07",
+     "estimateCents": 6912,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-08",
+     "estimateCents": 8801,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-09",
+     "estimateCents": 8824,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-10",
+     "estimateCents": 8982,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-11",
+     "estimateCents": 9795,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-12",
+     "estimateCents": 9680,
+     "source": "UltraBall"
+    }
+   ]
   },
   "20": {
    "asked": [],
@@ -2407,7 +2486,69 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": []
+   "listings": [],
+   "estimateMonthly": [
+    {
+     "period": "2025-12",
+     "estimateCents": 2945,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-01",
+     "estimateCents": 5250,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-02",
+     "estimateCents": 4650,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-03",
+     "estimateCents": 5220,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-04",
+     "estimateCents": 4500,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-05",
+     "estimateCents": 5207,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-07",
+     "estimateCents": 5277,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-08",
+     "estimateCents": 5146,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-09",
+     "estimateCents": 5068,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-10",
+     "estimateCents": 5543,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-11",
+     "estimateCents": 5129,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-12",
+     "estimateCents": 7220,
+     "source": "UltraBall"
+    }
+   ]
   },
   "21": {
    "asked": [],
@@ -2463,7 +2604,69 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": []
+   "listings": [],
+   "estimateMonthly": [
+    {
+     "period": "2025-12",
+     "estimateCents": 4192,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-01",
+     "estimateCents": 4707,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-02",
+     "estimateCents": 4500,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-03",
+     "estimateCents": 5999,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-04",
+     "estimateCents": 5731,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-05",
+     "estimateCents": 5331,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-07",
+     "estimateCents": 5866,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-08",
+     "estimateCents": 6543,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-09",
+     "estimateCents": 7341,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-10",
+     "estimateCents": 7886,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-11",
+     "estimateCents": 8388,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-12",
+     "estimateCents": 9599,
+     "source": "UltraBall"
+    }
+   ]
   },
   "22": {
    "asked": [],
@@ -2519,7 +2722,69 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": []
+   "listings": [],
+   "estimateMonthly": [
+    {
+     "period": "2026-01",
+     "estimateCents": 3715,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-02",
+     "estimateCents": 3318,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-03",
+     "estimateCents": 4374,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-04",
+     "estimateCents": 4148,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-05",
+     "estimateCents": 4285,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-06",
+     "estimateCents": 4936,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-07",
+     "estimateCents": 4679,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-08",
+     "estimateCents": 5178,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-09",
+     "estimateCents": 5479,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-10",
+     "estimateCents": 5980,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-11",
+     "estimateCents": 7121,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-12",
+     "estimateCents": 7500,
+     "source": "UltraBall"
+    }
+   ]
   },
   "23": {
    "asked": [],
@@ -2575,7 +2840,69 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": []
+   "listings": [],
+   "estimateMonthly": [
+    {
+     "period": "2025-12",
+     "estimateCents": 3457,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-01",
+     "estimateCents": 3796,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-02",
+     "estimateCents": 4035,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-03",
+     "estimateCents": 4739,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-04",
+     "estimateCents": 4654,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-05",
+     "estimateCents": 4226,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-07",
+     "estimateCents": 5424,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-08",
+     "estimateCents": 6386,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-09",
+     "estimateCents": 6735,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-10",
+     "estimateCents": 7726,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-11",
+     "estimateCents": 8936,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-12",
+     "estimateCents": 8760,
+     "source": "UltraBall"
+    }
+   ]
   },
   "24": {
    "asked": [],
@@ -2631,7 +2958,69 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": []
+   "listings": [],
+   "estimateMonthly": [
+    {
+     "period": "2025-12",
+     "estimateCents": 4122,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-01",
+     "estimateCents": 4007,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-02",
+     "estimateCents": 4175,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-03",
+     "estimateCents": 5250,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-04",
+     "estimateCents": 5596,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-05",
+     "estimateCents": 6256,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-07",
+     "estimateCents": 11100,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-08",
+     "estimateCents": 11400,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-09",
+     "estimateCents": 11100,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-10",
+     "estimateCents": 10600,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-11",
+     "estimateCents": 10200,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-12",
+     "estimateCents": 9330,
+     "source": "UltraBall"
+    }
+   ]
   },
   "25": {
    "asked": [],
@@ -2687,7 +3076,69 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": []
+   "listings": [],
+   "estimateMonthly": [
+    {
+     "period": "2025-12",
+     "estimateCents": 15000,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-01",
+     "estimateCents": 17200,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-02",
+     "estimateCents": 13800,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-03",
+     "estimateCents": 17300,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-04",
+     "estimateCents": 17200,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-05",
+     "estimateCents": 18300,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-07",
+     "estimateCents": 27200,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-08",
+     "estimateCents": 22000,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-09",
+     "estimateCents": 20700,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-10",
+     "estimateCents": 31600,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-11",
+     "estimateCents": 31200,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-12",
+     "estimateCents": 30000,
+     "source": "UltraBall"
+    }
+   ]
   },
   "26": {
    "asked": [],
@@ -2743,7 +3194,69 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": []
+   "listings": [],
+   "estimateMonthly": [
+    {
+     "period": "2025-12",
+     "estimateCents": 6321,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-01",
+     "estimateCents": 7500,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-02",
+     "estimateCents": 7130,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-03",
+     "estimateCents": 6965,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-04",
+     "estimateCents": 7499,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-05",
+     "estimateCents": 7500,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-07",
+     "estimateCents": 11800,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-08",
+     "estimateCents": 13000,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-09",
+     "estimateCents": 12100,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-10",
+     "estimateCents": 12700,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-11",
+     "estimateCents": 13800,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-12",
+     "estimateCents": 12900,
+     "source": "UltraBall"
+    }
+   ]
   },
   "27": {
    "asked": [],
@@ -2799,7 +3312,69 @@
    ],
    "currentAskCents": null,
    "listingUrl": null,
-   "listings": []
+   "listings": [],
+   "estimateMonthly": [
+    {
+     "period": "2026-01",
+     "estimateCents": 2430,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-02",
+     "estimateCents": 2963,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-03",
+     "estimateCents": 2549,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-04",
+     "estimateCents": 2999,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-05",
+     "estimateCents": 2352,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-06",
+     "estimateCents": 3425,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-07",
+     "estimateCents": 3265,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-08",
+     "estimateCents": 4049,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-09",
+     "estimateCents": 4318,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-10",
+     "estimateCents": 4498,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-11",
+     "estimateCents": 4997,
+     "source": "UltraBall"
+    },
+    {
+     "period": "2026-12",
+     "estimateCents": 5820,
+     "source": "UltraBall"
+    }
+   ]
   }
  },
  "anniversaryPairs": [

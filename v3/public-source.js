@@ -106,6 +106,23 @@ function parseListings(row){
     return {seller:l.seller,totalCents:l.totalCents,itemCents:l.itemCents,shippingCents:l.shippingCents,condition:l.condition,url:l.url,checkedOn:l.checkedOn,status:l.status,note:l.note};
   });
 }
+// Market estimates (Dec 30, 2026): additive market.json estimateMonthly
+// field (UltraBall month-end for Sylveon 19-27). Absent in older market
+// data / legacy / baseline paths -> empty list, never a crash. Estimates
+// are condition-levelled aggregator values, never sold medians; absent
+// months are gaps.
+function parseEstimates(row,asOf){
+  if(row.estimateMonthly===undefined)return[];
+  requireMuse(Array.isArray(row.estimateMonthly)&&row.estimateMonthly.length<=240,'invalid estimates');
+  let prev='';
+  return row.estimateMonthly.map(e=>{
+    requireMuse(e&&isPeriod(e.period)&&e.period<=asOf.slice(0,7)&&e.period>prev,'invalid estimate period');
+    requireMuse(isCents(e.estimateCents),'invalid estimate value');
+    requireMuse(typeof e.source==='string'&&e.source&&e.source.length<=40,'invalid estimate source');
+    prev=e.period;
+    return {period:e.period,estimateCents:e.estimateCents,source:e.source};
+  });
+}
 function isPeriod(s){return typeof s==='string'&&/^\d{4}-(0[1-9]|1[0-2])$/.test(s)}
 function nextPeriod(p){let y=Number(p.slice(0,4)),m=Number(p.slice(5,7))+1;if(m>12){y++;m=1}return y+'-'+String(m).padStart(2,'0')}
 function parseSharedCatalog(catalog,market,baseline){
@@ -177,7 +194,8 @@ function parseSharedCatalog(catalog,market,baseline){
       changeSincePrevious:changeMeasure(asked.at(-2),asked.at(-1)),
       changeSinceFirst:changeMeasure(asked[0],asked.at(-1)),
       verified30dMedianCents:null,verified90dMedianCents:null,
-      listings:parseListings(row)
+      listings:parseListings(row),
+      estimateMonthly:parseEstimates(row,asOf)
     };
   }
   requireMuse(Array.isArray(market.anniversaryPairs),'invalid anniversary pairs');
