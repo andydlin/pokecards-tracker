@@ -3,7 +3,7 @@
  "catalogVersion": 10,
  "asOf": "2026-12-31",
  "checkedLabel": "Thu Dec 31, 2026",
- "basketCents": 252364,
+ "basketCents": 252286,
  "series": {
   "13": {
    "asked": [
@@ -264,7 +264,7 @@
     },
     {
      "period": "2026-12",
-     "reported_median_cents": 7199
+     "reported_median_cents": 7161
     }
    ],
    "currentAskCents": 7459,
@@ -683,7 +683,7 @@
     }
    ],
    "currentAskCents": 5200,
-   "listingUrl": "",
+   "listingUrl": "https://www.ebay.com/itm/377658606171",
    "listings": [
     {
      "seller": "pokard",
@@ -691,10 +691,10 @@
      "itemCents": 5200,
      "shippingCents": 0,
      "condition": "unspecified",
-     "url": null,
+     "url": "https://www.ebay.com/itm/377658606171",
      "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Or Best Offer; item id not retained",
+     "note": "Or Best Offer; item id filled Dec 31 rerun",
      "bestOffer": true,
      "conditionTier": "not recorded",
      "sellerReputation": "100%, 45 feedback",
@@ -880,7 +880,7 @@
     }
    ],
    "currentAskCents": 4386,
-   "listingUrl": "",
+   "listingUrl": "https://www.ebay.com/itm/820515816403",
    "listings": [
     {
      "seller": "fuzhoufengningjie-0",
@@ -888,10 +888,10 @@
      "itemCents": 4386,
      "shippingCents": 0,
      "condition": "unspecified",
-     "url": null,
+     "url": "https://www.ebay.com/itm/820515816403",
      "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; FLAG 0% seller; item id not retained",
+     "note": "Free shipping, Or Best Offer; FLAG 0% seller; item id filled Dec 31 rerun (store BrocadeCards)",
      "bestOffer": true,
      "conditionTier": "not recorded",
      "sellerReputation": "0% seller — flag",
@@ -1450,7 +1450,7 @@
     }
    ],
    "currentAskCents": 1595,
-   "listingUrl": "",
+   "listingUrl": "https://www.ebay.com/itm/860280962073",
    "listings": [
     {
      "seller": "patchkings",
@@ -1458,10 +1458,10 @@
      "itemCents": 1459,
      "shippingCents": 136,
      "condition": "unspecified",
-     "url": null,
+     "url": "https://www.ebay.com/itm/860280962073",
      "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Or Best Offer, just listed; item id not retained",
+     "note": "Or Best Offer, just listed; item id filled Dec 31 rerun",
      "bestOffer": true,
      "conditionTier": "not recorded",
      "sellerReputation": "100%, 291 feedback",
@@ -1643,21 +1643,21 @@
     }
    ],
    "currentAskCents": 3599,
-   "listingUrl": "",
+   "listingUrl": "https://www.ebay.com/itm/840237501074",
    "listings": [
     {
-     "seller": "sunyu* (full name not retained)",
+     "seller": "sunyuxiao130",
      "totalCents": 3599,
      "itemCents": 3599,
      "shippingCents": 0,
      "condition": "NM",
-     "url": null,
+     "url": "https://www.ebay.com/itm/840237501074",
      "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping; seller name/item id not fully retained",
+     "note": "Free shipping, 3 available, no Best Offer; seller/item filled Dec 31 rerun (store CN-TCG-Store)",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": "100%",
+     "sellerReputation": "99.5%, 283 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -1819,7 +1819,7 @@
     }
    ],
    "currentAskCents": 3949,
-   "listingUrl": "",
+   "listingUrl": "https://www.ebay.com/itm/336928445993",
    "listings": [
     {
      "seller": "fuzhou_5",
@@ -1827,10 +1827,10 @@
      "itemCents": 3949,
      "shippingCents": 0,
      "condition": "NM",
-     "url": null,
+     "url": "https://www.ebay.com/itm/336928445993",
      "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping; FLAG 1 feedback; item id not retained",
+     "note": "Free shipping, no Best Offer shown; FLAG low feedback; item id filled Dec 31 rerun (store BaoKeCollect, 44 items sold)",
      "bestOffer": false,
      "conditionTier": "NM",
      "sellerReputation": "100%, 1 feedback — flag",
@@ -2476,7 +2476,7 @@
     },
     {
      "period": "2026-12",
-     "reported_median_cents": 1999
+     "reported_median_cents": 2553
     }
    ],
    "currentAskCents": 2799,
@@ -2535,7 +2535,7 @@
     },
     {
      "observed_on": "2026-12-31",
-     "reported_ask_cents": 6385
+     "reported_ask_cents": 6356
     }
    ],
    "months": [
@@ -2585,22 +2585,22 @@
     },
     {
      "period": "2026-12",
-     "reported_median_cents": 6489
+     "reported_median_cents": 6488
     }
    ],
-   "currentAskCents": 6385,
+   "currentAskCents": 6356,
    "listingUrl": "https://www.ebay.com/itm/840209185337",
    "listings": [
     {
      "seller": "heritage_yard_sale",
-     "totalCents": 6385,
+     "totalCents": 6356,
      "itemCents": 5700,
-     "shippingCents": 685,
+     "shippingCents": 656,
      "condition": "NM",
      "url": "https://www.ebay.com/itm/840209185337",
      "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Verified delivered total (replaces headline-only baseline)",
+     "note": "Verified delivered total (replaces headline-only baseline); re-verified live Dec 31 rerun, shipping down $0.29",
      "bestOffer": false,
      "conditionTier": "NM",
      "sellerReputation": "100%, 49 feedback",
@@ -2644,7 +2644,7 @@
     },
     {
      "observed_on": "2026-12-31",
-     "reported_ask_cents": 8083
+     "reported_ask_cents": 8034
     }
    ],
    "months": [
@@ -2694,22 +2694,22 @@
     },
     {
      "period": "2026-12",
-     "reported_median_cents": 9399
+     "reported_median_cents": 8990
     }
    ],
-   "currentAskCents": 8083,
+   "currentAskCents": 8034,
    "listingUrl": "https://www.ebay.com/itm/820542751728",
    "listings": [
     {
      "seller": "de.real.17",
-     "totalCents": 8083,
+     "totalCents": 8034,
      "itemCents": 7500,
-     "shippingCents": 583,
+     "shippingCents": 534,
      "condition": "unspecified",
      "url": "https://www.ebay.com/itm/820542751728",
      "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Or Best Offer; FLAG low feedback, condition unspecified",
+     "note": "Or Best Offer; FLAG low feedback, condition unspecified; re-verified live Dec 31 rerun, shipping down $0.49",
      "bestOffer": true,
      "conditionTier": "not recorded",
      "sellerReputation": "100%, 18 feedback — flag",
@@ -2717,7 +2717,7 @@
      "damageFlags": null,
      "proposedOfferCents": 6750,
      "offerDiscountPct": 10,
-     "offerTotalCents": 7333,
+     "offerTotalCents": 7284,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
     },
@@ -3940,7 +3940,7 @@
      "url": "https://www.ebay.com/itm/800834939102",
      "checkedOn": "2026-12-31",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; seller away until Jan 4; Standard Envelope flag on $74 item",
+     "note": "Free shipping, Or Best Offer; seller away until Jan 4; Standard Envelope flag on $74 item; re-verified live Dec 31 rerun (seller display theashman400)",
      "bestOffer": true,
      "conditionTier": "NM",
      "sellerReputation": "99.8%, 848 feedback",

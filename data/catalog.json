@@ -749,9 +749,9 @@
     "short": "Charizard VSTAR",
     "call": "BUYABLE",
     "trend": "Verified total within max",
-    "medianText": "$64.95 (30d eBay sold median)",
-    "coverage": "Dec 2026 dated sales (13) + 30d aggregators",
-    "targetText": "Ideal ≤ $58 · Max $65 — $63.85 within max",
+    "medianText": "$64.88 (Dec, headline, n=40)",
+    "coverage": "Dec 2026 dated sales · 40 headline (NM+unspecified; LP/damaged excluded)",
+    "targetText": "Ideal ≤ $58 · Max $65 — $63.56 within max",
     "idealCents": 5800,
     "maximumCents": 6500
    }
@@ -793,9 +793,9 @@
     "short": "Mewtwo VSTAR",
     "call": "BUY NOW",
     "trend": "Dropped below ideal, flagged",
-    "medianText": "$93.99 (Dec, headline)",
+    "medianText": "$89.90 (Dec, headline, n=13)",
     "coverage": "Jun + Dec 2026 aggregator sales",
-    "targetText": "Ideal ≤ $85 · Max $95 — $80.83 at ideal (flagged)",
+    "targetText": "Ideal ≤ $85 · Max $95 — $80.34 at ideal (flagged)",
     "idealCents": 8500,
     "maximumCents": 9500
    }
@@ -1281,7 +1281,7 @@
     "call": "WAIT",
     "trend": "First validated NM ask, well above max",
     "medianText": "Insufficient sold data",
-    "coverage": "Dec 2026 · 1 stated-NM sale; verified ask check pending",
+    "coverage": "Dec 2026 · 2 stated-NM sales; still insufficient for a median",
     "targetText": "Ideal ≤ $45 · Max $55 — $74.20 above max",
     "idealCents": 4500,
     "maximumCents": 5500
