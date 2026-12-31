@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 9,
+ "catalogVersion": 10,
  "asOf": "2026-12-30",
  "checkedLabel": "Wed Dec 30, 2026",
  "series": [
@@ -809,8 +809,6 @@
    "code": "066/S-P · Promo",
    "group": "Special releases",
    "background": "#eee3c6",
-   "archivedOn": "2026-12-29",
-   "archiveReason": "Removed at user request Dec 29, 2026",
    "artwork": {
     "note": "No artwork available in the source snapshot",
     "v3Assets": [],
@@ -833,7 +831,9 @@
    "tracker": {
     "name": "Pikachu — 066/S-P VW ID.3 Promo",
     "short": "Pikachu"
-   }
+   },
+   "archivedOn": "2026-12-29",
+   "archiveReason": "Removed at user request Dec 29, 2026"
   },
   {
    "id": "4",
@@ -844,8 +844,6 @@
    "code": "CS4aC · 148/132",
    "group": "Eeveelutions",
    "background": "#e9dfe4",
-   "archivedOn": "2026-12-22",
-   "archiveReason": "Purchased by user Dec 20, 2026",
    "artwork": {
     "note": "Reference printing; same artwork",
     "v3Assets": [],
@@ -868,7 +866,9 @@
    "tracker": {
     "name": "Sylveon V — CS4aC 148/132 SR",
     "short": "Sylveon V"
-   }
+   },
+   "archivedOn": "2026-12-22",
+   "archiveReason": "Purchased by user Dec 20, 2026"
   },
   {
    "id": "19",

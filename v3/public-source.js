@@ -103,7 +103,20 @@ function parseListings(row){
     requireMuse(isISODate(l.checkedOn),'invalid listing checked date');
     requireMuse(['last-recorded','runner-up','headline-only'].includes(l.status),'invalid listing status');
     requireMuse(l.note===null||typeof l.note==='string','invalid listing note');
-    return {seller:l.seller,totalCents:l.totalCents,itemCents:l.itemCents,shippingCents:l.shippingCents,condition:l.condition,url:l.url,checkedOn:l.checkedOn,status:l.status,note:l.note};
+    // Negotiation fields (Dec 31, 2026), additive: absent in older data.
+    const optCents=v=>v===undefined||v===null||isCentsOrZero(v);
+    const optBool=v=>v===undefined||v===null||typeof v==='boolean';
+    const optStr=v=>v===undefined||v===null||typeof v==='string';
+    requireMuse(optBool(l.bestOffer),'invalid listing bestOffer');
+    requireMuse(optCents(l.proposedOfferCents)&&optCents(l.offerTotalCents),'invalid listing offer');
+    requireMuse(l.offerDiscountPct===undefined||l.offerDiscountPct===null||(Number.isSafeInteger(l.offerDiscountPct)&&l.offerDiscountPct>=0&&l.offerDiscountPct<=90),'invalid listing discount');
+    requireMuse(optBool(l.offerWithinMaximum)&&optBool(l.offerWithinIdeal),'invalid listing offer flags');
+    requireMuse(optStr(l.conditionTier)&&optStr(l.sellerReputation)&&optStr(l.binderNote)&&optStr(l.damageFlags),'invalid listing negotiation text');
+    return {seller:l.seller,totalCents:l.totalCents,itemCents:l.itemCents,shippingCents:l.shippingCents,condition:l.condition,url:l.url,checkedOn:l.checkedOn,status:l.status,note:l.note,
+      bestOffer:l.bestOffer===true,conditionTier:l.conditionTier??null,sellerReputation:l.sellerReputation??null,
+      binderNote:l.binderNote??null,damageFlags:l.damageFlags??null,
+      proposedOfferCents:l.proposedOfferCents??null,offerDiscountPct:l.offerDiscountPct??null,
+      offerTotalCents:l.offerTotalCents??null,offerWithinMaximum:l.offerWithinMaximum??null,offerWithinIdeal:l.offerWithinIdeal??null};
   });
 }
 // Market estimates (Dec 30, 2026): additive market.json estimateMonthly

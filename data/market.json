@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 9,
+ "catalogVersion": 10,
  "asOf": "2026-12-30",
  "checkedLabel": "Wed Dec 30, 2026",
  "basketCents": 220934,
@@ -78,7 +78,17 @@
      "url": "https://www.ebay.com/itm/860270305357",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Or Best Offer; photo-verified SC 171/151 AR; seller 100% but only 4 feedback"
+     "note": "Or Best Offer; photo-verified SC 171/151 AR; seller 100% but only 4 feedback",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100% positive, only 4 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 44000,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 44705,
+     "offerWithinMaximum": false,
+     "offerWithinIdeal": false
     },
     {
      "seller": "NovaMint TCG",
@@ -89,7 +99,17 @@
      "url": null,
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": "UK pokehaunters $574.13 import not shown skipped"
+     "note": "UK pokehaunters $574.13 import not shown skipped",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -251,7 +271,17 @@
      "url": "https://www.ebay.com/itm/287773896606",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Photo-verified 132/127 SR alt art"
+     "note": "Photo-verified 132/127 SR alt art",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     },
     {
      "seller": "vanvalkenburg",
@@ -262,7 +292,17 @@
      "url": null,
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": "Free shipping, Or Best Offer"
+     "note": "Free shipping, Or Best Offer",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "not recorded",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 5999,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 5999,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     },
     {
      "seller": "TCGcard-China",
@@ -273,7 +313,17 @@
      "url": "https://www.ebay.com/itm/157479086358",
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": "Reference listing, Last one, Or Best Offer, photo-verified"
+     "note": "Reference listing, Last one, Or Best Offer, photo-verified",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "not recorded",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 6216,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 6216,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -435,7 +485,17 @@
      "url": "https://www.ebay.com/itm/397222608955",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Free shipping"
+     "note": "Free shipping",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     },
     {
      "seller": "benisfwm (FWM)",
@@ -446,7 +506,17 @@
      "url": null,
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": "Free shipping, Or Best Offer"
+     "note": "Free shipping, Or Best Offer",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "not recorded",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 10029,
+     "offerDiscountPct": 15,
+     "offerTotalCents": 10029,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -608,7 +678,17 @@
      "url": "https://www.ebay.com/itm/820519872750",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Free shipping; FLAG 0-feedback seller"
+     "note": "Free shipping; FLAG 0-feedback seller",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     },
     {
      "seller": "benisfwm",
@@ -619,7 +699,17 @@
      "url": null,
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": "Free shipping, Or Best Offer"
+     "note": "Free shipping, Or Best Offer",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "not recorded",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 4399,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 4399,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -781,7 +871,17 @@
      "url": "https://www.ebay.com/itm/206795748078",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; FLAG 0% seller"
+     "note": "Free shipping, Or Best Offer; FLAG 0% seller",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "0% seller — flag",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 4213,
+     "offerDiscountPct": 15,
+     "offerTotalCents": 4213,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     },
     {
      "seller": "benisfwm",
@@ -792,7 +892,17 @@
      "url": null,
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": "Established seller; free shipping, Or Best Offer (fuzhoufengningjie-0 $51.49 0-feedback also recorded)"
+     "note": "Established seller; free shipping, Or Best Offer (fuzhoufengningjie-0 $51.49 0-feedback also recorded)",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "not recorded",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 4239,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 4239,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -954,7 +1064,17 @@
      "url": "https://www.ebay.com/itm/820524039693",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Free shipping; FLAG 0-feedback seller"
+     "note": "Free shipping; FLAG 0-feedback seller",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     },
     {
      "seller": "a1860618",
@@ -965,7 +1085,17 @@
      "url": null,
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": "Free shipping"
+     "note": "Free shipping",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -1127,7 +1257,17 @@
      "url": "https://www.ebay.com/itm/227288665529",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Or Best Offer; photo shows all three sealed Chinese VMAX cards, numbers not legible — flag"
+     "note": "Or Best Offer; photo shows all three sealed Chinese VMAX cards, numbers not legible — flag",
+     "bestOffer": true,
+     "conditionTier": "sealed",
+     "sellerReputation": "not recorded",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 4050,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 4713,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     },
     {
      "seller": "Deck&Dice Haven HK",
@@ -1138,7 +1278,17 @@
      "url": null,
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": "Confirmed-text listing"
+     "note": "Confirmed-text listing",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -1300,7 +1450,17 @@
      "url": "https://www.ebay.com/itm/860269911924",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; photo-verified single SC 245/208; seller 100%, 45 feedback; condition unspecified"
+     "note": "Free shipping, Or Best Offer; photo-verified single SC 245/208; seller 100%, 45 feedback; condition unspecified",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "100%, 45 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 1350,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 1350,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     },
     {
      "seller": "ctptcg-50",
@@ -1311,7 +1471,17 @@
      "url": null,
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": null
+     "note": null,
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -1469,7 +1639,17 @@
      "url": "https://www.ebay.com/itm/168877532472",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; photo-verified both SARs, 4 lots"
+     "note": "Free shipping, Or Best Offer; photo-verified both SARs, 4 lots",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "not recorded",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 2718,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 2718,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": []
@@ -1631,7 +1811,17 @@
      "url": "https://www.ebay.com/itm/840220605414",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; FLAG 0-feedback seller"
+     "note": "Free shipping, Or Best Offer; FLAG 0-feedback seller",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "0-feedback seller — flag",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 3509,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 3509,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     },
     {
      "seller": "fuzhou_5",
@@ -1642,7 +1832,17 @@
      "url": null,
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": "1 feedback"
+     "note": "1 feedback",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -1804,7 +2004,17 @@
      "url": "https://www.ebay.com/itm/376799777922",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Free shipping, Last one; possibly new seller"
+     "note": "Free shipping, Last one; possibly new seller",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     },
     {
      "seller": "PremeCollectibles",
@@ -1815,7 +2025,17 @@
      "url": null,
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": "Code PREMEHOLIDAY26 to $165.69, expires Jan 5, 2027"
+     "note": "Code PREMEHOLIDAY26 to $165.69, expires Jan 5, 2027",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -1917,7 +2137,17 @@
      "url": "https://www.ebay.com/itm/376678032929",
      "checkedOn": "2026-12-28",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; photo-verified SC 173/132 Moonbreon; seller 100%, 670 feedback; condition unspecified"
+     "note": "Free shipping, Or Best Offer; photo-verified SC 173/132 Moonbreon; seller 100%, 670 feedback; condition unspecified",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "100%, 670 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 67489,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 67489,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     },
     {
      "seller": "KirinVault",
@@ -1928,7 +2158,17 @@
      "url": null,
      "checkedOn": "2026-12-28",
      "status": "runner-up",
-     "note": "Repriced up"
+     "note": "Repriced up",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -2002,7 +2242,17 @@
      "url": "https://www.ebay.com/itm/357660930894",
      "checkedOn": "2026-12-29",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; Shenzhen, 3756 feedback, Top Rated Plus; 5 available/4 sold"
+     "note": "Free shipping, Or Best Offer; Shenzhen, 3756 feedback, Top Rated Plus; 5 available/4 sold",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "3,756 feedback, Top Rated Plus",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 3037,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 3037,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": []
@@ -2076,7 +2326,17 @@
      "url": "https://www.ebay.com/itm/840050220714",
      "checkedOn": "2026-12-29",
      "status": "last-recorded",
-     "note": "Or Best Offer; 10%-off sale ending ~Dec 31; 5 available"
+     "note": "Or Best Offer; 10%-off sale ending ~Dec 31; 5 available",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "1,256 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 1982,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 2381,
+     "offerWithinMaximum": false,
+     "offerWithinIdeal": false
     },
     {
      "seller": "established seller",
@@ -2087,7 +2347,17 @@
      "url": "https://www.ebay.com/itm/157525975224",
      "checkedOn": "2026-12-29",
      "status": "runner-up",
-     "note": "Free shipping"
+     "note": "Free shipping",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -2161,7 +2431,17 @@
      "url": "https://www.ebay.com/itm/287745915729",
      "checkedOn": "2026-12-29",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; FLAG low feedback, no returns; 2 available"
+     "note": "Free shipping, Or Best Offer; FLAG low feedback, no returns; 2 available",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "44 feedback, no returns — flag",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 2239,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 2239,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": []
@@ -2235,7 +2515,17 @@
      "url": "https://www.ebay.com/p/22057056050",
      "checkedOn": "2026-12-29",
      "status": "headline-only",
-     "note": "FLAG shipping not verified — headline only, not delivered total; TCGplayer low $52.00 / NM market $64.59"
+     "note": "FLAG shipping not verified — headline only, not delivered total; TCGplayer low $52.00 / NM market $64.59",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -2309,7 +2599,17 @@
      "url": "https://www.ebay.com/itm/287775708463",
      "checkedOn": "2026-12-29",
      "status": "last-recorded",
-     "note": "Seller 50 feedback 100%; no returns; cheaper headlines shipping-unverified ($85 eBay NM, TCGplayer low $89.89)"
+     "note": "Seller 50 feedback 100%; no returns; cheaper headlines shipping-unverified ($85 eBay NM, TCGplayer low $89.89)",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []

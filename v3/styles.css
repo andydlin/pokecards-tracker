@@ -94,3 +94,9 @@
  .listing-link{align-self:stretch;text-align:center}
  .listing-nolink{align-self:flex-start}
 }
+
+.negotiation-head{margin-top:22px}
+.offer-flag{display:inline-block;margin-top:8px;font-size:.78rem;font-weight:650;border-radius:999px;padding:3px 10px;border:1px solid var(--border)}
+.offer-flag.within-ideal{background:#dce8d8;color:#2f5233}
+.offer-flag.within-max{background:#eef0da;color:#5c5a2e}
+.offer-flag.above-max{background:transparent;color:var(--muted)}

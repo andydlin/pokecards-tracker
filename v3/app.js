@@ -97,6 +97,7 @@ function listingsTab(c){
     return '<h2>'+(pending?'Pending validation':'No recorded listings')+'</h2><p>'+
       (pending?'No validated qualifying listing yet — stock, condition, shipping, seller and photo still need a live check, so no listing is shown here. Approved thresholds are read-only and are never raised without approval.'
               :'No recorded listings are available from this data source. Historical asks are under History; live availability, condition, seller and exact delivered price must be checked before buying.')+
+      (pending?'<p class="listing-intro">Negotiation opportunities pending: Best Offer listings (including visually appealing LP/MP binder copies, priced separately from NM medians) appear here once validated live. A rejected offer is not a reason to increase the budget.</p>':'')+
       '</p><div class="listing-pending">'+rows.map(([a,b])=>'<div class="tile-market-row"><span>'+esc(a)+'</span><b>'+esc(b)+'</b></div>').join('')+'</div>';
   }
   return '<h2>Recorded listings</h2><p class="listing-intro">Lowest recorded first, raw/ungraded only. Each listing is labelled with the date it was recorded — it is not live-verified today, so verify availability, condition, seller and delivered price on eBay before buying.</p><div class="listing-list">'+
@@ -109,6 +110,29 @@ function listingsTab(c){
       '<div class="listing-price"><strong>'+moneyCents(l.totalCents)+'</strong><span>'+esc(priceKind)+'</span></div>'+
       '<div class="listing-meta"><span class="listing-seller">'+esc(l.seller)+'</span><span>Condition: '+esc(l.condition||'not recorded')+'</span><span class="listing-status">'+esc(listingStatusLabel(l))+'</span></div>'+
       breakdown+(l.note?'<p class="listing-note">'+esc(l.note)+'</p>':'')+'</div>'+
+      (l.url?'<a class="primary-button listing-link" href="'+esc(l.url)+'" target="_blank" rel="noopener">View on eBay</a>'
+            :'<span class="listing-nolink">No direct link recorded</span>')+'</article>';
+  }).join('')+'</div>'+negotiationSection(listings);
+}
+function negotiationSection(listings){
+  const opps=listings.filter(l=>l.bestOffer&&l.proposedOfferCents!=null);
+  if(!opps.length)return '';
+  return '<h2 class="negotiation-head">Negotiation opportunities</h2>'+
+  '<p class="listing-intro">Best Offer listings with a patient opening offer, typically 10–20% below the ask and adjusted against sold evidence for the same language, printing and condition. Offer totals include recorded shipping, before tax. A rejected offer is not a reason to increase the budget — maximums are never raised without approval.</p>'+
+  '<div class="listing-list">'+opps.map(l=>{
+    const flag=l.offerWithinIdeal?'<span class="offer-flag within-ideal">Offer total within ideal</span>'
+      :l.offerWithinMaximum?'<span class="offer-flag within-max">Offer total within maximum</span>'
+      :'<span class="offer-flag above-max">Still above maximum — patient only</span>';
+    const meta=[esc(l.seller),
+      l.sellerReputation?'Seller: '+esc(l.sellerReputation):null,
+      'Condition: '+esc(l.conditionTier&&l.conditionTier!=='not recorded'?l.conditionTier:(l.condition||'not recorded')),
+      l.binderNote?esc(l.binderNote):null,
+      l.damageFlags?'Damage: '+esc(l.damageFlags):null,
+      esc(listingStatusLabel(l))].filter(Boolean).join(' · ');
+    return '<article class="listing-row negotiation-row"><div class="listing-main">'+
+      '<div class="listing-price"><strong>Offer '+moneyCents(l.proposedOfferCents)+'</strong><span>'+l.offerDiscountPct+'% below ask '+moneyCents(l.totalCents)+'</span></div>'+
+      '<div class="listing-breakdown">Shipping '+(l.shippingCents===0?'free':moneyCents(l.shippingCents))+' · Estimated total before tax '+moneyCents(l.offerTotalCents)+'</div>'+
+      '<div class="listing-meta"><span>'+meta+'</span></div>'+flag+'</div>'+
       (l.url?'<a class="primary-button listing-link" href="'+esc(l.url)+'" target="_blank" rel="noopener">View on eBay</a>'
             :'<span class="listing-nolink">No direct link recorded</span>')+'</article>';
   }).join('')+'</div>';
