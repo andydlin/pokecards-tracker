@@ -195,7 +195,13 @@ function parseSharedCatalog(catalog,market,baseline){
       // Immutable Dec 28, 2026 baseline: observations are a strict prefix.
       requireMuse(asked.length>=prior.asked.length&&prior.asked.every((p,i)=>asked[i].observed_on===p.observed_on&&asked[i].reported_ask_cents===p.reported_ask_cents),'baseline ask observations changed');
       const byPeriod=new Map(months.map(m=>[m.period,m.reported_median_cents]));
-      requireMuse(prior.months.every(m=>byPeriod.has(m.period)&&byPeriod.get(m.period)===m.reported_median_cents),'baseline monthly medians changed');
+      // Months before the baseline month are immutable. The baseline month
+      // itself (Dec 2026) legitimately updates as new sales arrive after
+      // Dec 28 — requiring it frozen broke the shared path on Dec 31, 2026
+      // (Charizard V Dec median $71.99 -> $71.61) and hid every post-baseline
+      // card behind the fallback. It must still exist; value may move.
+      const baselineMonth=baseline.asOf.slice(0,7);
+      requireMuse(prior.months.every(m=>byPeriod.has(m.period)&&(m.period>=baselineMonth||byPeriod.get(m.period)===m.reported_median_cents)),'baseline monthly medians changed');
     }
     out.series[entry.id]={
       offerId:prior?prior.offerId:'catalog-'+entry.id,
