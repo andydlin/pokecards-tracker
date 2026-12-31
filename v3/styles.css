@@ -50,10 +50,6 @@
 /* Source provenance and private-to-browser settings. */
 .source-banner{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 13px;margin:0 0 16px;background:#eff0e8;border:1px solid #dedfd3;border-radius:10px;font-size:12px;line-height:1.45;color:#596759}
 .source-banner a{color:var(--accent);font-weight:650;white-space:nowrap}
-.preference-form{display:grid;gap:12px;margin-top:16px}
-.preference-form label{display:grid;gap:6px;font-size:13px;font-weight:600}
-.preference-form input,.preference-form select{width:100%;padding:10px 12px;border:1px solid #dedfd3;background:#fffdf8;border-radius:9px;font:inherit;color:inherit}
-.preference-form .primary-button{justify-self:start}
 @media(max-width:560px){.source-banner{align-items:flex-start;flex-direction:column;gap:5px}}
 
 /* Card-detail modal typography + Listings tab (Dec 30, 2026 user request:

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 6,
+ "catalogVersion": 7,
  "asOf": "2026-12-30",
  "checkedLabel": "Wed Dec 30, 2026",
  "series": [
@@ -43,7 +43,9 @@
     "trend": "Easing from 2026 peak",
     "medianText": "~$585",
     "coverage": "Sep–Dec 2026 · 46 sales (eBay totals + PriceCharting headlines); Terapeak back to Apr 2025",
-    "targetText": "≤ $200 — user waiting for ~$200"
+    "targetText": "≤ $200 — user waiting for ~$200",
+    "idealCents": 20000,
+    "maximumCents": 20000
    }
   },
   {
@@ -85,7 +87,9 @@
     "trend": "Cheap copy gone",
     "medianText": "$83.07",
     "coverage": "Jun–Oct 2026 · 26 sales",
-    "targetText": "≤ $70 — $74.59 does not qualify"
+    "targetText": "Ideal ≤ $65 · Max $70 — $74.59 above max",
+    "idealCents": 6500,
+    "maximumCents": 7000
    }
   },
   {
@@ -123,11 +127,13 @@
    "tracker": {
     "name": "Glaceon VMAX — CS4aC 168/132 HR",
     "short": "Glaceon VMAX",
-    "call": "BUY NOW",
+    "call": "BUYABLE",
     "trend": "Flat to rising",
     "medianText": "$138.88",
     "coverage": "Jan–Oct 2026 · 23 sales",
-    "targetText": "Buy at ≤ $130 — $116.09 qualifies"
+    "targetText": "Ideal ≤ $110 · Max $120 — $116.09 within max",
+    "idealCents": 11000,
+    "maximumCents": 12000
    }
   },
   {
@@ -169,7 +175,9 @@
     "trend": "Cooled, now flat",
     "medianText": "$47.50",
     "coverage": "Jan–Oct 2026 · 29 sales",
-    "targetText": "≤ $50 — $52.15 does not qualify"
+    "targetText": "Ideal ≤ $44 · Max $50 — $52.15 above max",
+    "idealCents": 4400,
+    "maximumCents": 5000
    }
   },
   {
@@ -211,7 +219,9 @@
     "trend": "Flat, volatile",
     "medianText": "$54.49",
     "coverage": "Jun–Oct 2026 · 18 sales",
-    "targetText": "Buy at ≤ $52 — $49.56 qualifies (flagged seller)"
+    "targetText": "Ideal ≤ $45 · Max $50 — $49.56 within max (flagged seller)",
+    "idealCents": 4500,
+    "maximumCents": 5000
    }
   },
   {
@@ -249,11 +259,13 @@
    "tracker": {
     "name": "Flareon V — CS4aC 137/132 SR",
     "short": "Flareon V",
-    "call": "BUY NOW",
+    "call": "BUYABLE",
     "trend": "Rising",
     "medianText": "$44.39",
     "coverage": "May–Oct 2026 · 23 sales",
-    "targetText": "Buy at ≤ $50 — $43.49 qualifies (flagged seller)"
+    "targetText": "Ideal ≤ $40 · Max $45 — $43.49 within max (flagged seller)",
+    "idealCents": 4000,
+    "maximumCents": 4500
    }
   },
   {
@@ -319,7 +331,9 @@
     "trend": "Dipped below typical range",
     "medianText": "$69.90",
     "coverage": "2026 · Terapeak trio rows $54–$71",
-    "targetText": "≤ $66 typical — $51.63 qualifies (photo-evidence)"
+    "targetText": "Ideal ≤ $55 · Max $65 — $51.63 at ideal (photo-evidence)",
+    "idealCents": 5500,
+    "maximumCents": 6500
    }
   },
   {
@@ -361,7 +375,9 @@
     "trend": "Dropped below target",
     "medianText": "$18.50",
     "coverage": "Oct–Nov 2026 · 30 sales",
-    "targetText": "≤ $17 — $15.00 qualifies (condition unspecified)"
+    "targetText": "Ideal ≤ $18 · Max $20 — $15.00 at ideal (condition unspecified)",
+    "idealCents": 1800,
+    "maximumCents": 2000
    }
   },
   {
@@ -411,11 +427,13 @@
    "tracker": {
     "name": "Eevee ex — 245 & 246 SAR 2-Card Set",
     "short": "Eevee Set",
-    "call": "BUYABLE",
+    "call": "FAIR",
     "trend": "Dropped below the fair band",
     "medianText": "$42.03",
     "coverage": "Jul–Oct 2026 · 15 raw set sales (Terapeak)",
-    "targetText": "Buy at ≤ $42 — $33.98 qualifies (flagged seller)"
+    "targetText": "Ideal ≤ $27 · Max $32 — $33.98 above max (flagged seller)",
+    "idealCents": 2700,
+    "maximumCents": 3200
    }
   },
   {
@@ -457,7 +475,9 @@
     "trend": "Crossed below target",
     "medianText": "$46.26",
     "coverage": "Oct–Nov 2026 · 59 sales; Jun launch avg ~$102 (Terapeak)",
-    "targetText": "≤ $43 — $38.99 qualifies (flagged seller)"
+    "targetText": "Ideal ≤ $40 · Max $45 — $38.99 at ideal (flagged seller)",
+    "idealCents": 4000,
+    "maximumCents": 4500
    }
   },
   {
@@ -507,11 +527,13 @@
    "tracker": {
     "name": "Charizard & Mewtwo VSTAR — 143/S-P & 144/S-P Set",
     "short": "Zard & Mewtwo",
-    "call": "BUY NOW",
+    "call": "BUYABLE",
     "trend": "Rising, with a caution",
     "medianText": "$165.00",
     "coverage": "May–Oct 2026 · 9 sales",
-    "targetText": "Buy at ≤ $175 — $159.22 qualifies"
+    "targetText": "Ideal ≤ $155 · Max $170 — $159.22 within max",
+    "idealCents": 15500,
+    "maximumCents": 17000
    }
   },
   {
@@ -553,7 +575,9 @@
     "trend": "Back below target",
     "medianText": "~$820",
     "coverage": "2026 · ~1 sale/week (PriceCharting)",
-    "targetText": "≤ $750 — $749.88 qualifies (condition unspecified)"
+    "targetText": "Ideal ≤ $750 · Max $800 — $749.88 at ideal (condition unspecified)",
+    "idealCents": 75000,
+    "maximumCents": 80000
    }
   },
   {
@@ -595,7 +619,9 @@
     "trend": "Added Dec 29 — Chinese cheaper",
     "medianText": "$34.39 (Sep–Dec, headline)",
     "coverage": "Jan–Dec 2026 · 23 sales (PikaQian headlines)",
-    "targetText": "≤ $34 provisional — $37.96 does not qualify"
+    "targetText": "Ideal ≤ $30 · Max $34 — $37.96 above max",
+    "idealCents": 3000,
+    "maximumCents": 3400
    }
   },
   {
@@ -637,7 +663,9 @@
     "trend": "Added Dec 29 — ask above solds",
     "medianText": "$19.50 (Sep–Dec, headline)",
     "coverage": "Jan–Dec 2026 · 22 sales (PikaQian headlines)",
-    "targetText": "≤ $23 provisional — $28.77 does not qualify"
+    "targetText": "Ideal ≤ $18 · Max $21 — $28.77 above max",
+    "idealCents": 1800,
+    "maximumCents": 2100
    }
   },
   {
@@ -675,11 +703,13 @@
    "tracker": {
     "name": "Entei V — CS6aC 154/131 SAR",
     "short": "Entei V",
-    "call": "FAIR",
+    "call": "WAIT",
     "trend": "Added Dec 29 — Chinese cheaper",
     "medianText": "$21.00 (2026, headline)",
     "coverage": "Jan–Dec 2026 · 21 sales (PikaQian headlines)",
-    "targetText": "≤ $24 provisional — $27.99 does not qualify"
+    "targetText": "Ideal ≤ $20 · Max $24 — $27.99 above max",
+    "idealCents": 2000,
+    "maximumCents": 2400
    }
   },
   {
@@ -721,7 +751,9 @@
     "trend": "Added Dec 29 — English cheapest",
     "medianText": "$64.95 (30d eBay sold median)",
     "coverage": "Dec 2026 dated sales (13) + 30d aggregators",
-    "targetText": "≤ $60 provisional — $64.99 headline does not qualify"
+    "targetText": "Ideal ≤ $58 · Max $65 — $64.99 headline, shipping unverified",
+    "idealCents": 5800,
+    "maximumCents": 6500
    }
   },
   {
@@ -763,7 +795,9 @@
     "trend": "Added Dec 29 — Japanese cheapest",
     "medianText": "$93.99 (Dec, headline)",
     "coverage": "Jun + Dec 2026 aggregator sales",
-    "targetText": "≤ $98 provisional — $108.00 does not qualify"
+    "targetText": "Ideal ≤ $85 · Max $95 — $108.00 above max",
+    "idealCents": 8500,
+    "maximumCents": 9500
    }
   },
   {
