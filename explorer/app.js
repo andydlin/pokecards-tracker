@@ -20,7 +20,7 @@ function displayDate(c){if(c.precision==='year'||!c.date)return String(c.year);l
 function dateKey(c){return c.precision==='year'?c.year+'-99-99':c.date||c.year+'-99-99'}
 function compare(a,b){switch(current.sort){case'new':return b.year-a.year||(a.precision==='year')-(b.precision==='year')||dateKey(b).localeCompare(dateKey(a));case'low':return (a.price??Infinity)-(b.price??Infinity)||dateKey(a).localeCompare(dateKey(b));case'high':return (b.price??-1)-(a.price??-1)||dateKey(a).localeCompare(dateKey(b));case'name':return a.name.localeCompare(b.name)||dateKey(a).localeCompare(dateKey(b));case'set':return a.set.localeCompare(b.set)||dateKey(a).localeCompare(dateKey(b));default:return a.year-b.year||dateKey(a).localeCompare(dateKey(b))||a.id.localeCompare(b.id)}}
 function img(c,style=''){return c.image?'<img src="'+esc(c.image)+'" alt="'+esc(c.name+' — '+c.set+' '+c.number+' · '+LANG[c.referenceImageLanguage||c.language]+(c.referenceImageLanguage?' reference image':''))+'" loading="lazy" decoding="async" '+style+' onerror="imageFailed(this)">':'<div class="no-image">Scan not available</div>'}
-window.imageFailed=function(i){if(!i.dataset.failed){i.dataset.failed='1';let card=byId.get(i.dataset.card||'');if(card&&card.imageOriginal&&i.src!==card.imageOriginal){i.src=card.imageOriginal;return}}let p=document.createElement('div');p.className='no-image';p.textContent='Scan not available';i.replaceWith(p)}
+window.imageFailed=function(i){if(!i.dataset.failed){i.dataset.failed='1';let card=byId.get(i.dataset.card||'');let fallback=i.dataset.original||card?.imageOriginal;if(fallback&&i.src!==fallback){i.src=fallback;return}}let p=document.createElement('div');p.className='no-image';p.textContent='Scan not available';i.replaceWith(p)}
 function searchTerm(c){return [c.name,c.number,c.set,LANG[c.language],'Pokemon',c.variant&&c.variant.toLowerCase().includes('nagaba')?'Yu Nagaba':''].filter(Boolean).join(' ')}
 function eBay(c,sold=false){return 'https://www.ebay.com/sch/i.html?_nkw='+encodeURIComponent(searchTerm(c))+(sold?'&LH_Sold=1&LH_Complete=1':'')}
 function tcg(c){if(c.priceProvider==="TCGplayer via TCGdex"&&c.priceUrl)return c.priceUrl;return 'https://www.tcgplayer.com/search/pokemon/product?productLineName=pokemon&q='+encodeURIComponent(c.name+' '+c.number+' '+c.set)}
@@ -80,13 +80,55 @@ function renderSetExplorer(c){
   let rows=all.filter(r=>members.includes(r.species||activeSpecies.id));rows.sort((a,b)=>a.name.localeCompare(b.name)||a.number.localeCompare(b.number,undefined,{numeric:true}));renderRows(rows,same.length);if(rows.length===same.length)box.insertAdjacentHTML('beforeend','<p class="set-note">No additional family cards indexed for this exact set. Check the full expansion for releases not yet cataloged.</p>')
  }).catch(()=>{if(selectedDetail===c)box.innerHTML=head(sameSpecies(base).length)+'<p class="set-note">The companion catalog could not be loaded. Try again or open the full expansion.</p>'});
 }
+
+const catalogRequests=new Map();
+function loadSpecies(p){
+ if(cache.has(p.id))return Promise.resolve(cache.get(p.id));
+ if(!catalogRequests.has(p.id))catalogRequests.set(p.id,fetch(p.file).then(r=>{if(!r.ok)throw Error('Catalog request failed');return r.json()}).then(rows=>{if(!Array.isArray(rows))throw Error('Invalid catalog');cache.set(p.id,rows);catalogRequests.delete(p.id);return rows}).catch(e=>{catalogRequests.delete(p.id);throw e}));
+ return catalogRequests.get(p.id);
+}
+function highestPriced(rows){return rows.filter(c=>Number.isFinite(c.price)&&c.price>=0).sort((a,b)=>b.price-a.price||a.id.localeCompare(b.id))[0]||null}
+function homeStack(p,rows){
+ const top=highestPriced(rows);
+ const lead=top||rows.find(c=>c.image)||rows[0];
+ const available=rows.filter(c=>c.image&&c.id!==lead?.id);
+ const preferred=(p.heroes||[]).map(k=>available.find(c=>c.id===k)).filter(Boolean);
+ const pool=[...new Map([...preferred,...available].map(c=>[c.id,c])).values()];
+ const sides=[pool[0],pool[1]];
+ const asset=c=>c&&({...c,image:p.coverImages?.[c.id]||c.image});
+ return {top,lead,sides,asset};
+}
+function homeTile(p,rows=null,failed=false){
+ const loading=rows===null, {top,lead,sides,asset}=homeStack(p,rows||[]);
+ const part=(c,pos)=>'<div class="home-stack-card '+pos+'">'+(c?img(asset(c),'data-original="'+esc(c.image||'')+'" class="stack-scan"'):'<div class="stack-placeholder" aria-hidden="true"></div>')+'</div>';
+ let label=loading?(failed?'Open catalog to retry':'Loading catalog…'):(rows.length.toLocaleString()+' printings · '+new Set(rows.map(c=>c.language)).size+' languages');
+ let meta=top?'<div class="home-top-info"><div class="home-top-detail"><span class="home-value-label">Highest estimated value</span><strong>'+esc(top.name)+' <span class="home-card-number">#'+esc(top.number)+'</span></strong><span class="home-card-set">'+esc(top.set)+' · '+esc(regionName(top))+'</span></div><strong class="home-top-price">'+money(top.price)+'</strong></div>':loading?'<div class="home-top-info home-loading-meta"><small>'+esc(failed?'Catalog could not load':'Finding featured cards…')+'</small></div>':'<div class="home-top-info home-loading-meta"><small>No price estimates available</small></div>';
+ return '<a class="home-tile" data-home-species="'+esc(p.id)+'" href="#'+esc(p.id)+'" aria-label="Browse '+esc(p.name)+' cards"><div class="home-stack" aria-label="Featured '+esc(p.name)+' cards">'+part(sides[0],'left')+part(sides[1],'right')+part(lead,'front')+'</div><div class="home-tile-body"><div class="home-species-head"><div><h2>'+esc(p.name)+'</h2><span>'+esc(label)+'</span></div><span class="home-open">View cards</span></div>'+meta+'</div></a>';
+}
+function showHome(){
+ ++loadToken;activeSpecies=null;selectedDetail=null;document.title='Pokewatch · Card Explorer';
+ if(el('details').open)el('details').close();
+ el('speciesView').hidden=true;el('homeView').hidden=false;
+ el('homeCount').textContent=manifest.length+' Pokémon';
+ el('speciesGallery').innerHTML=manifest.map(p=>homeTile(p,cache.get(p.id)||null)).join('');
+ for(let p of manifest)if(!cache.has(p.id))loadSpecies(p).then(rows=>{
+   let tile=Array.from(el('speciesGallery').querySelectorAll('[data-home-species]')).find(a=>a.dataset.homeSpecies===p.id);
+   if(tile&& !el('homeView').hidden)tile.outerHTML=homeTile(p,rows);
+ }).catch(()=>{let tile=Array.from(el('speciesGallery').querySelectorAll('[data-home-species]')).find(a=>a.dataset.homeSpecies===p.id);if(tile&&!el('homeView').hidden)tile.outerHTML=homeTile(p,null,true)});
+ window.scrollTo(0,0);
+}
+function routeCatalog(){
+ const id=location.hash.slice(1);const match=manifest.find(p=>p.id===id);
+ if(match){el('homeView').hidden=true;el('speciesView').hidden=false;if(el('details').open)el('details').close();selectedDetail=null;switchSpecies(match.id);window.scrollTo(0,0)}
+ else showHome();
+}
 async function switchSpecies(id){
  let chosen=manifest.find(p=>p.id===id)||manifest[0];if(!chosen)return;
  let token=++loadToken;activeSpecies=chosen;
  for(let b of document.querySelectorAll('#speciesTabs button')){let selected=b.dataset.species===chosen.id;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected))}
  el('count').textContent='Loading '+chosen.name+'…';el('cards').innerHTML='<div class="loading">Loading '+esc(chosen.name)+' card catalog…</div>';el('pagination').innerHTML='';
- try{let d=cache.get(chosen.id);if(!d){let r=await fetch(chosen.file);if(!r.ok)throw Error('Catalog request failed');d=await r.json();cache.set(chosen.id,d)}if(token!==loadToken)return;cards=d.map(c=>({...c,species:c.species||chosen.id}));current={langs:new Set(),search:'',sort:'old',exclusive:'all',era:'all',type:'all',price:'all',mode:'printing',page:1};initialize();if(typeof history!=='undefined')history.replaceState(null,'','#'+chosen.id);
+ try{let d=await loadSpecies(chosen);if(token!==loadToken)return;cards=d.map(c=>({...c,species:c.species||chosen.id}));current={langs:new Set(),search:'',sort:'old',exclusive:'all',era:'all',type:'all',price:'all',mode:'printing',page:1};initialize();
  }catch(e){if(token!==loadToken)return;el('count').textContent='Catalog unavailable';el('cards').innerHTML='<div class="empty"><h3>Unable to load '+esc(chosen.name)+'</h3><button id="retrySpecies">Try again</button></div>';el('retrySpecies').onclick=()=>switchSpecies(chosen.id);console.error(e)}
 }
 el('search').addEventListener('input',e=>{current.search=e.target.value;refresh()});for(let name of ['sort','era','type','price'])el(name).addEventListener('change',e=>{current[name]=e.target.value;refresh()});document.querySelectorAll('[name=exclusive]').forEach(n=>n.addEventListener('change',e=>{current.exclusive=e.target.value;refresh()}));el('reset').onclick=reset;el('printingMode').onclick=()=>{current.mode='printing';refresh()};el('artMode').onclick=()=>{current.mode='artwork';refresh()};el('mobileFilters').onclick=()=>{const expanded=el('filters').classList.toggle('mobile-open');el('mobileFilters').setAttribute('aria-expanded',expanded)};el('cards').addEventListener('click',e=>{let b=e.target.closest('button[data-card]');if(b)detail(byId.get(b.dataset.card))});el('detailContent').addEventListener('click',e=>{let tab=e.target.closest('[data-set-tab]');if(tab){detailTab=tab.dataset.setTab;renderSetExplorer(selectedDetail);return}let tile=e.target.closest('[data-set-card]');if(tile){let card=byId.get(tile.dataset.setCard);detail(card,detailTab==="series"&&!releaseFor(card)?"set":detailTab);return}let b=e.target.closest('[data-related]');if(b)detail(byId.get(b.dataset.related))});el('aboutBtn').onclick=()=>el('about').showModal();el('footerAbout').onclick=()=>el('about').showModal();document.addEventListener('click',e=>{let b=e.target.closest('[data-close]');if(b)el(b.dataset.close).close()});for(let d of [el('details'),el('about')])d.addEventListener('click',e=>{if(e.target===d)d.close()});
-fetch('pokemon/manifest.json').then(r=>{if(!r.ok)throw Error('Manifest unavailable');return r.json()}).then(data=>{manifest=data;el('speciesTabs').innerHTML=manifest.map(p=>'<button data-species="'+esc(p.id)+'" aria-pressed="false">'+esc(p.name)+'</button>').join('');el('speciesTabs').addEventListener('click',e=>{let b=e.target.closest('button[data-species]');if(b)switchSpecies(b.dataset.species)});let id=typeof location!=='undefined'?location.hash.slice(1):'';switchSpecies(id||manifest[0].id)}).catch(e=>{el('count').textContent='Catalog unavailable';el('cards').innerHTML='<div class="empty"><h3>Unable to load the Pokémon catalog</h3><p>Refresh the page to try again.</p></div>';console.error(e)});
+fetch('pokemon/manifest.json').then(r=>{if(!r.ok)throw Error('Manifest unavailable');return r.json()}).then(data=>{manifest=data;el('speciesTabs').innerHTML=manifest.map(p=>'<button data-species="'+esc(p.id)+'" aria-pressed="false">'+esc(p.name)+'</button>').join('');el('speciesTabs').addEventListener('click',e=>{let b=e.target.closest('button[data-species]');if(b&&location.hash!=='#'+b.dataset.species)location.hash=b.dataset.species});window.addEventListener('hashchange',routeCatalog);routeCatalog()}).catch(e=>{el('speciesGallery').innerHTML='<div class="empty"><h3>Unable to load the Pokémon catalog</h3><p>Refresh the page to try again.</p></div>';console.error(e)});

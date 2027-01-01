@@ -5,14 +5,20 @@
 <meta name="theme-color" content="#171a20">
 <meta name="description" content="Explore Pokémon TCG printings by species, language, release era, regional exclusives and matching expansions.">
 <title>Pokewatch · Card Explorer</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261231-home1">
 </head>
 <body>
 <header class="top">
   <div class="top-inner"><a class="brand" href="./" aria-label="Pokewatch Card Explorer home"><span class="moonmark" aria-hidden="true"></span><span>pokewatch<span class="brand-sub"> / Card Explorer</span></span></a><div class="top-links"><button class="quiet" id="aboutBtn">About the data</button></div></div>
 </header>
 <main class="shell">
-  <nav class="species-nav" aria-label="Choose Pokémon"><span class="species-label">Pokémon</span><div id="speciesTabs" class="species-tabs"></div></nav>
+  <section id="homeView" class="home-view" aria-labelledby="homeTitle">
+    <div class="home-heading"><h1 id="homeTitle">Explore Pokémon</h1><span id="homeCount" class="home-count"></span></div>
+    <div id="speciesGallery" class="species-gallery" aria-live="polite"><div class="loading">Loading Pokémon…</div></div>
+    <p class="home-note">Front cards use the highest available raw-price estimate in each catalog.</p>
+  </section>
+  <div id="speciesView" hidden>
+  <nav class="species-nav" aria-label="Choose Pokémon"><a class="all-pokemon-link" href="#" aria-label="Return to all Pokémon">All Pokémon</a><span class="species-divider" aria-hidden="true"></span><div id="speciesTabs" class="species-tabs"></div></nav>
   <section class="intro">
     <div class="intro-copy"><div class="eyebrow" id="dexLabel">POKÉMON TCG · NATIONAL DEX 0197</div><h1>Every era of<br><em id="speciesTitle">Umbreon.</em></h1><p id="speciesDescription">Explore the Moonlight Pokémon's card history across languages, special releases and regional artwork.</p>
       <div class="metrics"><div><strong id="totalCount">—</strong><span>Printings</span></div><div><strong id="languageCount">—</strong><span>Languages</span></div><div><strong id="yearSpan">—</strong><span>Release years</span></div></div>
@@ -44,9 +50,10 @@
       </div>
     </div>
   </section>
+  </div>
   <footer><span>Pokewatch · Card Explorer</span><button class="text-button" id="footerAbout">Catalog sources & pricing</button></footer>
 </main>
 <dialog id="details"><div id="detailContent"></div></dialog>
 <dialog id="about"><div class="about-content"><button class="close" data-close="about" aria-label="Close">×</button><h2>About this archive</h2><p>This is a working reference for official physical Pokémon TCG cards of the selected species, including named battle cards and alternate forms, across language-specific releases. It excludes digital-only TCG Pocket cards and non-TCG merchandise.</p><dl><dt>Catalog</dt><dd>Print and artwork relationships from <a href="https://pennysleeve.app/" target="_blank" rel="noopener">PennySleeve</a>; Umbreon data cross-referenced with TCG Collector. Card scans and metadata may be incomplete, especially for minor foil, stamp and promotional variants. Artwork groups are source-linked only. A missing exact scan is marked unavailable or explicitly labeled as an alternate-language reference.</dd><dt>Dates</dt><dd>Card-specific dates when available; set dates for ordinary set cards. A month or year alone means the exact day has not been verified. Sort is by year and then known date; unknown dates appear at the end of their year.</dd><dt>Prices</dt><dd>USD raw or ungraded estimates, captured Dec 31, 2026 from TCG Collector, selected PriceCharting results, and TCGplayer via <a href="https://tcgdex.dev/" target="_blank" rel="noopener">TCGdex</a> where the English set, number and name match. Some underlying results may be older, condition can vary, and there is no automatic price refresh. Missing or ambiguous prices are marked unavailable.</dd><dt>Matching set</dt><dd>Matches exact language-specific expansions, not merely the same era, artwork or theme. Eeveelutions and Totodile's evolution family are indexed where reference cards are available. A promo series can contain cards issued on different dates; a shared series does not imply a shared distribution product.</dd><dt>Marketplace</dt><dd>eBay and TCGplayer links are exact-printing search links rather than verified live individual listings. Use them to check availability and condition; compare sold results before buying.</dd><dt>Regional exclusives</dt><dd>Verified exclusive artwork is intentionally conservative and currently verified for selected Umbreon releases only. Region-specific issues are a broader filter for localized promos and sets. A language edition is not automatically exclusive artwork.</dd></dl><p class="muted">Unofficial collector reference. Pokémon card artwork belongs to its respective rights holders.</p></div></dialog>
-<script src="app.js" defer></script>
+<script src="app.js?v=20261231-home1" defer></script>
 </body></html>
