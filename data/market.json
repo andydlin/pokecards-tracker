@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 11,
+ "catalogVersion": 12,
  "asOf": "2026-12-31",
  "checkedLabel": "Thu Dec 31, 2026",
- "basketCents": 252286,
+ "basketCents": 273885,
  "series": {
   "13": {
    "asked": [
@@ -1862,6 +1862,90 @@
      "offerTotalCents": null,
      "offerWithinMaximum": null,
      "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "28": {
+   "asked": [
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 21599
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 39828
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 29485
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 22537
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 19761
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 17030
+    }
+   ],
+   "currentAskCents": 21599,
+   "listingUrl": "https://www.ebay.com/itm/147367988431",
+   "listings": [
+    {
+     "seller": "Guangzhou seller (93figure)",
+     "totalCents": 21599,
+     "itemCents": 21599,
+     "shippingCents": 0,
+     "condition": "NM or better",
+     "url": "https://www.ebay.com/itm/147367988431",
+     "checkedOn": "2026-12-31",
+     "status": "last-recorded",
+     "note": "Free SpeedPAK shipping, Or Best Offer, 3 available, no returns; same listing $599.99 in Jul 2026; cheaper ~$159-190 asks unverified",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "5,868 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 17279,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 17279,
+     "offerWithinMaximum": false,
+     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": []
@@ -4523,12 +4607,12 @@
   }
  ],
  "counts": {
-  "series": 25,
-  "ask_observations": 266,
-  "monthly_slots": 300,
-  "monthly_medians": 106,
+  "series": 26,
+  "ask_observations": 267,
+  "monthly_slots": 312,
+  "monthly_medians": 111,
   "anniversary_pairs": 6,
   "seller_groupings": 6,
-  "monthly_gaps": 194
+  "monthly_gaps": 201
  }
 }

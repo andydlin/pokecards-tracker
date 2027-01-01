@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 11,
+ "catalogVersion": 12,
  "asOf": "2026-12-31",
  "checkedLabel": "Thu Dec 31, 2026",
  "series": [
@@ -481,9 +481,55 @@
    }
   },
   {
-   "id": "11",
+   "id": "28",
    "status": "active",
    "displayOrder": 10,
+   "slug": "sylveon-ex-234",
+   "name": "Sylveon ex (Chinese exclusive)",
+   "code": "CSV9.5C · 234/208",
+   "group": "Eeveelutions",
+   "background": "#f0e1e7",
+   "addedOn": "2026-12-31",
+   "artwork": {
+    "note": "Simplified Chinese printing (China-exclusive artwork)",
+    "v3Assets": [
+     "sylveon-ex-234.jpg"
+    ],
+    "trackerFiles": [
+     "sylveon-ex-234.jpg"
+    ],
+    "sourceUrl": "https://images.pikaqian.com/csv9.5c/17ff8a3c-da67-405f-a2dc-e836284850f2.webp"
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "zh-CN:CSV9.5C:234/208:SAR",
+      "quantity": 1,
+      "name": "Sylveon ex 234",
+      "language": "zh-CN",
+      "set_code": "CSV9.5C",
+      "card_number": "234/208",
+      "rarity": "SAR",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Sylveon ex — CSV9.5C 234/208 SAR (Chinese exclusive)",
+    "short": "Sylveon ex 234",
+    "call": "WAIT",
+    "trend": "Falling from launch peak",
+    "medianText": "$170.30",
+    "coverage": "Dec 2026 raw median (PikaQian); Aug 2026 $398.28",
+    "targetText": "Ideal ≤ $150 · Max $170 — $215.99 above max",
+    "idealCents": 15000,
+    "maximumCents": 17000
+   }
+  },
+  {
+   "id": "11",
+   "status": "active",
+   "displayOrder": 11,
    "slug": "vstar-set",
    "name": "Charizard & Mewtwo VSTAR",
    "code": "143/S-P + 144/S-P",
@@ -495,10 +541,7 @@
      "vstar-set-1.jpg",
      "vstar-set-2.jpg"
     ],
-    "trackerFiles": [
-     "charizard-vstar.jpg",
-     "mewtwo-vstar.jpg"
-    ]
+    "trackerFiles": []
    },
    "identity": {
     "components": [
@@ -539,7 +582,7 @@
   {
    "id": "12",
    "status": "active",
-   "displayOrder": 11,
+   "displayOrder": 12,
    "slug": "umbreon-vmax",
    "name": "Umbreon VMAX",
    "code": "CS4aC · 173/132",
@@ -583,7 +626,7 @@
   {
    "id": "14",
    "status": "active",
-   "displayOrder": 12,
+   "displayOrder": 13,
    "slug": "suicune-v",
    "name": "Suicune V",
    "code": "CS5bC · 156/128",
@@ -627,7 +670,7 @@
   {
    "id": "15",
    "status": "active",
-   "displayOrder": 13,
+   "displayOrder": 14,
    "slug": "raikou-v",
    "name": "Raikou V",
    "code": "CS6aC · 156/131",
@@ -671,7 +714,7 @@
   {
    "id": "16",
    "status": "active",
-   "displayOrder": 14,
+   "displayOrder": 15,
    "slug": "entei-v",
    "name": "Entei V",
    "code": "CS6aC · 154/131",
@@ -715,7 +758,7 @@
   {
    "id": "17",
    "status": "active",
-   "displayOrder": 15,
+   "displayOrder": 16,
    "slug": "charizard-vstar-sar",
    "name": "Charizard VSTAR SAR",
    "code": "SWSH262 · Promo (EN)",
@@ -759,7 +802,7 @@
   {
    "id": "18",
    "status": "active",
-   "displayOrder": 16,
+   "displayOrder": 17,
    "slug": "mewtwo-vstar-sar",
    "name": "Mewtwo VSTAR SAR",
    "code": "s12a · 221/172 (JP)",
@@ -873,7 +916,7 @@
   {
    "id": "19",
    "status": "active",
-   "displayOrder": 17,
+   "displayOrder": 18,
    "slug": "leafeon-bw87",
    "name": "Leafeon",
    "code": "BW87 · English promo",
@@ -919,7 +962,7 @@
   {
    "id": "20",
    "status": "active",
-   "displayOrder": 18,
+   "displayOrder": 19,
    "slug": "flareon-bw88",
    "name": "Flareon",
    "code": "BW88 · English promo",
@@ -965,7 +1008,7 @@
   {
    "id": "21",
    "status": "active",
-   "displayOrder": 19,
+   "displayOrder": 20,
    "slug": "vaporeon-bw89",
    "name": "Vaporeon",
    "code": "BW89 · English promo",
@@ -1011,7 +1054,7 @@
   {
    "id": "22",
    "status": "active",
-   "displayOrder": 20,
+   "displayOrder": 21,
    "slug": "glaceon-bw90",
    "name": "Glaceon",
    "code": "BW90 · English promo",
@@ -1057,7 +1100,7 @@
   {
    "id": "23",
    "status": "active",
-   "displayOrder": 21,
+   "displayOrder": 22,
    "slug": "jolteon-bw91",
    "name": "Jolteon",
    "code": "BW91 · English promo",
@@ -1103,7 +1146,7 @@
   {
    "id": "24",
    "status": "active",
-   "displayOrder": 22,
+   "displayOrder": 23,
    "slug": "espeon-bw92",
    "name": "Espeon",
    "code": "BW92 · English promo",
@@ -1198,7 +1241,7 @@
   {
    "id": "26",
    "status": "active",
-   "displayOrder": 23,
+   "displayOrder": 24,
    "slug": "eevee-bw94",
    "name": "Eevee",
    "code": "BW94 · English promo",
@@ -1244,7 +1287,7 @@
   {
    "id": "27",
    "status": "active",
-   "displayOrder": 24,
+   "displayOrder": 25,
    "slug": "sylveon-xy04",
    "name": "Sylveon",
    "code": "XY04 · English promo",
