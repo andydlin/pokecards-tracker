@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 12,
+ "catalogVersion": 13,
  "asOf": "2026-12-31",
  "checkedLabel": "Thu Dec 31, 2026",
  "series": [
@@ -524,6 +524,52 @@
     "targetText": "Ideal ≤ $150 · Max $170 — $215.99 above max",
     "idealCents": 15000,
     "maximumCents": 17000
+   }
+  },
+  {
+   "id": "29",
+   "status": "active",
+   "displayOrder": 26,
+   "slug": "gengar-gem-pack-vol3",
+   "name": "Gengar (Gem Pack Vol.3)",
+   "code": "CBB3C · 0307/07",
+   "group": "Food cards",
+   "background": "#e3d9ec",
+   "addedOn": "2026-12-31",
+   "artwork": {
+    "note": "Simplified Chinese printing (China-exclusive artwork)",
+    "v3Assets": [
+     "gengar-cbb3c-0307.jpg"
+    ],
+    "trackerFiles": [
+     "gengar-cbb3c-0307.jpg"
+    ],
+    "sourceUrl": "https://images.pikaqian.com/cbb3c/99523f0a-f640-4517-ab29-8add69ec6bdb.webp"
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "zh-CN:CBB3C:0307/07:AR",
+      "quantity": 1,
+      "name": "Gengar 0307/07",
+      "language": "zh-CN",
+      "set_code": "CBB3C",
+      "card_number": "0307/07",
+      "rarity": "AR",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Gengar — CBB3C 0307/07 AR (Gem Pack Vol.3, Chinese exclusive)",
+    "short": "Gengar Gem Pack",
+    "call": "WAIT",
+    "trend": "Leveling after big fall",
+    "medianText": "$86.26",
+    "coverage": "Dec 2026 raw median (PikaQian, 86 sales); Aug 2026 $152.63",
+    "targetText": "Ideal ≤ $76 · Max $86 — $99.00 above max; offer $79.20 within max",
+    "idealCents": 7600,
+    "maximumCents": 8600
    }
   },
   {

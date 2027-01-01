@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 12,
+ "catalogVersion": 13,
  "asOf": "2026-12-31",
  "checkedLabel": "Thu Dec 31, 2026",
- "basketCents": 273885,
+ "basketCents": 283785,
  "series": {
   "13": {
    "asked": [
@@ -4120,6 +4120,111 @@
      "source": "UltraBall"
     }
    ]
+  },
+  "29": {
+   "asked": [
+    {
+     "observed_on": "2026-12-31",
+     "reported_ask_cents": 9900
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 15263
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 14491
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 13162
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 10965
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 8626
+    }
+   ],
+   "currentAskCents": 9900,
+   "listingUrl": "https://www.ebay.com/itm/357644111964",
+   "listings": [
+    {
+     "seller": "Shenzhen seller",
+     "totalCents": 9900,
+     "itemCents": 9900,
+     "shippingCents": 0,
+     "condition": "NM or better",
+     "url": "https://www.ebay.com/itm/357644111964",
+     "checkedOn": "2026-12-31",
+     "status": "last-recorded",
+     "note": "Free shipping, Or Best Offer, 5 available, 206 sold, 30-day returns; cheaper ~$88.88 asks in search index unverified",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "206 sold on listing",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 7920,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 7920,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
+    },
+    {
+     "seller": "Fujian seller",
+     "totalCents": 10100,
+     "itemCents": 10100,
+     "shippingCents": 0,
+     "condition": "NM or better",
+     "url": "https://www.ebay.com/itm/800147501636",
+     "checkedOn": "2026-12-31",
+     "status": "runner-up",
+     "note": "Free SpeedPAK shipping, Or Best Offer, last one, 8 sold, 14-day returns",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "562 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 8080,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 8080,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
+    }
+   ],
+   "estimateMonthly": []
   }
  },
  "anniversaryPairs": [
@@ -4607,12 +4712,12 @@
   }
  ],
  "counts": {
-  "series": 26,
-  "ask_observations": 267,
-  "monthly_slots": 312,
-  "monthly_medians": 111,
+  "series": 27,
+  "ask_observations": 268,
+  "monthly_slots": 324,
+  "monthly_medians": 116,
   "anniversary_pairs": 6,
   "seller_groupings": 6,
-  "monthly_gaps": 201
+  "monthly_gaps": 208
  }
 }
