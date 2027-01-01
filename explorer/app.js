@@ -99,11 +99,10 @@ function homeStack(p,rows){
  return {top,lead,sides,asset};
 }
 function homeTile(p,rows=null,failed=false){
- const loading=rows===null, {top,lead,sides,asset}=homeStack(p,rows||[]);
+ const loading=rows===null, {lead,sides,asset}=homeStack(p,rows||[]);
  const part=(c,pos)=>'<div class="home-stack-card '+pos+'">'+(c?img(asset(c),'data-original="'+esc(c.image||'')+'" class="stack-scan"'):'<div class="stack-placeholder" aria-hidden="true"></div>')+'</div>';
  let label=loading?(failed?'Open catalog to retry':'Loading catalog…'):(rows.length.toLocaleString()+' printings · '+new Set(rows.map(c=>c.language)).size+' languages');
- let meta=top?'<div class="home-top-info"><div class="home-top-detail"><span class="home-value-label">Highest estimated value</span><strong>'+esc(top.name)+' <span class="home-card-number">#'+esc(top.number)+'</span></strong><span class="home-card-set">'+esc(top.set)+' · '+esc(regionName(top))+'</span></div><strong class="home-top-price">'+money(top.price)+'</strong></div>':loading?'<div class="home-top-info home-loading-meta"><small>'+esc(failed?'Catalog could not load':'Finding featured cards…')+'</small></div>':'<div class="home-top-info home-loading-meta"><small>No price estimates available</small></div>';
- return '<a class="home-tile" data-home-species="'+esc(p.id)+'" href="#'+esc(p.id)+'" aria-label="Browse '+esc(p.name)+' cards"><div class="home-stack" aria-label="Featured '+esc(p.name)+' cards">'+part(sides[0],'left')+part(sides[1],'right')+part(lead,'front')+'</div><div class="home-tile-body"><div class="home-species-head"><div><h2>'+esc(p.name)+'</h2><span>'+esc(label)+'</span></div><span class="home-open">View cards</span></div>'+meta+'</div></a>';
+ return '<a class="home-tile" data-home-species="'+esc(p.id)+'" href="#'+esc(p.id)+'" aria-label="Browse '+esc(p.name)+' cards"><div class="home-stack" aria-label="Featured '+esc(p.name)+' cards">'+part(sides[0],'left')+part(sides[1],'right')+part(lead,'front')+'</div><div class="home-tile-body"><div class="home-species-head" style="padding-bottom:0"><div><h2>'+esc(p.name)+'</h2><span>'+esc(label)+'</span></div><span class="home-open">View cards</span></div></div></a>';
 }
 function showHome(){
  ++loadToken;activeSpecies=null;selectedDetail=null;document.title='Pokewatch · Card Explorer';
