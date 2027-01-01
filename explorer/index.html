@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171a20">
+<meta name="description" content="Explore Pokémon TCG printings by species, language, release era, regional exclusives and matching expansions.">
+<title>Pokewatch · Card Explorer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner"><a class="brand" href="./" aria-label="Pokewatch Card Explorer home"><span class="moonmark" aria-hidden="true"></span><span>pokewatch<span class="brand-sub"> / Card Explorer</span></span></a><div class="top-links"><a class="quiet" href="../v3/">Watchlist</a><button class="quiet" id="aboutBtn">About the data</button></div></div>
+</header>
+<main class="shell">
+  <nav class="species-nav" aria-label="Choose Pokémon"><span class="species-label">Pokémon</span><div id="speciesTabs" class="species-tabs"></div></nav>
+  <section class="intro">
+    <div class="intro-copy"><div class="eyebrow" id="dexLabel">POKÉMON TCG · NATIONAL DEX 0197</div><h1>Every era of<br><em id="speciesTitle">Umbreon.</em></h1><p id="speciesDescription">Explore the Moonlight Pokémon's card history across languages, special releases and regional artwork.</p>
+      <div class="metrics"><div><strong id="totalCount">—</strong><span>Printings</span></div><div><strong id="languageCount">—</strong><span>Languages</span></div><div><strong id="yearSpan">—</strong><span>Release years</span></div></div>
+    </div>
+    <div class="intro-art" aria-label="Selected Pokémon card highlights"><div class="halo"></div><div class="featured-card side left" id="hero1"></div><div class="featured-card side right" id="hero3"></div><div class="featured-card center" id="hero2"></div></div>
+  </section>
+  <section class="catalog" aria-labelledby="catalogTitle">
+    <div class="catalog-heading"><div><h2 id="catalogTitle">Umbreon cards</h2><p>Browse each language-specific printing, or group related artwork.</p></div><div class="segmented" role="group" aria-label="Catalog display"><button id="printingMode" class="active">Printings</button><button id="artMode">Artwork groups</button></div></div>
+    <div class="toolbar">
+      <div class="searchbox"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search name, set, number, artist…" aria-label="Search cards"></div>
+      <button id="mobileFilters" class="filter-toggle" aria-expanded="false">Filters <span id="filterBadge"></span></button>
+      <label class="sort-wrap"><span>Sort by</span><select id="sort"><option value="old">Release: oldest first</option><option value="new">Release: newest first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name: A–Z</option><option value="set">Set: A–Z</option></select></label>
+    </div>
+    <div class="catalog-layout">
+      <aside class="filters" id="filters">
+        <div class="filter-label"><h3>Filters</h3><button id="reset" class="text-button">Reset all</button></div>
+        <div class="filter-section"><h4>Language / region</h4><div id="langFilters" class="check-list"></div></div>
+        <div class="filter-section"><h4>Regional exclusivity</h4><div class="check-list"><label><input type="radio" name="exclusive" value="all" checked><span>All releases</span></label><label><input type="radio" name="exclusive" value="regional"><span>Region-specific issues</span></label><label><input type="radio" name="exclusive" value="exclusive"><span>Verified exclusive artwork</span></label></div><p class="filter-note">Region-specific issues include locally released promos and special sets, not necessarily unique art.</p></div>
+        <div class="filter-section"><h4>Release era</h4><select id="era" aria-label="Release era"><option value="all">All years</option><option value="1999-2006">1999–2006 · Vintage</option><option value="2007-2015">2007–2015 · DP / BW / XY</option><option value="2016-2020">2016–2020 · EX / GX</option><option value="2021-2022">2021–2022 · V / VMAX</option><option value="2023-2026">2023–2026 · Modern</option></select></div>
+        <div class="filter-section"><h4>Card type</h4><select id="type" aria-label="Card type"><option value="all">All card types</option></select></div>
+        <div class="filter-section"><h4>Price (USD, raw)</h4><select id="price" aria-label="Price range"><option value="all">Any price</option><option value="known">Has a price estimate</option><option value="unknown">Price unavailable</option><option value="0-10">Under $10</option><option value="10-50">$10–$49.99</option><option value="50-100">$50–$99.99</option><option value="100-500">$100–$499.99</option><option value="500-1000000">$500+</option></select><p class="filter-note">Estimates are snapshots, not guaranteed listing prices.</p></div>
+      </aside>
+      <div class="results">
+        <div class="quick-regions" id="quickRegions"></div>
+        <div class="results-bar"><span id="count">Loading the archive…</span><span id="priceMessage" class="muted"></span></div>
+        <div id="activeFilters" class="active-filters" hidden></div>
+        <div id="cards" class="card-grid" aria-live="polite"><div class="loading">Loading card catalog…</div></div>
+        <div id="pagination" class="pagination"></div>
+      </div>
+    </div>
+  </section>
+  <footer><span>Pokewatch · Card Explorer</span><button class="text-button" id="footerAbout">Catalog sources & pricing</button></footer>
+</main>
+<dialog id="details"><div id="detailContent"></div></dialog>
+<dialog id="about"><div class="about-content"><button class="close" data-close="about" aria-label="Close">×</button><h2>About this archive</h2><p>This is a working reference for official physical Pokémon TCG cards of the selected species, including named battle cards and alternate forms, across language-specific releases. It excludes digital-only TCG Pocket cards and non-TCG merchandise.</p><dl><dt>Catalog</dt><dd>Print and artwork relationships from <a href="https://pennysleeve.app/" target="_blank" rel="noopener">PennySleeve</a>; Umbreon data cross-referenced with TCG Collector. Card scans and metadata may be incomplete, especially for minor foil, stamp and promotional variants. Artwork groups are source-linked only. A missing exact scan is marked unavailable or explicitly labeled as an alternate-language reference.</dd><dt>Dates</dt><dd>Card-specific dates when available; set dates for ordinary set cards. A month or year alone means the exact day has not been verified. Sort is by year and then known date; unknown dates appear at the end of their year.</dd><dt>Prices</dt><dd>USD raw or ungraded estimates, captured Dec 31, 2026 from TCG Collector, selected PriceCharting results, and TCGplayer via <a href="https://tcgdex.dev/" target="_blank" rel="noopener">TCGdex</a> where the English set, number and name match. Some underlying results may be older, condition can vary, and there is no automatic price refresh. Missing or ambiguous prices are marked unavailable.</dd><dt>Matching set</dt><dd>Matches exact language-specific expansions, not merely the same era, artwork or theme. Eeveelutions and Totodile's evolution family are indexed where reference cards are available. A promo series can contain cards issued on different dates; a shared series does not imply a shared distribution product.</dd><dt>Marketplace</dt><dd>eBay and TCGplayer links are exact-printing search links rather than verified live individual listings. Use them to check availability and condition; compare sold results before buying.</dd><dt>Regional exclusives</dt><dd>Verified exclusive artwork is intentionally conservative and currently verified for selected Umbreon releases only. Region-specific issues are a broader filter for localized promos and sets. A language edition is not automatically exclusive artwork.</dd></dl><p class="muted">Unofficial collector reference. Pokémon card artwork belongs to its respective rights holders.</p></div></dialog>
+<script src="app.js" defer></script>
+</body></html>

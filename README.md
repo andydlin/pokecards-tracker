@@ -8,3 +8,7 @@ Daily eBay lowest-price tracking for 11 Simplified Chinese Pokémon TCG cards (1
 - Open `index.html` (or the GitHub Pages site, if enabled) to view the dashboard
 
 Updated daily by Muse. Browsing/research only — nothing is bought or bid on.
+
+## Card Explorer
+
+Open [Card Explorer](explorer/) to browse Umbreon, Morpeko and Totodile printings, regional editions, and related cards from the same release. The Explorer is an independent reference catalog; it does not change Muse-tracked series or price history.
