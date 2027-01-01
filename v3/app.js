@@ -40,7 +40,7 @@ let page='watchlist',watchFilter='all',collection='all',sort='priority',activeCa
 // Home/Overview and Collections removed; old #home/#collections hashes land on Watchlist.
 const navs=[['watchlist','Watchlist','heart'],['research','Research','research']];
 const image=c=>{const images=c.assets.map((asset,i)=>'<img src="assets/'+asset+'" alt="'+esc(c.name+' card artwork — '+c.art+(c.assets.length>1?' ('+(i+1)+')':''))+'" loading="lazy">').join('');return c.assets.length===0?'<span class="art-placeholder" aria-label="Artwork unavailable"><span>'+esc(c.code)+'</span><small>Artwork unavailable</small></span>':c.assets.length===1?images:'<span class="card-art-stack stack-'+c.assets.length+'">'+images+'</span>'};
-function renderNav(){const nav=navs.map(([id,n,i])=>'<a href="#'+id+'" class="'+(page===id?'active':'')+'" '+(page===id?'aria-current="page"':'')+'>'+icon(i)+'<span>'+n+'</span></a>').join('');$('#nav').innerHTML=nav;$('#mobile-nav').innerHTML=nav;$('#crumb').textContent=navs.find(n=>n[0]===page)?.[1]||'Watchlist'}
+function renderNav(){const nav=navs.map(([id,n,i])=>'<a href="#'+id+'" class="'+(page===id?'active':'')+'" '+(page===id?'aria-current="page"':'')+'>'+icon(i)+'<span>'+n+'</span></a>').join('');$('#nav').innerHTML=nav;const tm=$('#top-menu');if(tm)tm.innerHTML=nav;$('#crumb').textContent=navs.find(n=>n[0]===page)?.[1]||'Watchlist'}
 function tile(c){return '<button class="card-tile" data-card="'+c.id+'" aria-label="View '+esc(c.name)+' details"><div class="art-area" style="--card-bg:'+c.bg+'">'+image(c)+'</div><div class="tile-content"><div class="card-name">'+esc(c.name)+'</div><div class="card-meta">'+esc(c.code)+'</div>'+tileMarket(c)+'<div class="tile-foot"><span class="status '+c.statusClass+'">'+c.status+'</span>'+icon('chevron')+'</div></div></button>'}
 function heading(title,desc,tag=''){return '<div class="page-title"><div><h1>'+title+'</h1><p>'+desc+'</p></div>'+(tag?'<span class="tag">'+tag+'</span>':'')+'</div>'}
 function empty(t,d){return '<section class="panel empty"><span class="empty-icon">'+icon('check')+'</span><h2>'+t+'</h2><p class="muted small">'+d+'</p></section>'}
@@ -162,3 +162,29 @@ loadMuseSource(POKEWATCH_BASELINE).then(result=>{
   if($('#detail-dialog').open&&id){activeCard=card(id);detailBody()}
   if($('#search-dialog').open)search();
 });
+
+/* v18 Jan 1, 2027: hamburger menu in top nav (bottom tab bar removed),
+   top nav scrolls with page, floating back-to-top button. */
+(function(){
+  const btn=$('#menu-button'),menu=$('#top-menu');
+  function setMenu(open){if(!btn||!menu)return;menu.hidden=!open;btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?'Close menu':'Open menu')}
+  if(btn&&menu){
+    btn.addEventListener('click',e=>{e.stopPropagation();setMenu(menu.hidden)});
+    menu.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+    document.addEventListener('click',e=>{if(!menu.hidden&&!menu.contains(e.target)&&e.target!==btn)setMenu(false)});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){setMenu(false);btn.focus()}});
+  }
+  const top=document.createElement('button');
+  top.type='button';top.id='back-to-top';top.className='back-to-top';
+  top.setAttribute('aria-label','Back to top');
+  top.innerHTML='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  top.addEventListener('click',()=>{
+    const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+  });
+  document.body.appendChild(top);
+  let ticking=false;
+  function onScroll(){top.classList.toggle('visible',window.scrollY>600);ticking=false}
+  window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+})();

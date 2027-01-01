@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 17,
+ "catalogVersion": 18,
  "asOf": "2027-01-01",
  "checkedLabel": "Fri Jan 1, 2027",
- "basketCents": 318272,
+ "basketCents": 325542,
  "series": {
   "13": {
    "asked": [
@@ -6195,6 +6195,2146 @@
     }
    ],
    "estimateMonthly": []
+  },
+  "50": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 399
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 489
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 461
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 514
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 466
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 400
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 399,
+   "listingUrl": "https://www.ebay.com/itm/355883166092",
+   "listings": [
+    {
+     "seller": "Seller not exposed in extract",
+     "totalCents": 399,
+     "itemCents": 399,
+     "shippingCents": 0,
+     "condition": "Ungraded - Near mint or better",
+     "url": "https://www.ebay.com/itm/355883166092",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Unmistakable eating art — Lechonk at its food bowl surrounded by fruit — and the Japanese printing is the cheapest verified same-art option (English market ~$10.51-11.27 vs JP ~$3.55). The $3.99 free-shipping ask (Ashiya, Japan; seller/feedback not exposed in the extract, crawl a few weeks old) sits",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "Runner-up (seller not exposed)",
+     "totalCents": 434,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/404408008739",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "51": {
+   "asked": [],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 542
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 432
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 541
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 406
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 408
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": null,
+   "listingUrl": null,
+   "listings": [
+    {
+     "seller": "Seller not exposed in extract",
+     "totalCents": 448,
+     "itemCents": 448,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "headline-only",
+     "note": "Charming apple-orchard art and Japanese is the cheapest verified printing (English sold median $13.65; Simplified Chinese Gem Pack same-art guide ~$5.16). The lowest headline found is $4.48, at ideal, but its shipping/seller/condition were not exposed, so the call is PENDING until a delivered total",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "Runner-up (seller not exposed)",
+     "totalCents": 580,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/315240384345?itmmeta=01HSXCE72AAAFB1R4J2PJA4XCM&hash=item4965ca8759%3Ag%3ANWEAAOSwlB1l%7ELgm",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "52": {
+   "asked": [],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 700
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 695
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 705
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 680
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 543
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": null,
+   "listingUrl": null,
+   "listings": [
+    {
+     "seller": "Seller not exposed in extract",
+     "totalCents": 469,
+     "itemCents": 469,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "headline-only",
+     "note": "A proper sweets-shop scene — parfait, cookies and candy jars — and Japanese is far cheaper than English (~$19 market). Headline asks from $4.69 (TCGplayer low $3.52 on Dec 31) sit below ideal, but shipping was unverified for those, and the lowest recent verified eBay total was $7.11 ($5.12 + $1.99 s",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "Japan_Collectibles_Select",
+     "totalCents": 711,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live [runner URL was eBay Malaysia product page, removed]",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "53": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 350
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 345
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 340
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 376
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 340
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 295
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 350,
+   "listingUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Cook+Lost+Origin+Trainer+Gallery+TG25&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
+   "listings": [
+    {
+     "seller": "Seller not exposed in extract",
+     "totalCents": 350,
+     "itemCents": 350,
+     "shippingCents": 0,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Cook+Lost+Origin+Trainer+Gallery+TG25&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "The one true cooking/serving card here, and English is already the cheapest practical printing at ~$3-4 delivered (no cheaper verified JP price found). The $3.50 free-delivery US ask is below the $3.75 sold median but above ideal, hence BUYABLE; seller/condition were stripped in the search extract (",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "Runner-up (seller not exposed)",
+     "totalCents": 365,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Cook+Lost+Origin+Trainer+Gallery+TG25&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "54": {
+   "asked": [],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 1550
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 1500
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 1545
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 1599
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 1599
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": null,
+   "listingUrl": null,
+   "listings": [
+    {
+     "seller": "Seller not exposed in extract",
+     "totalCents": 1380,
+     "itemCents": 1380,
+     "shippingCents": 0,
+     "condition": "Ungraded - Near mint or better",
+     "url": "https://www.ebay.com/itm/315240384356",
+     "checkedOn": "2027-01-01",
+     "status": "headline-only",
+     "note": "The batch's priciest pick: a matcha Pokemon, though the attic scene reads more narrative than serving, so it is the weakest food fit of the five. Japanese is the cheapest verified printing (English ~$25-30); the $13.80 free-shipping Best Offer ask from Hokkaido would be BUY NOW at ideal, but that ex",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 1242,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 1242,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "Runner-up (seller not exposed)",
+     "totalCents": 1549,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://pokescope.app/card/sv5a_ja-89/",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "55": {
+   "asked": [],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 400
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 490
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 425
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 413
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 321
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": null,
+   "listingUrl": null,
+   "listings": [
+    {
+     "seller": "Seller not exposed in extract",
+     "totalCents": 365,
+     "itemCents": 365,
+     "shippingCents": null,
+     "condition": "NM (listing title, unverified)",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "headline-only",
+     "note": "Cheapest language JP (EN Paldea Evolved IR same art trades higher; JP NM market ~$3.00-3.21 late Dec). Ask is headline-only: $3.65 BIN seen in PicClick related listings (crawl ~61d old), shipping/seller/URL not exposed, so ask_total excludes shipping; with typical $1-1.50 envelope shipping it lands",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "Runner-up (seller not exposed)",
+     "totalCents": 599,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "56": {
+   "asked": [],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 452
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 467
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 499
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 404
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 398
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": null,
+   "listingUrl": null,
+   "listings": [
+    {
+     "seller": "Seller not exposed in extract",
+     "totalCents": 300,
+     "itemCents": 300,
+     "shippingCents": null,
+     "condition": "NM (listing title, unverified)",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "headline-only",
+     "note": "Cheapest language JP (EN Stellar Crown 154/142 IR ~$13.90 raw Dec 31; JP NM market $3.65-3.98 late Dec). Ask headline-only: $3.00 BIN in PicClick related listings (crawl 26d old), shipping/seller/URL not exposed; even with $1.50 shipping it is at/under ideal, but call held at BUYABLE until shipping",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "Runner-up (seller not exposed)",
+     "totalCents": 349,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "57": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 445
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 350
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 364
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 365
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 325
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 339
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 445,
+   "listingUrl": "https://www.ebay.ie/itm/336346072568",
+   "listings": [
+    {
+     "seller": "Seller not exposed in extract",
+     "totalCents": 445,
+     "itemCents": 445,
+     "shippingCents": 0,
+     "condition": "Near mint or better",
+     "url": "https://www.ebay.com/itm/336346072568",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Cheapest language JP (EN Mega Evolution 136/132 IR $7.34 TCGplayer market Jan 1, low $5.37). Ask verified by live page fetch 2027-01-01: eBay item 336346072568, $4.45 free eBay Standard Envelope, NM or better, Miami FL; seller name stripped in fetch and seller away until Jan 5 2027; no Best Offer sh",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "nhefty113",
+     "totalCents": 379,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "58": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 624
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 425
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 377
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 374
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 366
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 442
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 624,
+   "listingUrl": "",
+   "listings": [
+    {
+     "seller": "Seller not exposed in extract",
+     "totalCents": 624,
+     "itemCents": 499,
+     "shippingCents": 125,
+     "condition": "NM assumed, unverified",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Cheapest language EN verified: JP same art Shiny Collection 015/020 NM market ~$17-18 (TCGplayer Dec 30-31), far above EN. Ask: PokeFocus Dec 29 2026 lowest eBay BIN $6.24 incl. $1.25 shipping (item $4.99); seller/URL not exposed, needs live verification. Runner is TCGplayer NM low $4.50 headline, s",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "Runner-up (seller not exposed)",
+     "totalCents": 450,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "59": {
+   "asked": [],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 495
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 510
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 500
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 494
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 493
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": null,
+   "listingUrl": null,
+   "listings": [
+    {
+     "seller": "Seller not exposed in extract",
+     "totalCents": 400,
+     "itemCents": 400,
+     "shippingCents": null,
+     "condition": "Near Mint (TCGplayer low, condition per listing)",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "headline-only",
+     "note": "Cheapest language JP verified: JP NM market $5.90-5.97 / sold median ~$4.52-4.99 vs EN Unified Minds 173 Normal market $7.61-7.64, low $6.13 (Dec 31); EN reverse holo is a separate ~$18.67 tier and is NOT this card. Ask headline-only: TCGplayer low $4.00 (Arca TCG Jan 1 / LangBay Dec 31), shipping/s",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "angelhazard28",
+     "totalCents": 489,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "60": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 299
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 526
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 425
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 344
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 315
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 300
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 299,
+   "listingUrl": "https://www.ebay.com/itm/407446493166?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339156817&customid=carddetailladder&toolid=10001&mkevt=1",
+   "listings": [
+    {
+     "seller": "eBay seller name not exposed in fetched listing text (Mobile, Alabama, US); feedback count 1079 shown. PokeFocus presented it as lowest Buy It Now on 2027-01-01, but fetched eBay structured data said OutOfStock — recheck live before relying on it.",
+     "totalCents": 299,
+     "itemCents": 299,
+     "shippingCents": 0,
+     "condition": "Ungraded - Near mint or better",
+     "url": "https://www.ebay.com/itm/407446493166?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339156817&customid=carddetailladder&toolid=10001&mkevt=1",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Verified $2.99 delivered (free envelope shipping, Best Offer) sits at ideal and below the $3.31 raw sold median; cheap, obtainable, still drifting down so no urgency premium. Availability caveat in seller field.",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "1079",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 269,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 269,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "TCGplayer Near Mint market price headline (+ shipping), 2027-01-01 via PokeFocus; not a single verified delivered listing",
+     "totalCents": 334,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://pokefocus.com/cards/rowlet-090-088-me03-perfect-order-holofoil",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "61": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 150
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 123
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 123
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 119
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 150,
+   "listingUrl": "https://www.ebay.com/sch/i.html?_nkw=Mareep+Lost%20Thunder+%2375&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
+   "listings": [
+    {
+     "seller": "eBay US free-delivery listing via search crawl ~2026-12-26; seller name, feedback and condition not exposed — verify live. TCGplayer NM normal market ~$1.08-1.11 before shipping corroborates the level.",
+     "totalCents": 150,
+     "itemCents": 150,
+     "shippingCents": 0,
+     "condition": "Unverified in crawl (raw/ungraded; verify Near Mint and Normal/non-holo printing live)",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=Mareep+Lost%20Thunder+%2375&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "$1.50 delivered is below ideal and below the $1.99 postage-inclusive raw NM sold median. Shipping-dominated cheap common; best bundled, and confirm Normal (not Reverse Holo) printing and condition live since crawl exposed neither seller nor condition.",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "eBay US free-delivery Best Offer listing via search crawl ~2026-12-26; seller/feedback/condition not exposed",
+     "totalCents": 195,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=Mareep+Lost%20Thunder+%2375&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "62": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 270
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 282
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 267
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 207
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 197
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 226
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 270,
+   "listingUrl": "https://www.ebay.com/sch/i.html?_nkw=Togedemaru+Phantasmal%20Flames+%23104&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
+   "listings": [
+    {
+     "seller": "eBay US free-delivery listing via search crawl ~2026-12-28; seller name, feedback and condition not exposed — verify live. Note: aggregator $2.08 headline was a Canada listing at ~$13.87 delivered and was rejected.",
+     "totalCents": 270,
+     "itemCents": 270,
+     "shippingCents": 0,
+     "condition": "Unverified in crawl (raw/ungraded; verify Near Mint live)",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=Togedemaru+Phantasmal%20Flames+%23104&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "$2.70 delivered is at/under ideal with several US free-delivery asks clustered $2.70-$3.02 in the late-Dec crawl; sold median $2.50 is card-level basis, so delivered asks near $2.70 are fair-to-good. Verify seller/condition live — crawl exposed neither.",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "eBay US free-delivery Buy It Now listing via same search crawl ~2026-12-28; seller/feedback/condition not exposed (a $2.93 Best Offer free-delivery listing also appeared)",
+     "totalCents": 275,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=Togedemaru+Phantasmal%20Flames+%23104&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "63": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 730
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 673
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 849
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 848
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 802
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 797
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 730,
+   "listingUrl": "https://pullnomics.com/cards/skwovet-scarlet-and-violet-222",
+   "listings": [
+    {
+     "seller": "tcs_gaming on eBay (100% positive; feedback count not exposed), via Pullnomics scan dated 2026-12-15 — about two weeks old at Jan 1, 2027, recheck live. Aggregator $7.11 headline was a UK listing at ~$19.98 delivered and was rejected.",
+     "totalCents": 730,
+     "itemCents": 730,
+     "shippingCents": 0,
+     "condition": "Near Mint (raw/ungraded, per Pullnomics)",
+     "url": "https://pullnomics.com/cards/skwovet-scarlet-and-violet-222",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "$7.30 delivered Near Mint is under ideal and below the $7.79 raw sold median — if that Dec 15 listing is still live. If gone, headline lows ~$6.36 before shipping suggest a delivered copy near ideal remains obtainable; do not chase the UK headline.",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "eBay US listing $8.00 or Best Offer + $1.36 Standard Envelope, Near Mint or better, Amherst VA; seller not exposed, crawl ~2026-11-25 (stale, verify live). CardBase also showed raw NM for-sale-from $6.36 headline before shipping ~2026-12-28.",
+     "totalCents": 936,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/158119567608?itmmeta=01M7Q9Z69125ZTX07A790197GS&hash=item24d0a920f8:g:te8AAeSwjYdqZRze",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "64": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 1749
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 1960
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 2299
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 1999
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 1920
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 1525
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 1749,
+   "listingUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Bulbasaur+151+166&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
+   "listings": [
+    {
+     "seller": "eBay US free-delivery Best Offer listing via search crawl ~2026-12-30; seller name, feedback and condition not exposed — verify live and confirm Japanese SV2a printing.",
+     "totalCents": 1749,
+     "itemCents": 1749,
+     "shippingCents": 0,
+     "condition": "Unverified in crawl (raw/ungraded; verify Near Mint and Japanese printing live)",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Bulbasaur+151+166&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Japanese printing keeps a $58 English card obtainable at ~$17.50 delivered, essentially at the $17.60 raw sold median and within maximum, with Best Offer headroom toward ideal. Verify printing/condition live; image on file is the English card with identical art.",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 1487,
+     "offerDiscountPct": 15,
+     "offerTotalCents": 1487,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "eBay Japan free-delivery listing, import fees included, 1,207 sold, via same search crawl ~2026-12-30; seller/feedback/condition not exposed",
+     "totalCents": 1757,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Bulbasaur+151+166&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "65": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 265
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 299
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 265,
+   "listingUrl": "https://www.cardbento.com/cards/1780551",
+   "listings": [
+    {
+     "seller": "TCGplayer marketplace via CardBento Near Mint Delivered Low feed (49 listings, updated 2026-12-27); individual seller/shipping split not exposed",
+     "totalCents": 265,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "Near Mint (raw/ungraded)",
+     "url": "https://www.cardbento.com/cards/1780551",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Delivered low $2.65 is below the $2.99 raw sold median and well under ideal; shipping-dominated cheap card, best bundled with other TCGplayer singles.",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "eBay US-ship listing headline via PicClick crawl (shipping split not exposed; stale crawl, verify live)",
+     "totalCents": 489,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://picclick.com/Dunsparce-AR-198-172-S12a-VSTAR-Universe-Japanese-Pokemon-256336998197.html",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "66": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 992
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 1200
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 992,
+   "listingUrl": "https://www.cardbento.com/cards/1869068",
+   "listings": [
+    {
+     "seller": "TCGplayer marketplace via CardBento Near Mint Delivered Low feed (45 listings, updated 2026-12-27); individual seller/shipping split not exposed",
+     "totalCents": 992,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "Near Mint (raw/ungraded)",
+     "url": "https://www.cardbento.com/cards/1869068",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Delivered low $9.92 is at ideal and below both 90d ($13.19) and 30d ($11.50) raw sold medians; JP printing is roughly a quarter of the EN price for identical sleeping art.",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "eBay seller in Saitama, Japan, free economy shipping, NM or better (seller/feedback not exposed in snippet; crawl late Dec 2026, verify live)",
+     "totalCents": 1199,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/317579129230?epid=15087865124&itmmeta=01M0W772SABNSB000VCWH8B490&hash=item49f130f18e:g:95UAAeSw7NhpI8SJ",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "67": {
+   "asked": [],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 489
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": null,
+   "listingUrl": null,
+   "listings": [
+    {
+     "seller": "TCGplayer marketplace NM low $1.49 (PokeScope, updated 2027-01-01; market $2.92); individual seller/feedback not exposed and shipping is an ESTIMATE at typical $1.49 TCGplayer PWE rate, not a verified delivered listing - flag unverified",
+     "totalCents": 298,
+     "itemCents": 149,
+     "shippingCents": 149,
+     "condition": "Near Mint (raw/ungraded)",
+     "url": "https://pokescope.app/card/sv8_ja-117/",
+     "checkedOn": "2027-01-01",
+     "status": "headline-only",
+     "note": "Estimated delivered $2.98 (item low + estimated PWE shipping) is under ideal and below the $4.25 raw sold median; verify actual shipping at checkout since the delivered total is estimated, not a verified listing.",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "eBay seller in Japan, free economy shipping, NM or better, 63 sold (listing updated 2026-11-29; seller/feedback not exposed, verify live)",
+     "totalCents": 525,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/405297181867",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "68": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 997
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 1529
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 997,
+   "listingUrl": "https://cardboardalpha.com/pokemon-japan/sv1a-triplet-beat/sprigatito-3",
+   "listings": [
+    {
+     "seller": "CardboardAlpha cheapest delivered ask as of 2026-12-24 (TCGplayer NM listings from $9.95 headline, market $10.50, 2026-12-31/2027-01-01); individual seller/shipping split not exposed",
+     "totalCents": 997,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "Near Mint (raw/ungraded)",
+     "url": "https://cardboardalpha.com/pokemon-japan/sv1a-triplet-beat/sprigatito-3",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Delivered ask $9.97 is at ideal, below TCGplayer market $10.50 and well below the $13.22 raw sold median; JP is under a quarter of EN price for identical sleeping art.",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "cardbank-japan (eBay, Hyogo, Japan), free economy shipping, NM or better, 190 sold (listing updated 2026-11-21; feedback ~99% via PicClick mirror, verify live)",
+     "totalCents": 1604,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/196205733343",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "69": {
+   "asked": [],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 640
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": null,
+   "listingUrl": null,
+   "listings": [
+    {
+     "seller": "TCGplayer marketplace NM low $2.00 (Arca TCG feed, 2027-01-01; market $4.86, 41 listings from $4.40 in other crawls - low may be thin); individual seller/feedback not exposed and shipping is an ESTIMATE at typical $1.49 TCGplayer PWE rate, not a verified delivered listing - flag unverified",
+     "totalCents": 349,
+     "itemCents": 200,
+     "shippingCents": 149,
+     "condition": "Near Mint (raw/ungraded)",
+     "url": "https://arcatcg.com/cards/sv3a_ja-67",
+     "checkedOn": "2027-01-01",
+     "status": "headline-only",
+     "note": "Estimated delivered $3.49 (item low + estimated PWE shipping) is under ideal and below the $6.00 raw sold median, but the $2.00 low is thinner than the $4.40-from listings in other crawls and shipping is estimated - verify live; also note the sleeper is Yamper, so user may remove it.",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "eBay seller in Tokyo, Japan, free eBay Standard Envelope, NM or better, 184 sold (listing updated 2026-10-19; seller/feedback not exposed, verify live)",
+     "totalCents": 660,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/397656045385",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
   }
  },
  "anniversaryPairs": [
@@ -6556,12 +8696,12 @@
   }
  ],
  "counts": {
-  "series": 42,
-  "ask_observations": 308,
-  "monthly_slots": 546,
-  "monthly_medians": 159,
+  "series": 62,
+  "ask_observations": 320,
+  "monthly_slots": 806,
+  "monthly_medians": 237,
   "anniversary_pairs": 6,
   "seller_groupings": 4,
-  "monthly_gaps": 387
+  "monthly_gaps": 569
  }
 }
