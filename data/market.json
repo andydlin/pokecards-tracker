@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 13,
+ "catalogVersion": 14,
  "asOf": "2027-01-01",
  "checkedLabel": "Fri Jan 1, 2027",
- "basketCents": 306651,
+ "basketCents": 337772,
  "series": {
   "13": {
    "asked": [
@@ -4675,6 +4675,2045 @@
     }
    ],
    "estimateMonthly": []
+  },
+  "30": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 1460
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 1460,
+   "listingUrl": "https://www.ebay.com/itm/397656055284",
+   "listings": [
+    {
+     "seller": "eBay seller (name not exposed in extract)",
+     "totalCents": 1460,
+     "itemCents": 1460,
+     "shippingCents": 0,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/397656055284",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Japanese CHR 077/071, free shipping; condition/seller name not exposed in research extract — verify live",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "31": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 799
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 1050
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 1076
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 938
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 733
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 765
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 799,
+   "listingUrl": "https://www.ebay.com/itm/356917727763",
+   "listings": [
+    {
+     "seller": "eBay seller (name not exposed in extract) (Saitama, Japan)",
+     "totalCents": 799,
+     "itemCents": 799,
+     "shippingCents": 0,
+     "condition": "Near mint or better",
+     "url": "https://www.ebay.com/itm/356917727763",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Free economy shipping; last one, 41 sold",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "10,838 feedback (% not shown)",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "Rising Heroes Collectibles (store)",
+     "totalCents": 999,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Store listing; shipping unverified",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "32": {
+   "asked": [],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": null,
+   "listingUrl": null,
+   "listings": [
+    {
+     "seller": "TCGplayer marketplace (seller not exposed)",
+     "totalCents": 896,
+     "itemCents": 896,
+     "shippingCents": null,
+     "condition": "not recorded — low copy condition unverified",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "headline-only",
+     "note": "TCGplayer low headline Jan 1, 2027; shipping not verified, not a delivered total; NM market $9.91",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "33": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 2532
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 2352
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 1999
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 2588
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 2266
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 1150
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 2532,
+   "listingUrl": "https://www.ebay.com/itm/397772577455",
+   "listings": [
+    {
+     "seller": "eBay seller (name not exposed in extract) (Dongguan, China)",
+     "totalCents": 2532,
+     "itemCents": 2033,
+     "shippingCents": 499,
+     "condition": "Near mint or better",
+     "url": "https://www.ebay.com/itm/397772577455",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Or Best Offer, 3 available, 33 sold",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "1,103 feedback (% not shown)",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 1626,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 2125,
+     "offerWithinMaximum": false,
+     "offerWithinIdeal": false
+    },
+    {
+     "seller": "eBay seller (name not exposed in extract)",
+     "totalCents": 1797,
+     "itemCents": 1299,
+     "shippingCents": 498,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/sch/i.html?_nkw=csv7c%20240",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Search-extract runner; title/identity UNVERIFIED — verify live before counting",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "34": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 1581
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 2476
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 1922
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 1825
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 1595
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 1544
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 1581,
+   "listingUrl": "https://www.ebay.com/sch/i.html?_nkw=Eevee+EX+174&_sacat=183454",
+   "listings": [
+    {
+     "seller": "eBay seller (name not exposed in extract)",
+     "totalCents": 1581,
+     "itemCents": 1499,
+     "shippingCents": 82,
+     "condition": "UNVERIFIED in extract",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "eBay search extract Jan 1; seller/item/condition stripped — verify NM live before buying",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "eBay seller (name not exposed in extract)",
+     "totalCents": 1609,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Search-extract runner; details unverified",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "35": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 898
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 850
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 898,
+   "listingUrl": "https://www.ebay.com/itm/236567831722",
+   "listings": [
+    {
+     "seller": "thunder_moo",
+     "totalCents": 898,
+     "itemCents": 898,
+     "shippingCents": 0,
+     "condition": "Near mint or better",
+     "url": "https://www.ebay.com/itm/236567831722",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Or Best Offer, free shipping, US seller",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "128,845 feedback (search extract)",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 763,
+     "offerDiscountPct": 15,
+     "offerTotalCents": 763,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
+    },
+    {
+     "seller": "CARDSTER (Japan)",
+     "totalCents": 1068,
+     "itemCents": 669,
+     "shippingCents": 399,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/235403074014",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "$6.69 + $3.99 shipping from Japan",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "36": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 340
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 510
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 340,
+   "listingUrl": "https://www.ebay.com/itm/405916901297",
+   "listings": [
+    {
+     "seller": "eBay seller (name not exposed in extract) (Japan)",
+     "totalCents": 340,
+     "itemCents": 340,
+     "shippingCents": 0,
+     "condition": "Near mint or better",
+     "url": "https://www.ebay.com/itm/405916901297",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Free economy shipping, >10 available, 81 sold, import fees included; slow delivery",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "17,177 feedback (name not exposed)",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "eBay seller (name not exposed in extract)",
+     "totalCents": 503,
+     "itemCents": 503,
+     "shippingCents": 0,
+     "condition": "not recorded",
+     "url": "https://www.ebay.com/itm/196104368476",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Free shipping, 263 sold",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": "15,048 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "37": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 377
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 276
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 251
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 252
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 273
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 286
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 377,
+   "listingUrl": "https://www.misprint.com/card/100042967?variant=10075424&lang=english&authority=Ungraded&scale=LP",
+   "listings": [
+    {
+     "seller": "TCGplayer via Misprint (seller not exposed)",
+     "totalCents": 377,
+     "itemCents": 228,
+     "shippingCents": 149,
+     "condition": "Near Mint Holofoil",
+     "url": "https://www.misprint.com/card/100042967?variant=10075424&lang=english&authority=Ungraded&scale=LP",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Lowest NM delivered; bundle to beat shipping",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "5.0 rating, 21 sales (Misprint)",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "TCGplayer via Misprint (seller not exposed)",
+     "totalCents": 399,
+     "itemCents": 399,
+     "shippingCents": 0,
+     "condition": "Near Mint",
+     "url": "https://www.misprint.com/card/100042967?variant=10075424&lang=english&authority=Ungraded&scale=LP",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Free-shipping NM runner",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "5.0 rating, 1 sale (Misprint)",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "38": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 424
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 380
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 398
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 399
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 367
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 367
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 424,
+   "listingUrl": "https://www.misprint.com/card/100016378?variant=10029530&lang=english&authority=Ungraded&scale=NM",
+   "listings": [
+    {
+     "seller": "TCGplayer via Misprint (seller not exposed)",
+     "totalCents": 424,
+     "itemCents": 275,
+     "shippingCents": 149,
+     "condition": "Near Mint Holofoil",
+     "url": "https://www.misprint.com/card/100016378?variant=10029530&lang=english&authority=Ungraded&scale=NM",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Lowest NM delivered; bundle to beat shipping",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "TCGplayer via Misprint (seller not exposed)",
+     "totalCents": 440,
+     "itemCents": 291,
+     "shippingCents": 149,
+     "condition": "Near Mint",
+     "url": "https://www.misprint.com/card/100016378?variant=10029530&lang=english&authority=Ungraded&scale=NM",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "NM runner $2.91+$1.49",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "5.0 rating, 25+ sales (Misprint)",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "39": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 14663
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 11000
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 10900
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 18900
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 18100
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 12800
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 14663,
+   "listingUrl": "https://www.ebay.com/itm/940194960806",
+   "listings": [
+    {
+     "seller": "eBay seller (name not exposed in extract)",
+     "totalCents": 14663,
+     "itemCents": 14000,
+     "shippingCents": 663,
+     "condition": "NM-or-better field, title says LP — CONFLICT",
+     "url": "https://www.ebay.com/itm/940194960806",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Or Best Offer; verify photos before paying NM money",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "132 feedback, joined Dec 2002",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 11200,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 11863,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
+    },
+    {
+     "seller": "eBay seller (name not exposed in extract)",
+     "totalCents": 11999,
+     "itemCents": 11999,
+     "shippingCents": 0,
+     "condition": "LP",
+     "url": "https://www.ebay.com/itm/168943298365",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "LP-stated, free shipping; above LP median ~$85",
+     "bestOffer": false,
+     "conditionTier": "LP",
+     "sellerReputation": "42,886 feedback, Top Rated Plus",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "40": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 899
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 1319
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 1377
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 900
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 940
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 994
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 899,
+   "listingUrl": "https://www.tcgplayer.com/sellers/BestPlace2Buy/880d142b/product/610758",
+   "listings": [
+    {
+     "seller": "BestPlace2Buy (TCGplayer)",
+     "totalCents": 899,
+     "itemCents": 800,
+     "shippingCents": 99,
+     "condition": "Near Mint Holofoil",
+     "url": "https://www.tcgplayer.com/sellers/BestPlace2Buy/880d142b/product/610758",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Plain ETB promo, not Pokémon Center stamp",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "100% positive, 108 sales (TCGplayer)",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "OhSock TCG (TCGplayer)",
+     "totalCents": 952,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "Near Mint",
+     "url": "https://www.tcgplayer.com/sellers/OhSock-TCG/6a9e4a8b/product/610758/eevee---173",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Shipping incl/free over $5 per Dec 29 crawl",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "41": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 1276
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 1444
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 1876
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 1400
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 1307
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 1279
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 1276,
+   "listingUrl": "https://www.cardbento.com/cards/1885996",
+   "listings": [
+    {
+     "seller": "TCGplayer marketplace via CardBento (seller not exposed)",
+     "totalCents": 1276,
+     "itemCents": 1149,
+     "shippingCents": 127,
+     "condition": "Near Mint",
+     "url": "https://www.cardbento.com/cards/1885996",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Aggregator delivered low Dec 30 (41 listings); item/shipping split inferred — verify seller live",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "42": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 3097
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 4500
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 5350
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 3662
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 3455
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 3026
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 3097,
+   "listingUrl": "https://www.cardbento.com/cards/1326392",
+   "listings": [
+    {
+     "seller": "TCGplayer marketplace via CardBento (seller not exposed)",
+     "totalCents": 3097,
+     "itemCents": 2899,
+     "shippingCents": 198,
+     "condition": "Near Mint",
+     "url": "https://www.cardbento.com/cards/1326392",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Aggregator delivered low (31 listings); item = TCGplayer NM low, split inferred — verify seller live",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "43": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 1599
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 1756
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 1715
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 1768
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 1628
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 1514
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 1599,
+   "listingUrl": "https://www.tcgplayer.com/sellers/nyaspers/3d06c430/product/568312/drowzee---086078",
+   "listings": [
+    {
+     "seller": "nyaspers (TCGplayer)",
+     "totalCents": 1599,
+     "itemCents": 1500,
+     "shippingCents": 99,
+     "condition": "Near Mint Holofoil, Japanese",
+     "url": "https://www.tcgplayer.com/sellers/nyaspers/3d06c430/product/568312/drowzee---086078",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Lowest fully verified seller total; cheaper headline lows unverified",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "100% positive, 76 sales (TCGplayer)",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "44": {
+   "asked": [],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": 5000
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": 4520
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": 3824
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": 4118
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 3613
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": null,
+   "listingUrl": null,
+   "listings": [
+    {
+     "seller": "TCGplayer marketplace via TheLabTCG (seller not exposed)",
+     "totalCents": 3700,
+     "itemCents": 3700,
+     "shippingCents": null,
+     "condition": "Near Mint assumed — low copy condition not explicit",
+     "url": "https://thelabtcg.com/card/571721:Holofoil",
+     "checkedOn": "2027-01-01",
+     "status": "headline-only",
+     "note": "Lowest listing headline Jan 1; shipping not verified, not a delivered total",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "eBay seller (name not exposed in extract)",
+     "totalCents": 4998,
+     "itemCents": 4998,
+     "shippingCents": 0,
+     "condition": "Near Mint",
+     "url": "https://www.ebay.com/itm/236567815352",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Verified eBay NM, free shipping, Or Best Offer; many TCGplayer listings sit between",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 3998,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 3998,
+     "offerWithinMaximum": false,
+     "offerWithinIdeal": false
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "45": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 589
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 600
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 589,
+   "listingUrl": "https://www.cardbento.com/cards/1755443",
+   "listings": [
+    {
+     "seller": "TCGplayer marketplace via CardBento (seller not exposed)",
+     "totalCents": 589,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "Near Mint",
+     "url": "https://www.cardbento.com/cards/1755443",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Aggregator delivered low Dec 21; split/seller not exposed — verify live",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "46": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 134
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 10
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 134,
+   "listingUrl": "https://www.ebay.com/itm/376437058302",
+   "listings": [
+    {
+     "seller": "eBay seller (name not exposed in extract) (Battle Creek, MI)",
+     "totalCents": 134,
+     "itemCents": 99,
+     "shippingCents": 35,
+     "condition": "Near Mint or better, Normal",
+     "url": "https://www.ebay.com/itm/376437058302",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Or Best Offer; not reverse holo",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "1,360 feedback ratings",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 84,
+     "offerDiscountPct": 15,
+     "offerTotalCents": 119,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "Jessica Seller (TCGplayer)",
+     "totalCents": 164,
+     "itemCents": 15,
+     "shippingCents": 149,
+     "condition": "not recorded",
+     "url": "https://www.tcgplayer.com/product/284077/pokemon-swsh11-lost-origin-komala?Printing=Normal&page=1&Language=English",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "TCGplayer Normal $0.15+$1.49",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "47": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 159
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 20
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 159,
+   "listingUrl": "https://www.tcgplayer.com/sellers/MKTreasures/fc3c924a/product/516268",
+   "listings": [
+    {
+     "seller": "MKTreasures (TCGplayer)",
+     "totalCents": 159,
+     "itemCents": 10,
+     "shippingCents": 149,
+     "condition": "Near Mint, Normal",
+     "url": "https://www.tcgplayer.com/sellers/MKTreasures/fc3c924a/product/516268",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Standalone delivered; bundle marginal ~$0.10-0.25",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "97.2% positive, 537 sales (TCGplayer)",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "Chucks CardboardShop (TCGplayer)",
+     "totalCents": 159,
+     "itemCents": 10,
+     "shippingCents": 149,
+     "condition": "Near Mint, Normal",
+     "url": "https://www.tcgplayer.com/sellers/Chucks-CardboardShop/900f1489/product/516268/abra",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "Tie total $0.10+$1.49",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "48": {
+   "asked": [
+    {
+     "observed_on": "2027-01-01",
+     "reported_ask_cents": 294
+    }
+   ],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 285
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": 294,
+   "listingUrl": "https://www.tcgplayer.com/sellers/Onestopshop89/e9da17b6",
+   "listings": [
+    {
+     "seller": "Onestopshop89 (TCGplayer)",
+     "totalCents": 294,
+     "itemCents": 124,
+     "shippingCents": 170,
+     "condition": "Normal non-holo; condition not exposed",
+     "url": "https://www.tcgplayer.com/sellers/Onestopshop89/e9da17b6",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Cheapest delivered floor Dec 29; shipping split derived — verify NM/shipping at checkout",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": "96.2% positive, 118 sales (TCGplayer)",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "xxMattGaming (TCGplayer)",
+     "totalCents": 349,
+     "itemCents": 200,
+     "shippingCents": 149,
+     "condition": "not recorded",
+     "url": "https://www.tcgplayer.com/search/pokemon/product?productLineName=pokemon&q=Meowth+Unbroken+Bonds+%23147",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "$2.00 + $1.49 est. shipping",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
+  },
+  "49": {
+   "asked": [],
+   "months": [
+    {
+     "period": "2026-01",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-02",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-03",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-04",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-05",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-06",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-07",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-08",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-09",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-10",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-11",
+     "reported_median_cents": null
+    },
+    {
+     "period": "2026-12",
+     "reported_median_cents": 2600
+    },
+    {
+     "period": "2027-01",
+     "reported_median_cents": null
+    }
+   ],
+   "currentAskCents": null,
+   "listingUrl": null,
+   "listings": [
+    {
+     "seller": "Foil Me Once (TCGplayer)",
+     "totalCents": 2493,
+     "itemCents": 2344,
+     "shippingCents": 149,
+     "condition": "Normal non-holo; condition NOT exposed",
+     "url": "https://www.tcgplayer.com/sellers/Foil-Me-Once/c12ce6d0/product/84301",
+     "checkedOn": "2027-01-01",
+     "status": "last-recorded",
+     "note": "Candidate only — 2 available, shipping est. standard; photos required, likely LP-range at this price",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "OnionCityCards (TCGplayer)",
+     "totalCents": 2898,
+     "itemCents": 2749,
+     "shippingCents": 149,
+     "condition": "not recorded",
+     "url": "https://www.tcgplayer.com/sellers/OnionCityCards/10adb4f9",
+     "checkedOn": "2027-01-01",
+     "status": "runner-up",
+     "note": "$27.49 + $1.49 est.; condition unexposed",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": null,
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    }
+   ],
+   "estimateMonthly": []
   }
  },
  "anniversaryPairs": [
@@ -5036,12 +7075,12 @@
   }
  ],
  "counts": {
-  "series": 27,
-  "ask_observations": 295,
-  "monthly_slots": 351,
-  "monthly_medians": 118,
+  "series": 47,
+  "ask_observations": 312,
+  "monthly_slots": 611,
+  "monthly_medians": 180,
   "anniversary_pairs": 6,
   "seller_groupings": 4,
-  "monthly_gaps": 233
+  "monthly_gaps": 431
  }
 }

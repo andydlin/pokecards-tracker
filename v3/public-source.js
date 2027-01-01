@@ -99,7 +99,7 @@ function parseListings(row){
     requireMuse(l.itemCents===null||isCentsOrZero(l.itemCents),'invalid listing item price');
     requireMuse(l.shippingCents===null||isCentsOrZero(l.shippingCents),'invalid listing shipping');
     requireMuse(l.condition===null||typeof l.condition==='string','invalid listing condition');
-    requireMuse(l.url===null||(typeof l.url==='string'&&l.url.startsWith('https://www.ebay.com/')),'invalid listing url');
+    requireMuse(l.url===null||(typeof l.url==='string'&&['https://www.ebay.com/','https://www.tcgplayer.com/','https://www.cardbento.com/','https://www.misprint.com/','https://thelabtcg.com/'].some(h=>l.url.startsWith(h))),'invalid listing url');
     requireMuse(isISODate(l.checkedOn),'invalid listing checked date');
     requireMuse(['last-recorded','runner-up','headline-only'].includes(l.status),'invalid listing status');
     requireMuse(l.note===null||typeof l.note==='string','invalid listing note');

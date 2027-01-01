@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 13,
+ "catalogVersion": 14,
  "asOf": "2027-01-01",
  "checkedLabel": "Fri Jan 1, 2027",
  "series": [
@@ -1374,6 +1374,906 @@
     "targetText": "Ideal ≤ $45 · Max $55 — $74.20 above max",
     "idealCents": 4500,
     "maximumCents": 5500
+   }
+  },
+  {
+   "id": "30",
+   "status": "active",
+   "displayOrder": 27,
+   "slug": "snorlax-food",
+   "name": "Snorlax (food)",
+   "code": "S10a · 077/071 CHR (JP)",
+   "group": "Food cards",
+   "background": "#e8dfc8",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English TG10 printing (same artwork)",
+    "v3Assets": [
+     "snorlax-food-077.jpg"
+    ],
+    "trackerFiles": [
+     "snorlax-food-077.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:S10a:077/071:CHR",
+      "quantity": 1,
+      "name": "Snorlax (food)",
+      "language": "ja",
+      "set_code": "S10a",
+      "card_number": "077/071",
+      "rarity": "CHR",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Snorlax — S10a 077/071 CHR (Japanese, food)",
+    "short": "Snorlax food",
+    "call": "FAIR",
+    "trend": "JP printing tracked; just above max",
+    "medianText": "$13.87 (90d, n=202, headline)",
+    "coverage": "JP CHR raw sales 90d (PokeValues); TCGplayer NM market $12.44",
+    "targetText": "Ideal ≤ $12 · Max $14.50 — $14.60 just above max",
+    "idealCents": 1200,
+    "maximumCents": 1450
+   }
+  },
+  {
+   "id": "31",
+   "status": "active",
+   "displayOrder": 28,
+   "slug": "tatsugiri-112",
+   "name": "Tatsugiri",
+   "code": "SV6 · 112/101 AR (JP)",
+   "group": "Food cards",
+   "background": "#f0e3d3",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English 186 printing (same artwork)",
+    "v3Assets": [
+     "tatsugiri-112.jpg"
+    ],
+    "trackerFiles": [
+     "tatsugiri-112.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:SV6:112/101:Art Rare",
+      "quantity": 1,
+      "name": "Tatsugiri",
+      "language": "ja",
+      "set_code": "SV6",
+      "card_number": "112/101",
+      "rarity": "Art Rare",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Tatsugiri — SV6 112/101 AR (Japanese)",
+    "short": "Tatsugiri",
+    "call": "BUYABLE",
+    "trend": "Within max, near median",
+    "medianText": "$7.99 (30d, n=20, headline)",
+    "coverage": "eBay US raw 30d (PokeDealFinder); 90d median $8.21 n=126",
+    "targetText": "Ideal ≤ $7 · Max $8.50 — $7.99 within max",
+    "idealCents": 700,
+    "maximumCents": 850
+   }
+  },
+  {
+   "id": "32",
+   "status": "active",
+   "displayOrder": 29,
+   "slug": "fidough-085",
+   "name": "Fidough",
+   "code": "SV1S · 085/078 AR (JP)",
+   "group": "Food cards",
+   "background": "#efe6d4",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English 213 printing (same artwork)",
+    "v3Assets": [
+     "fidough-085.jpg"
+    ],
+    "trackerFiles": [
+     "fidough-085.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:SV1S:085/078:Art Rare",
+      "quantity": 1,
+      "name": "Fidough",
+      "language": "ja",
+      "set_code": "SV1S",
+      "card_number": "085/078",
+      "rarity": "Art Rare",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Fidough — SV1S 085/078 AR (Japanese)",
+    "short": "Fidough",
+    "call": "FAIR",
+    "trend": "Headline only — delivered unverified",
+    "medianText": "~$9.91 TCGplayer NM market (Jan 1)",
+    "coverage": "TCGplayer JP NM sales $9.88-10.10/wk; low $8.96 headline",
+    "targetText": "Ideal ≤ $8.50 · Max $10.50 — $8.96 headline, shipping unverified",
+    "idealCents": 850,
+    "maximumCents": 1050
+   }
+  },
+  {
+   "id": "33",
+   "status": "active",
+   "displayOrder": 30,
+   "slug": "dachsbun-ex-240",
+   "name": "Dachsbun ex",
+   "code": "CSV7C · 240/204 SAR (CN)",
+   "group": "Food cards",
+   "background": "#f0e0cc",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English 169 printing (same artwork)",
+    "v3Assets": [
+     "dachsbun-ex-240.jpg"
+    ],
+    "trackerFiles": [
+     "dachsbun-ex-240.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "zh-CN:CSV7C:240/204:SAR",
+      "quantity": 1,
+      "name": "Dachsbun ex",
+      "language": "zh-CN",
+      "set_code": "CSV7C",
+      "card_number": "240/204",
+      "rarity": "SAR",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Dachsbun ex — CSV7C 240/204 SAR (Simplified Chinese)",
+    "short": "Dachsbun ex",
+    "call": "WAIT",
+    "trend": "Ask ~2.4x Dec sold median",
+    "medianText": "$10.49 (Dec, n=8, headline)",
+    "coverage": "PikaQian Dec raw SAR sales; EN 169 ~$56 sold",
+    "targetText": "Ideal ≤ $12 · Max $15 — $25.32 above max; offer still above max",
+    "idealCents": 1200,
+    "maximumCents": 1500
+   }
+  },
+  {
+   "id": "34",
+   "status": "active",
+   "displayOrder": 31,
+   "slug": "eevee-ex-svp174",
+   "name": "Eevee ex (fruit tart)",
+   "code": "SVP · 174 Promo (EN)",
+   "group": "Food cards",
+   "background": "#eadfce",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English printing",
+    "v3Assets": [
+     "eevee-ex-svp174.jpg"
+    ],
+    "trackerFiles": [
+     "eevee-ex-svp174.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "en:SVP:174:Black Star Promo",
+      "quantity": 1,
+      "name": "Eevee ex (fruit tart)",
+      "language": "en",
+      "set_code": "SVP",
+      "card_number": "174",
+      "rarity": "Black Star Promo",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Eevee ex — SVP 174 Promo (English, fruit tart)",
+    "short": "Eevee ex tart",
+    "call": "BUYABLE",
+    "trend": "Within max — condition unverified",
+    "medianText": "$14.74 (30d NM, n=240, headline)",
+    "coverage": "TCGQuery NM median 30d; TCGplayer market ~$14.53-14.62",
+    "targetText": "Ideal ≤ $14 · Max $16 — $15.81 within max (condition unverified)",
+    "idealCents": 1400,
+    "maximumCents": 1600
+   }
+  },
+  {
+   "id": "35",
+   "status": "active",
+   "displayOrder": 32,
+   "slug": "lickitung-082",
+   "name": "Lickitung",
+   "code": "SV5M · 082/071 AR (JP)",
+   "group": "Food cards",
+   "background": "#e6e8d8",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English 180 printing (same artwork)",
+    "v3Assets": [
+     "lickitung-082.jpg"
+    ],
+    "trackerFiles": [
+     "lickitung-082.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:SV5M:082/071:Art Rare",
+      "quantity": 1,
+      "name": "Lickitung",
+      "language": "ja",
+      "set_code": "SV5M",
+      "card_number": "082/071",
+      "rarity": "Art Rare",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Lickitung — SV5M 082/071 AR (Japanese)",
+    "short": "Lickitung",
+    "call": "BUYABLE",
+    "trend": "Within max, Best Offer",
+    "medianText": "$7.66 (90d, n=118, headline)",
+    "coverage": "PokeValues raw median 90d; Dec monthly median $8.50; TCGplayer JP NM market ~$8.46-8.51",
+    "targetText": "Ideal ≤ $7.50 · Max $9 — $8.98 within max; offer at ideal",
+    "idealCents": 750,
+    "maximumCents": 900
+   }
+  },
+  {
+   "id": "36",
+   "status": "active",
+   "displayOrder": 33,
+   "slug": "miltank-199",
+   "name": "Miltank",
+   "code": "S12a · 199/172 AR (JP)",
+   "group": "Food cards",
+   "background": "#e9e4d2",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English GG24 printing (same artwork)",
+    "v3Assets": [
+     "miltank-199.jpg"
+    ],
+    "trackerFiles": [
+     "miltank-199.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:S12a:199/172:Art Rare",
+      "quantity": 1,
+      "name": "Miltank",
+      "language": "ja",
+      "set_code": "S12a",
+      "card_number": "199/172",
+      "rarity": "Art Rare",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Miltank — S12a 199/172 AR (Japanese)",
+    "short": "Miltank",
+    "call": "BUY NOW",
+    "trend": "Below ideal, free shipping",
+    "medianText": "$5.10 (Dec monthly, headline)",
+    "coverage": "PokeValues JP monthly median; TCGplayer JP NM market $4.65; EN GG24 ~$11.49 median",
+    "targetText": "Ideal ≤ $4.25 · Max $5.25 — $3.40 at ideal",
+    "idealCents": 425,
+    "maximumCents": 525
+   }
+  },
+  {
+   "id": "37",
+   "status": "active",
+   "displayOrder": 34,
+   "slug": "greedent-205",
+   "name": "Arven's Greedent",
+   "code": "SV10 · 205/182 IR (EN)",
+   "group": "Food cards",
+   "background": "#e4e6d4",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English printing",
+    "v3Assets": [
+     "greedent-205.jpg"
+    ],
+    "trackerFiles": [
+     "greedent-205.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "en:SV10:205/182:Illustration Rare",
+      "quantity": 1,
+      "name": "Arven's Greedent",
+      "language": "en",
+      "set_code": "SV10",
+      "card_number": "205/182",
+      "rarity": "Illustration Rare",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Arven's Greedent — 205/182 IR (English)",
+    "short": "Greedent",
+    "call": "BUYABLE",
+    "trend": "Within max; bundle to beat shipping",
+    "medianText": "$3.30 (30d NM, n=148, headline)",
+    "coverage": "TCGQuery NM median 30d; TCGplayer NM market $2.81-3.07",
+    "targetText": "Ideal ≤ $3.50 · Max $4.50 — $3.77 within max",
+    "idealCents": 350,
+    "maximumCents": 450
+   }
+  },
+  {
+   "id": "38",
+   "status": "active",
+   "displayOrder": 35,
+   "slug": "alcremie-tg08",
+   "name": "Alcremie",
+   "code": "TG08/TG30 (EN)",
+   "group": "Food cards",
+   "background": "#f2e3e0",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English printing",
+    "v3Assets": [
+     "alcremie-tg08.jpg"
+    ],
+    "trackerFiles": [
+     "alcremie-tg08.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "en:SWSH09 TG:TG08/TG30:Trainer Gallery Ultra Rare",
+      "quantity": 1,
+      "name": "Alcremie",
+      "language": "en",
+      "set_code": "SWSH09 TG",
+      "card_number": "TG08/TG30",
+      "rarity": "Trainer Gallery Ultra Rare",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Alcremie — TG08/TG30 (English)",
+    "short": "Alcremie",
+    "call": "BUYABLE",
+    "trend": "Within max; bundle to beat shipping",
+    "medianText": "$3.93 (90d, n=386, headline)",
+    "coverage": "PokeValues raw median 90d; TCGplayer NM market $2.87-2.91",
+    "targetText": "Ideal ≤ $3.75 · Max $4.75 — $4.24 within max",
+    "idealCents": 375,
+    "maximumCents": 475
+   }
+  },
+  {
+   "id": "39",
+   "status": "active",
+   "displayOrder": 36,
+   "slug": "pikachu-xy95",
+   "name": "Pikachu (picnic)",
+   "code": "XY95 Promo (EN)",
+   "group": "Food cards",
+   "background": "#f1e8c8",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English printing",
+    "v3Assets": [
+     "pikachu-xy95.jpg"
+    ],
+    "trackerFiles": [
+     "pikachu-xy95.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "en:XY Promo:XY95:Black Star Promo",
+      "quantity": 1,
+      "name": "Pikachu (picnic)",
+      "language": "en",
+      "set_code": "XY Promo",
+      "card_number": "XY95",
+      "rarity": "Black Star Promo",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Pikachu — XY95 Promo (English, picnic)",
+    "short": "Pikachu picnic",
+    "call": "WAIT",
+    "trend": "Condition conflict — do not pay NM money",
+    "medianText": "$117 (30d NM, n=28, headline)",
+    "coverage": "TCGQuery NM median 30d; LP ~$85 median; UltraBall NM Dec month-end $128",
+    "targetText": "Ideal ≤ $105 · Max $125 — $146.63 above max (LP/NM conflict)",
+    "idealCents": 10500,
+    "maximumCents": 12500
+   }
+  },
+  {
+   "id": "40",
+   "status": "active",
+   "displayOrder": 37,
+   "slug": "eevee-svp173",
+   "name": "Eevee (sleeping)",
+   "code": "SVP · 173 Promo (EN)",
+   "group": "Sleeping cards",
+   "background": "#eaddcc",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English printing (plain ETB promo, not Pokémon Center stamp)",
+    "v3Assets": [
+     "eevee-svp173.jpg"
+    ],
+    "trackerFiles": [
+     "eevee-svp173.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "en:SVP:173:Black Star Promo",
+      "quantity": 1,
+      "name": "Eevee (sleeping)",
+      "language": "en",
+      "set_code": "SVP",
+      "card_number": "173",
+      "rarity": "Black Star Promo",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Eevee — SVP 173 Promo (English, sleeping)",
+    "short": "Eevee sleeping",
+    "call": "BUYABLE",
+    "trend": "Within max, near median",
+    "medianText": "$9.00 (30d, n=391, headline)",
+    "coverage": "eBay US raw 30d median (PokeDealFinder); TCGplayer NM market $8.01",
+    "targetText": "Ideal ≤ $8 · Max $9.50 — $8.99 within max",
+    "idealCents": 800,
+    "maximumCents": 950
+   }
+  },
+  {
+   "id": "41",
+   "status": "active",
+   "displayOrder": 38,
+   "slug": "snorlax-sleeping-181",
+   "name": "Snorlax (sleeping)",
+   "code": "SV2a · 181/165 AR (JP)",
+   "group": "Sleeping cards",
+   "background": "#dde4da",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English SVP 051 printing (same artwork)",
+    "v3Assets": [
+     "snorlax-sleeping-181.jpg"
+    ],
+    "trackerFiles": [
+     "snorlax-sleeping-181.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:SV2a:181/165:Art Rare",
+      "quantity": 1,
+      "name": "Snorlax (sleeping)",
+      "language": "ja",
+      "set_code": "SV2a",
+      "card_number": "181/165",
+      "rarity": "Art Rare",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Snorlax — SV2a 181/165 AR (Japanese, sleeping)",
+    "short": "Snorlax sleeping",
+    "call": "BUYABLE",
+    "trend": "Within max — aggregator ask, verify seller",
+    "medianText": "$14.19 (90d, n=425, headline)",
+    "coverage": "PokeValues raw median 90d; Dec monthly median $12.75; TCGplayer NM market $12.37",
+    "targetText": "Ideal ≤ $11 · Max $13 — $12.76 within max (aggregator)",
+    "idealCents": 1100,
+    "maximumCents": 1300
+   }
+  },
+  {
+   "id": "42",
+   "status": "active",
+   "displayOrder": 39,
+   "slug": "pikachu-sleeping-073",
+   "name": "Pikachu (sleeping)",
+   "code": "S10a · 073/071 CHR (JP)",
+   "group": "Sleeping cards",
+   "background": "#eee6c8",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English TG05 printing (same artwork)",
+    "v3Assets": [
+     "pikachu-sleeping-073.jpg"
+    ],
+    "trackerFiles": [
+     "pikachu-sleeping-073.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:S10a:073/071:CHR",
+      "quantity": 1,
+      "name": "Pikachu (sleeping)",
+      "language": "ja",
+      "set_code": "S10a",
+      "card_number": "073/071",
+      "rarity": "CHR",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Pikachu — S10a 073/071 CHR (Japanese, sleeping)",
+    "short": "Pikachu sleeping",
+    "call": "BUYABLE",
+    "trend": "Within max — aggregator ask, verify seller",
+    "medianText": "$36.99 (90d, n=163, headline)",
+    "coverage": "PokeValues raw median 90d; TCGplayer NM clearing $28.99-30.97, market $30.47",
+    "targetText": "Ideal ≤ $28 · Max $31 — $30.97 within max (aggregator)",
+    "idealCents": 2800,
+    "maximumCents": 3100
+   }
+  },
+  {
+   "id": "43",
+   "status": "active",
+   "displayOrder": 40,
+   "slug": "drowzee-086",
+   "name": "Drowzee",
+   "code": "SV1V · 086/078 AR (JP)",
+   "group": "Sleeping cards",
+   "background": "#e2dfec",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English 210 printing (same artwork)",
+    "v3Assets": [
+     "drowzee-086.jpg"
+    ],
+    "trackerFiles": [
+     "drowzee-086.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:SV1V:086/078:Art Rare",
+      "quantity": 1,
+      "name": "Drowzee",
+      "language": "ja",
+      "set_code": "SV1V",
+      "card_number": "086/078",
+      "rarity": "Art Rare",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Drowzee — SV1V 086/078 AR (Japanese)",
+    "short": "Drowzee",
+    "call": "FAIR",
+    "trend": "Just above max; cheaper lows unverified",
+    "medianText": "$16.17 (90d, n=193, headline)",
+    "coverage": "PokeValues raw median 90d; Dec monthly median $17.68; TCGplayer NM market $14.56",
+    "targetText": "Ideal ≤ $13 · Max $15 — $15.99 above max",
+    "idealCents": 1300,
+    "maximumCents": 1500
+   }
+  },
+  {
+   "id": "44",
+   "status": "active",
+   "displayOrder": 41,
+   "slug": "mew-183",
+   "name": "Mew (sleeping)",
+   "code": "S12a · 183/172 AR (JP)",
+   "group": "Sleeping cards",
+   "background": "#f0e2e4",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English GG10 printing (same artwork)",
+    "v3Assets": [
+     "mew-183.jpg"
+    ],
+    "trackerFiles": [
+     "mew-183.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:S12a:183/172:Art Rare",
+      "quantity": 1,
+      "name": "Mew (sleeping)",
+      "language": "ja",
+      "set_code": "S12a",
+      "card_number": "183/172",
+      "rarity": "Art Rare",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Mew — S12a 183/172 AR (Japanese, sleeping)",
+    "short": "Mew sleeping",
+    "call": "FAIR",
+    "trend": "Headline only — shipping unverified, falling",
+    "medianText": "$35.25 (30d, n=29, headline)",
+    "coverage": "eBay US raw 30d median; 90d median $41.74 n=212; TCGplayer NM market $37.28",
+    "targetText": "Ideal ≤ $32 · Max $36 — $37 headline, shipping unverified",
+    "idealCents": 3200,
+    "maximumCents": 3600
+   }
+  },
+  {
+   "id": "45",
+   "status": "active",
+   "displayOrder": 42,
+   "slug": "musharna-122",
+   "name": "Musharna",
+   "code": "SV11B · 122/086 AR (JP)",
+   "group": "Sleeping cards",
+   "background": "#e6e0ee",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English 117 printing (same artwork)",
+    "v3Assets": [
+     "musharna-122.jpg"
+    ],
+    "trackerFiles": [
+     "musharna-122.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "ja:SV11B:122/086:Art Rare",
+      "quantity": 1,
+      "name": "Musharna",
+      "language": "ja",
+      "set_code": "SV11B",
+      "card_number": "122/086",
+      "rarity": "Art Rare",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Musharna — SV11B 122/086 AR (Japanese)",
+    "short": "Musharna",
+    "call": "BUYABLE",
+    "trend": "Within max — aggregator ask",
+    "medianText": "$6.00 (NM, n=27, headline)",
+    "coverage": "CardBase raw NM median since Nov 27; TCGplayer JP market $5.67, from $5.25",
+    "targetText": "Ideal ≤ $5.50 · Max $7 — $5.89 within max (aggregator)",
+    "idealCents": 550,
+    "maximumCents": 700
+   }
+  },
+  {
+   "id": "46",
+   "status": "active",
+   "displayOrder": 43,
+   "slug": "komala-149",
+   "name": "Komala",
+   "code": "SWSH11 · 149/196 (EN)",
+   "group": "Sleeping cards",
+   "background": "#e8e6da",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English printing (normal, not reverse holo)",
+    "v3Assets": [
+     "komala-149.jpg"
+    ],
+    "trackerFiles": [
+     "komala-149.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "en:SWSH11:149/196:Uncommon",
+      "quantity": 1,
+      "name": "Komala",
+      "language": "en",
+      "set_code": "SWSH11",
+      "card_number": "149/196",
+      "rarity": "Uncommon",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Komala — 149/196 (English, normal)",
+    "short": "Komala",
+    "call": "BUYABLE",
+    "trend": "Within max; bundle bulk",
+    "medianText": "$0.10 (NM, n=22, headline)",
+    "coverage": "CardBase raw NM median; TCGplayer Normal market $0.12-0.13",
+    "targetText": "Ideal ≤ $1.25 · Max $1.75 — $1.34 within max (standalone)",
+    "idealCents": 125,
+    "maximumCents": 175
+   }
+  },
+  {
+   "id": "47",
+   "status": "active",
+   "displayOrder": 44,
+   "slug": "abra-063",
+   "name": "Abra",
+   "code": "SV3PT5 · 063/165 (EN)",
+   "group": "Sleeping cards",
+   "background": "#eee3c8",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English printing (normal)",
+    "v3Assets": [
+     "abra-063.jpg"
+    ],
+    "trackerFiles": [
+     "abra-063.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "en:SV3PT5:063/165:Common",
+      "quantity": 1,
+      "name": "Abra",
+      "language": "en",
+      "set_code": "SV3PT5",
+      "card_number": "063/165",
+      "rarity": "Common",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Abra — 063/165 (English, normal)",
+    "short": "Abra",
+    "call": "BUYABLE",
+    "trend": "Within max; bundle bulk",
+    "medianText": "$0.20 (NM, n=30, headline)",
+    "coverage": "CardBase raw NM median; TCGplayer market ~$0.15-0.20",
+    "targetText": "Ideal ≤ $1.25 · Max $1.75 — $1.59 within max (standalone)",
+    "idealCents": 125,
+    "maximumCents": 175
+   }
+  },
+  {
+   "id": "48",
+   "status": "active",
+   "displayOrder": 45,
+   "slug": "meowth-147",
+   "name": "Meowth",
+   "code": "SM10 · 147/214 (EN)",
+   "group": "Sleeping cards",
+   "background": "#ece5d2",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English printing (normal, not reverse holo)",
+    "v3Assets": [
+     "meowth-147.jpg"
+    ],
+    "trackerFiles": [
+     "meowth-147.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "en:SM10:147/214:Common",
+      "quantity": 1,
+      "name": "Meowth",
+      "language": "en",
+      "set_code": "SM10",
+      "card_number": "147/214",
+      "rarity": "Common",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Meowth — 147/214 (English, normal)",
+    "short": "Meowth",
+    "call": "BUYABLE",
+    "trend": "Within max — condition unverified",
+    "medianText": "$2.85 (30d NM, n=30, headline)",
+    "coverage": "TCGQuery raw NM median 30d; TCGplayer Normal market $2.19-2.23",
+    "targetText": "Ideal ≤ $2.75 · Max $3.50 — $2.94 within max (condition unverified)",
+    "idealCents": 275,
+    "maximumCents": 350
+   }
+  },
+  {
+   "id": "49",
+   "status": "active",
+   "displayOrder": 46,
+   "slug": "slowpoke-108",
+   "name": "Slowpoke",
+   "code": "AQ · 108/147 (EN)",
+   "group": "Sleeping cards",
+   "background": "#f0e4d6",
+   "addedOn": "2027-01-01",
+   "artwork": {
+    "note": "English printing (normal, not reverse holo)",
+    "v3Assets": [
+     "slowpoke-108.jpg"
+    ],
+    "trackerFiles": [
+     "slowpoke-108.jpg"
+    ]
+   },
+   "identity": {
+    "components": [
+     {
+      "card_id": "en:Aquapolis:108/147:Common",
+      "quantity": 1,
+      "name": "Slowpoke",
+      "language": "en",
+      "set_code": "Aquapolis",
+      "card_number": "108/147",
+      "rarity": "Common",
+      "identity_status": "source-mapped"
+     }
+    ]
+   },
+   "tracker": {
+    "name": "Slowpoke — Aquapolis 108/147 (English, normal)",
+    "short": "Slowpoke",
+    "call": "PENDING",
+    "trend": "Condition unexposed — photos required",
+    "medianText": "~$26-31 (all-cond/NM, headline)",
+    "coverage": "PokeScope eBay median $26 n=113/90d all conditions; CardTrack raw NM $31.20; TCGplayer NM market $37.05-37.41",
+    "targetText": "Ideal ≤ $28 · Max $35 — candidate $24.93, condition unexposed",
+    "idealCents": 2800,
+    "maximumCents": 3500
    }
   }
  ],
