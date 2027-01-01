@@ -1,0 +1,172 @@
+{
+ "schemaVersion": 1,
+ "archivedOn": "2027-01-01",
+ "archiveReason": "Removed at user request Jan 1, 2027",
+ "sourceCatalogVersion": 15,
+ "sourceAsOf": "2027-01-01",
+ "catalogEntry": {
+  "id": "34",
+  "status": "active",
+  "displayOrder": 31,
+  "slug": "eevee-ex-svp174",
+  "name": "Eevee ex (fruit tart)",
+  "code": "SVP · 174 Promo (EN)",
+  "group": "Food cards",
+  "background": "#eadfce",
+  "addedOn": "2027-01-01",
+  "artwork": {
+   "note": "English printing",
+   "v3Assets": [
+    "eevee-ex-svp174.jpg"
+   ],
+   "trackerFiles": [
+    "eevee-ex-svp174.jpg"
+   ]
+  },
+  "identity": {
+   "components": [
+    {
+     "card_id": "en:SVP:174:Black Star Promo",
+     "quantity": 1,
+     "name": "Eevee ex (fruit tart)",
+     "language": "en",
+     "set_code": "SVP",
+     "card_number": "174",
+     "rarity": "Black Star Promo",
+     "identity_status": "source-mapped"
+    }
+   ]
+  },
+  "tracker": {
+   "name": "Eevee ex — SVP 174 Promo (English, fruit tart)",
+   "short": "Eevee ex tart",
+   "call": "BUYABLE",
+   "trend": "Within max — condition unverified",
+   "medianText": "$14.74 (30d NM, n=240, headline)",
+   "coverage": "TCGQuery NM median 30d; TCGplayer market ~$14.53-14.62",
+   "targetText": "Ideal ≤ $14 · Max $16 — $15.81 within max (condition unverified)",
+   "idealCents": 1400,
+   "maximumCents": 1600
+  }
+ },
+ "marketSeries": {
+  "asked": [
+   {
+    "observed_on": "2027-01-01",
+    "reported_ask_cents": 1581
+   }
+  ],
+  "months": [
+   {
+    "period": "2026-01",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-02",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-03",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-04",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-05",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-06",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-07",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-08",
+    "reported_median_cents": 2476
+   },
+   {
+    "period": "2026-09",
+    "reported_median_cents": 1922
+   },
+   {
+    "period": "2026-10",
+    "reported_median_cents": 1825
+   },
+   {
+    "period": "2026-11",
+    "reported_median_cents": 1595
+   },
+   {
+    "period": "2026-12",
+    "reported_median_cents": 1544
+   },
+   {
+    "period": "2027-01",
+    "reported_median_cents": null
+   }
+  ],
+  "currentAskCents": 1581,
+  "listingUrl": "https://www.ebay.com/sch/i.html?_nkw=Eevee+EX+174&_sacat=183454",
+  "listings": [],
+  "estimateMonthly": []
+ },
+ "legacyChartSeries": {
+  "labels": [
+   "Jan 2026",
+   "Feb 2026",
+   "Mar 2026",
+   "Apr 2026",
+   "May 2026",
+   "Jun 2026",
+   "Jul 2026",
+   "Aug 2026",
+   "Sep 2026",
+   "Oct 2026",
+   "Nov 2026",
+   "Dec 2026",
+   "Jan 2027"
+  ],
+  "medians": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   24.76,
+   19.22,
+   18.25,
+   15.95,
+   15.44,
+   null
+  ],
+  "estimates": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "current": 15.81,
+  "dailyLabels": [
+   "01-01"
+  ],
+  "daily": [
+   15.81
+  ]
+ }
+}

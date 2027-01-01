@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 15,
+ "catalogVersion": 16,
  "asOf": "2027-01-01",
  "checkedLabel": "Fri Jan 1, 2027",
- "basketCents": 337772,
+ "basketCents": 321528,
  "series": {
   "13": {
    "asked": [
@@ -5065,115 +5065,6 @@
    ],
    "estimateMonthly": []
   },
-  "34": {
-   "asked": [
-    {
-     "observed_on": "2027-01-01",
-     "reported_ask_cents": 1581
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 2476
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 1922
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 1825
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 1595
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 1544
-    },
-    {
-     "period": "2027-01",
-     "reported_median_cents": null
-    }
-   ],
-   "currentAskCents": 1581,
-   "listingUrl": "https://www.ebay.com/sch/i.html?_nkw=Eevee+EX+174&_sacat=183454",
-   "listings": [
-    {
-     "seller": "eBay seller (name not exposed in extract)",
-     "totalCents": 1581,
-     "itemCents": 1499,
-     "shippingCents": 82,
-     "condition": "UNVERIFIED in extract",
-     "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "eBay search extract Jan 1; seller/item/condition stripped — verify NM live before buying",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "eBay seller (name not exposed in extract)",
-     "totalCents": 1609,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "not recorded",
-     "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Search-extract runner; details unverified",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    }
-   ],
-   "estimateMonthly": []
-  },
   "35": {
    "asked": [
     {
@@ -5599,115 +5490,6 @@
      "bestOffer": false,
      "conditionTier": "NM",
      "sellerReputation": "5.0 rating, 25+ sales (Misprint)",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    }
-   ],
-   "estimateMonthly": []
-  },
-  "39": {
-   "asked": [
-    {
-     "observed_on": "2027-01-01",
-     "reported_ask_cents": 14663
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 11000
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 10900
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 18900
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 18100
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 12800
-    },
-    {
-     "period": "2027-01",
-     "reported_median_cents": null
-    }
-   ],
-   "currentAskCents": 14663,
-   "listingUrl": "https://www.ebay.com/itm/940194960806",
-   "listings": [
-    {
-     "seller": "eBay seller (name not exposed in extract)",
-     "totalCents": 14663,
-     "itemCents": 14000,
-     "shippingCents": 663,
-     "condition": "NM-or-better field, title says LP — CONFLICT",
-     "url": "https://www.ebay.com/itm/940194960806",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Or Best Offer; verify photos before paying NM money",
-     "bestOffer": true,
-     "conditionTier": "not recorded",
-     "sellerReputation": "132 feedback, joined Dec 2002",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 11200,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 11863,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": false
-    },
-    {
-     "seller": "eBay seller (name not exposed in extract)",
-     "totalCents": 11999,
-     "itemCents": 11999,
-     "shippingCents": 0,
-     "condition": "LP",
-     "url": "https://www.ebay.com/itm/168943298365",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "LP-stated, free shipping; above LP median ~$85",
-     "bestOffer": false,
-     "conditionTier": "LP",
-     "sellerReputation": "42,886 feedback, Top Rated Plus",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -7075,12 +6857,12 @@
   }
  ],
  "counts": {
-  "series": 47,
-  "ask_observations": 312,
-  "monthly_slots": 611,
-  "monthly_medians": 180,
+  "series": 45,
+  "ask_observations": 310,
+  "monthly_slots": 585,
+  "monthly_medians": 170,
   "anniversary_pairs": 6,
   "seller_groupings": 4,
-  "monthly_gaps": 431
+  "monthly_gaps": 415
  }
 }

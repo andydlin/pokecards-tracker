@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 15,
+ "catalogVersion": 16,
  "asOf": "2027-01-01",
  "checkedLabel": "Fri Jan 1, 2027",
  "series": [
@@ -1585,17 +1585,14 @@
   },
   {
    "id": "34",
-   "status": "active",
-   "displayOrder": 31,
+   "status": "archived",
+   "displayOrder": null,
    "slug": "eevee-ex-svp174",
    "name": "Eevee ex (fruit tart)",
    "code": "SVP · 174 Promo (EN)",
    "group": "Food cards",
    "background": "#eadfce",
    "addedOn": "2027-01-01",
-   "alsoIn": [
-    "Eeveelutions"
-   ],
    "artwork": {
     "note": "English printing",
     "v3Assets": [
@@ -1629,12 +1626,15 @@
     "targetText": "Ideal ≤ $14 · Max $16 — $15.81 within max (condition unverified)",
     "idealCents": 1400,
     "maximumCents": 1600
-   }
+   },
+   "archivedOn": "2027-01-01",
+   "archiveReason": "Removed at user request Jan 1, 2027",
+   "archiveDataPath": "data/archive/eevee-ex-svp174.json"
   },
   {
    "id": "35",
    "status": "active",
-   "displayOrder": 32,
+   "displayOrder": 31,
    "slug": "lickitung-082",
    "name": "Lickitung",
    "code": "SV5M · 082/071 AR (JP)",
@@ -1679,7 +1679,7 @@
   {
    "id": "36",
    "status": "active",
-   "displayOrder": 33,
+   "displayOrder": 32,
    "slug": "miltank-199",
    "name": "Miltank",
    "code": "S12a · 199/172 AR (JP)",
@@ -1724,7 +1724,7 @@
   {
    "id": "37",
    "status": "active",
-   "displayOrder": 34,
+   "displayOrder": 33,
    "slug": "greedent-205",
    "name": "Arven's Greedent",
    "code": "SV10 · 205/182 IR (EN)",
@@ -1769,7 +1769,7 @@
   {
    "id": "38",
    "status": "active",
-   "displayOrder": 35,
+   "displayOrder": 34,
    "slug": "alcremie-tg08",
    "name": "Alcremie",
    "code": "TG08/TG30 (EN)",
@@ -1813,8 +1813,8 @@
   },
   {
    "id": "39",
-   "status": "active",
-   "displayOrder": 36,
+   "status": "archived",
+   "displayOrder": null,
    "slug": "pikachu-xy95",
    "name": "Pikachu (picnic)",
    "code": "XY95 Promo (EN)",
@@ -1854,12 +1854,15 @@
     "targetText": "Ideal ≤ $105 · Max $125 — $146.63 above max (LP/NM conflict)",
     "idealCents": 10500,
     "maximumCents": 12500
-   }
+   },
+   "archivedOn": "2027-01-01",
+   "archiveReason": "Removed at user request Jan 1, 2027",
+   "archiveDataPath": "data/archive/pikachu-xy95.json"
   },
   {
    "id": "40",
    "status": "active",
-   "displayOrder": 37,
+   "displayOrder": 35,
    "slug": "eevee-svp173",
    "name": "Eevee (sleeping)",
    "code": "SVP · 173 Promo (EN)",
@@ -1907,7 +1910,7 @@
   {
    "id": "41",
    "status": "active",
-   "displayOrder": 38,
+   "displayOrder": 36,
    "slug": "snorlax-sleeping-181",
    "name": "Snorlax (sleeping)",
    "code": "SV2a · 181/165 AR (JP)",
@@ -1952,7 +1955,7 @@
   {
    "id": "42",
    "status": "active",
-   "displayOrder": 39,
+   "displayOrder": 37,
    "slug": "pikachu-sleeping-073",
    "name": "Pikachu (sleeping)",
    "code": "S10a · 073/071 CHR (JP)",
@@ -1997,7 +2000,7 @@
   {
    "id": "43",
    "status": "active",
-   "displayOrder": 40,
+   "displayOrder": 38,
    "slug": "drowzee-086",
    "name": "Drowzee",
    "code": "SV1V · 086/078 AR (JP)",
@@ -2042,7 +2045,7 @@
   {
    "id": "44",
    "status": "active",
-   "displayOrder": 41,
+   "displayOrder": 39,
    "slug": "mew-183",
    "name": "Mew (sleeping)",
    "code": "S12a · 183/172 AR (JP)",
@@ -2087,7 +2090,7 @@
   {
    "id": "45",
    "status": "active",
-   "displayOrder": 42,
+   "displayOrder": 40,
    "slug": "musharna-122",
    "name": "Musharna",
    "code": "SV11B · 122/086 AR (JP)",
@@ -2132,7 +2135,7 @@
   {
    "id": "46",
    "status": "active",
-   "displayOrder": 43,
+   "displayOrder": 41,
    "slug": "komala-149",
    "name": "Komala",
    "code": "SWSH11 · 149/196 (EN)",
@@ -2177,7 +2180,7 @@
   {
    "id": "47",
    "status": "active",
-   "displayOrder": 44,
+   "displayOrder": 42,
    "slug": "abra-063",
    "name": "Abra",
    "code": "SV3PT5 · 063/165 (EN)",
@@ -2222,7 +2225,7 @@
   {
    "id": "48",
    "status": "active",
-   "displayOrder": 45,
+   "displayOrder": 43,
    "slug": "meowth-147",
    "name": "Meowth",
    "code": "SM10 · 147/214 (EN)",
@@ -2267,7 +2270,7 @@
   {
    "id": "49",
    "status": "active",
-   "displayOrder": 46,
+   "displayOrder": 44,
    "slug": "slowpoke-108",
    "name": "Slowpoke",
    "code": "AQ · 108/147 (EN)",

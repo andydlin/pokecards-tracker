@@ -1,0 +1,172 @@
+{
+ "schemaVersion": 1,
+ "archivedOn": "2027-01-01",
+ "archiveReason": "Removed at user request Jan 1, 2027",
+ "sourceCatalogVersion": 15,
+ "sourceAsOf": "2027-01-01",
+ "catalogEntry": {
+  "id": "39",
+  "status": "active",
+  "displayOrder": 36,
+  "slug": "pikachu-xy95",
+  "name": "Pikachu (picnic)",
+  "code": "XY95 Promo (EN)",
+  "group": "Food cards",
+  "background": "#f1e8c8",
+  "addedOn": "2027-01-01",
+  "artwork": {
+   "note": "English printing",
+   "v3Assets": [
+    "pikachu-xy95.jpg"
+   ],
+   "trackerFiles": [
+    "pikachu-xy95.jpg"
+   ]
+  },
+  "identity": {
+   "components": [
+    {
+     "card_id": "en:XY Promo:XY95:Black Star Promo",
+     "quantity": 1,
+     "name": "Pikachu (picnic)",
+     "language": "en",
+     "set_code": "XY Promo",
+     "card_number": "XY95",
+     "rarity": "Black Star Promo",
+     "identity_status": "source-mapped"
+    }
+   ]
+  },
+  "tracker": {
+   "name": "Pikachu — XY95 Promo (English, picnic)",
+   "short": "Pikachu picnic",
+   "call": "WAIT",
+   "trend": "Condition conflict — do not pay NM money",
+   "medianText": "$117 (30d NM, n=28, headline)",
+   "coverage": "TCGQuery NM median 30d; LP ~$85 median; UltraBall NM Dec month-end $128",
+   "targetText": "Ideal ≤ $105 · Max $125 — $146.63 above max (LP/NM conflict)",
+   "idealCents": 10500,
+   "maximumCents": 12500
+  }
+ },
+ "marketSeries": {
+  "asked": [
+   {
+    "observed_on": "2027-01-01",
+    "reported_ask_cents": 14663
+   }
+  ],
+  "months": [
+   {
+    "period": "2026-01",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-02",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-03",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-04",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-05",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-06",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-07",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-08",
+    "reported_median_cents": 11000
+   },
+   {
+    "period": "2026-09",
+    "reported_median_cents": 10900
+   },
+   {
+    "period": "2026-10",
+    "reported_median_cents": 18900
+   },
+   {
+    "period": "2026-11",
+    "reported_median_cents": 18100
+   },
+   {
+    "period": "2026-12",
+    "reported_median_cents": 12800
+   },
+   {
+    "period": "2027-01",
+    "reported_median_cents": null
+   }
+  ],
+  "currentAskCents": 14663,
+  "listingUrl": "https://www.ebay.com/itm/940194960806",
+  "listings": [],
+  "estimateMonthly": []
+ },
+ "legacyChartSeries": {
+  "labels": [
+   "Jan 2026",
+   "Feb 2026",
+   "Mar 2026",
+   "Apr 2026",
+   "May 2026",
+   "Jun 2026",
+   "Jul 2026",
+   "Aug 2026",
+   "Sep 2026",
+   "Oct 2026",
+   "Nov 2026",
+   "Dec 2026",
+   "Jan 2027"
+  ],
+  "medians": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   110.0,
+   109.0,
+   189.0,
+   181.0,
+   128.0,
+   null
+  ],
+  "estimates": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "current": 146.63,
+  "dailyLabels": [
+   "01-01"
+  ],
+  "daily": [
+   146.63
+  ]
+ }
+}
