@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
  "catalogVersion": 13,
- "asOf": "2026-12-31",
- "checkedLabel": "Thu Dec 31, 2026",
+ "asOf": "2027-01-01",
+ "checkedLabel": "Fri Jan 1, 2027",
  "series": [
   {
    "id": "13",
@@ -40,9 +40,9 @@
     "name": "Pikachu — 151C 171/151 AR",
     "short": "Pikachu 171",
     "call": "WAIT",
-    "trend": "Ask up, still far above target",
+    "trend": "Slightly cheaper, far above target",
     "medianText": "~$585",
-    "coverage": "Sep–Dec 2026 · 46 sales (eBay totals + PriceCharting headlines); Terapeak back to Apr 2025",
+    "coverage": "Sep–Dec 2026 · 46 sales (eBay totals + PriceCharting headlines)",
     "targetText": "≤ $200 — user waiting for ~$200",
     "idealCents": 20000,
     "maximumCents": 20000
@@ -85,8 +85,8 @@
     "short": "Charizard",
     "call": "FAIR",
     "trend": "Flat above max",
-    "medianText": "$83.07",
-    "coverage": "Jun–Oct 2026 · 26 sales",
+    "medianText": "$71.61 (Dec, total, n=8)",
+    "coverage": "Jun–Dec 2026 · Dec median total basis",
     "targetText": "Ideal ≤ $65 · Max $70 — $74.59 above max",
     "idealCents": 6500,
     "maximumCents": 7000
@@ -128,10 +128,10 @@
     "name": "Glaceon VMAX — CS4aC 168/132 HR",
     "short": "Glaceon VMAX",
     "call": "BUYABLE",
-    "trend": "Flat within max",
-    "medianText": "$138.88",
-    "coverage": "Jan–Oct 2026 · 23 sales",
-    "targetText": "Ideal ≤ $110 · Max $120 — $116.09 within max",
+    "trend": "Previous copy sold, still within max",
+    "medianText": "$119.61 (Dec, total, n=9)",
+    "coverage": "Jan–Dec 2026 · Dec median total basis",
+    "targetText": "Ideal ≤ $110 · Max $120 — $117.99 within max",
     "idealCents": 11000,
     "maximumCents": 12000
    }
@@ -216,7 +216,7 @@
     "name": "Vaporeon V — CS4aC 139/132 SR",
     "short": "Vaporeon V",
     "call": "BUYABLE",
-    "trend": "Dropped, flagged seller",
+    "trend": "Flat, flagged seller",
     "medianText": "$54.49",
     "coverage": "Jun–Oct 2026 · 18 sales",
     "targetText": "Ideal ≤ $45 · Max $50 — $43.86 at ideal (flagged seller)",
@@ -327,11 +327,11 @@
    "tracker": {
     "name": "CSHC VMAX 3-Card Set",
     "short": "CSHC Set",
-    "call": "BUYABLE",
-    "trend": "Flat at ideal, photo flag",
+    "call": "BUY NOW",
+    "trend": "New verified NM set at ideal",
     "medianText": "$69.90",
     "coverage": "2026 · Terapeak trio rows $54–$71",
-    "targetText": "Ideal ≤ $55 · Max $65 — $51.63 at ideal (photo-evidence)",
+    "targetText": "Ideal ≤ $55 · Max $65 — $51.80 at ideal",
     "idealCents": 5500,
     "maximumCents": 6500
    }
@@ -371,11 +371,11 @@
    "tracker": {
     "name": "Eevee ex — CSV9.5C 245 SAR (single)",
     "short": "Eevee ex",
-    "call": "BUY NOW",
-    "trend": "Still below ideal",
-    "medianText": "$18.50",
-    "coverage": "Oct–Nov 2026 · 30 sales",
-    "targetText": "Ideal ≤ $18 · Max $20 — $15.95 at ideal (condition unspecified)",
+    "call": "BUYABLE",
+    "trend": "Cheap copy gone, within max",
+    "medianText": "$20.99 (Dec, total, n=23)",
+    "coverage": "Oct–Dec 2026 · Dec median total basis",
+    "targetText": "Ideal ≤ $18 · Max $20 — $19.88 within max",
     "idealCents": 1800,
     "maximumCents": 2000
    }
@@ -428,7 +428,7 @@
     "name": "Eevee ex — 245 & 246 SAR 2-Card Set",
     "short": "Eevee Set",
     "call": "FAIR",
-    "trend": "Cheap set gone",
+    "trend": "Flat above max",
     "medianText": "$42.03",
     "coverage": "Jul–Oct 2026 · 15 raw set sales (Terapeak)",
     "targetText": "Ideal ≤ $27 · Max $32 — $35.99 above max",
@@ -471,11 +471,11 @@
    "tracker": {
     "name": "Sylveon ex — CSV9.5C 233/208 SAR",
     "short": "Sylveon ex",
-    "call": "BUY NOW",
-    "trend": "Still at ideal, flagged",
-    "medianText": "$46.26",
-    "coverage": "Oct–Nov 2026 · 59 sales; Jun launch avg ~$102 (Terapeak)",
-    "targetText": "Ideal ≤ $40 · Max $45 — $39.49 at ideal (flagged seller)",
+    "call": "BUYABLE",
+    "trend": "Previous copy sold, within max",
+    "medianText": "$45.41 (Dec, total, n=51)",
+    "coverage": "Oct–Dec 2026 · Dec median total basis",
+    "targetText": "Ideal ≤ $40 · Max $45 — $41.65 within max",
     "idealCents": 4000,
     "maximumCents": 4500
    }
@@ -517,11 +517,11 @@
    "tracker": {
     "name": "Sylveon ex — CSV9.5C 234/208 SAR (Chinese exclusive)",
     "short": "Sylveon ex 234",
-    "call": "WAIT",
-    "trend": "Falling from launch peak",
+    "call": "BUYABLE",
+    "trend": "True lowest verified, within max",
     "medianText": "$170.30",
     "coverage": "Dec 2026 raw median (PikaQian); Aug 2026 $398.28",
-    "targetText": "Ideal ≤ $150 · Max $170 — $215.99 above max",
+    "targetText": "Ideal ≤ $150 · Max $170 — $168.95 within max",
     "idealCents": 15000,
     "maximumCents": 17000
    }
@@ -563,11 +563,11 @@
    "tracker": {
     "name": "Gengar — CBB3C 0307/07 AR (Gem Pack Vol.3, Chinese exclusive)",
     "short": "Gengar Gem Pack",
-    "call": "WAIT",
-    "trend": "Leveling after big fall",
+    "call": "FAIR",
+    "trend": "Cheaper ask verified, offer within max",
     "medianText": "$86.26",
     "coverage": "Dec 2026 raw median (PikaQian, 86 sales); Aug 2026 $152.63",
-    "targetText": "Ideal ≤ $76 · Max $86 — $99.00 above max; offer $79.20 within max",
+    "targetText": "Ideal ≤ $76 · Max $86 — $89.99 above max; offer within max",
     "idealCents": 7600,
     "maximumCents": 8600
    }
@@ -617,7 +617,7 @@
     "name": "Charizard & Mewtwo VSTAR — 143/S-P & 144/S-P Set",
     "short": "Zard & Mewtwo",
     "call": "FAIR",
-    "trend": "Cheap set gone, at max edge",
+    "trend": "Flat at max edge",
     "medianText": "$165.00",
     "coverage": "May–Oct 2026 · 9 sales",
     "targetText": "Ideal ≤ $155 · Max $170 — $170.69 just above max (coupon $165.69)",
@@ -705,7 +705,7 @@
     "name": "Suicune V — CS5bC 156/128 SAR",
     "short": "Suicune V",
     "call": "FAIR",
-    "trend": "Slightly cheaper, above max",
+    "trend": "Flat above max",
     "medianText": "$34.39 (Sep–Dec, headline)",
     "coverage": "Jan–Dec 2026 · 23 sales (PikaQian headlines)",
     "targetText": "Ideal ≤ $30 · Max $34 — $37.62 above max",
@@ -749,7 +749,7 @@
     "name": "Raikou V — CS6aC 156/131 SAR",
     "short": "Raikou V",
     "call": "WAIT",
-    "trend": "Dropped, still above max",
+    "trend": "Flat above max",
     "medianText": "$19.50 (Sep–Dec, headline)",
     "coverage": "Jan–Dec 2026 · 22 sales (PikaQian headlines)",
     "targetText": "Ideal ≤ $18 · Max $21 — $25.98 above max",
@@ -836,11 +836,11 @@
    "tracker": {
     "name": "Charizard VSTAR SAR — SWSH262 Promo (English)",
     "short": "Charizard VSTAR",
-    "call": "BUYABLE",
-    "trend": "Verified total within max",
-    "medianText": "$64.88 (Dec, headline, n=40)",
-    "coverage": "Dec 2026 dated sales · 40 headline (NM+unspecified; LP/damaged excluded)",
-    "targetText": "Ideal ≤ $58 · Max $65 — $63.56 within max",
+    "call": "FAIR",
+    "trend": "Previous copy sold, just above max",
+    "medianText": "$64.88 (Dec, headline, n=41)",
+    "coverage": "Dec 2026–Jan 2027 dated sales · headline (NM+unspecified)",
+    "targetText": "Ideal ≤ $58 · Max $65 — $65.22 just above max",
     "idealCents": 5800,
     "maximumCents": 6500
    }
@@ -881,9 +881,9 @@
     "name": "Mewtwo VSTAR SAR — s12a 221/172 (Japanese)",
     "short": "Mewtwo VSTAR",
     "call": "BUY NOW",
-    "trend": "Dropped below ideal, flagged",
+    "trend": "Holding below ideal, flagged",
     "medianText": "$89.90 (Dec, headline, n=13)",
-    "coverage": "Jun + Dec 2026 aggregator sales",
+    "coverage": "Jun + Dec 2026 aggregator sales; Jan 2027 n=1",
     "targetText": "Ideal ≤ $85 · Max $95 — $80.34 at ideal (flagged)",
     "idealCents": 8500,
     "maximumCents": 9500
@@ -996,11 +996,11 @@
    "tracker": {
     "name": "Leafeon — BW87 English promo",
     "short": "Leafeon BW87",
-    "call": "PENDING",
-    "trend": "NM pending validation; MP binder found",
+    "call": "BUYABLE",
+    "trend": "First validated NM ask, within max",
     "medianText": "$79.97 (Dec, headline, n=14)",
-    "coverage": "Dec 2026 stated-NM sales · 14 (headline, shipping unknown); verified ask check pending",
-    "targetText": "Ideal ≤ $70 · Max $80",
+    "coverage": "Dec 2026 stated-NM sales · 14 (headline, shipping unknown)",
+    "targetText": "Ideal ≤ $70 · Max $80 — $75.05 within max",
     "idealCents": 7000,
     "maximumCents": 8000
    }
@@ -1043,9 +1043,9 @@
     "name": "Flareon — BW88 English promo",
     "short": "Flareon BW88",
     "call": "BUY NOW",
-    "trend": "First validated NM ask, below ideal",
+    "trend": "Holding below ideal",
     "medianText": "$72.03 (Dec, headline, n=10)",
-    "coverage": "Dec 2026 stated-NM sales · 10 (headline, shipping unknown); verified ask check pending",
+    "coverage": "Dec 2026 stated-NM sales · 10 (headline, shipping unknown)",
     "targetText": "Ideal ≤ $60 · Max $70 — $42.05 at ideal",
     "idealCents": 6000,
     "maximumCents": 7000
@@ -1088,11 +1088,11 @@
    "tracker": {
     "name": "Vaporeon — BW89 English promo",
     "short": "Vaporeon BW89",
-    "call": "BUYABLE",
-    "trend": "First validated NM ask, within max",
+    "call": "FAIR",
+    "trend": "Validated floor rose above max",
     "medianText": "$57.92 (Dec, headline, n=12)",
-    "coverage": "Dec 2026 stated-NM sales · 12 (headline, shipping unknown); verified ask check pending",
-    "targetText": "Ideal ≤ $50 · Max $60 — $57.56 within max",
+    "coverage": "Dec 2026 stated-NM sales · 12 (headline, shipping unknown)",
+    "targetText": "Ideal ≤ $50 · Max $60 — $61.05 just above max",
     "idealCents": 5000,
     "maximumCents": 6000
    }
@@ -1134,11 +1134,11 @@
    "tracker": {
     "name": "Glaceon — BW90 English promo",
     "short": "Glaceon BW90",
-    "call": "PENDING",
-    "trend": "NM pending; LP binder $30",
+    "call": "WAIT",
+    "trend": "First validated NM ask, well above max",
     "medianText": "$50.00 (Dec, headline, n=9)",
-    "coverage": "Dec 2026 stated-NM sales · 9 (headline, shipping unknown); verified ask check pending",
-    "targetText": "Ideal ≤ $45 · Max $50",
+    "coverage": "Dec 2026 stated-NM sales · 9 (headline, shipping unknown)",
+    "targetText": "Ideal ≤ $45 · Max $50 — $82.05 above max",
     "idealCents": 4500,
     "maximumCents": 5000
    }
@@ -1181,9 +1181,9 @@
     "name": "Jolteon — BW91 English promo",
     "short": "Jolteon BW91",
     "call": "BUY NOW",
-    "trend": "First validated NM ask, below ideal",
+    "trend": "Holding below ideal",
     "medianText": "$74.81 (Dec, headline, n=9)",
-    "coverage": "Dec 2026 stated-NM sales · 9 (headline, shipping unknown); verified ask check pending",
+    "coverage": "Dec 2026 stated-NM sales · 9 (headline, shipping unknown)",
     "targetText": "Ideal ≤ $65 · Max $75 — $57.05 at ideal",
     "idealCents": 6500,
     "maximumCents": 7500
@@ -1227,9 +1227,9 @@
     "name": "Espeon — BW92 English promo",
     "short": "Espeon BW92",
     "call": "FAIR",
-    "trend": "First validated NM ask, above max",
+    "trend": "Flat above max",
     "medianText": "$87.00 (Dec, headline, n=11)",
-    "coverage": "Dec 2026 stated-NM sales · 11 (headline, shipping unknown); verified ask check pending",
+    "coverage": "Dec 2026 stated-NM sales · 11 (headline, shipping unknown)",
     "targetText": "Ideal ≤ $75 · Max $85 — $92.05 above max",
     "idealCents": 7500,
     "maximumCents": 8500
@@ -1321,11 +1321,11 @@
    "tracker": {
     "name": "Eevee — BW94 English promo",
     "short": "Eevee BW94",
-    "call": "PENDING",
-    "trend": "No valid NM copy; binder options",
+    "call": "FAIR",
+    "trend": "First validated NM ask, above max",
     "medianText": "$100.00 (Dec, headline, n=17)",
-    "coverage": "Dec 2026 stated-NM sales · 17 (headline, shipping unknown); verified ask check pending",
-    "targetText": "Ideal ≤ $85 · Max $100",
+    "coverage": "Dec 2026 stated-NM sales · 17 (headline, shipping unknown)",
+    "targetText": "Ideal ≤ $85 · Max $100 — $115.64 above max; offer within max",
     "idealCents": 8500,
     "maximumCents": 10000
    }
@@ -1368,7 +1368,7 @@
     "name": "Sylveon — XY04 English promo",
     "short": "Sylveon XY04",
     "call": "WAIT",
-    "trend": "First validated NM ask, well above max",
+    "trend": "Flat well above max",
     "medianText": "Insufficient sold data",
     "coverage": "Dec 2026 · 2 stated-NM sales; still insufficient for a median",
     "targetText": "Ideal ≤ $45 · Max $55 — $74.20 above max",
