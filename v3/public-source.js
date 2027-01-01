@@ -152,6 +152,9 @@ function parseSharedCatalog(catalog,market,baseline){
     requireMuse(entry.status==='active'||entry.status==='archived','invalid series status');
     requireMuse(typeof entry.slug==='string'&&/^[a-z0-9][a-z0-9-]*$/.test(entry.slug)&&!slugs.has(entry.slug),'invalid or duplicate slug');
     requireMuse(typeof entry.name==='string'&&entry.name&&typeof entry.code==='string'&&entry.code&&typeof entry.group==='string'&&entry.group,'invalid series presentation');
+    // Additive (Jan 1, 2027): secondary collection membership. Absent in
+    // legacy/baseline/older catalogs = primary group only.
+    requireMuse(entry.alsoIn===undefined||(Array.isArray(entry.alsoIn)&&entry.alsoIn.length<=8&&entry.alsoIn.every(g=>typeof g==='string'&&g&&g!==entry.group)&&new Set(entry.alsoIn).size===entry.alsoIn.length),'invalid series alsoIn');
     requireMuse(typeof entry.background==='string'&&/^#[0-9a-fA-F]{6}$/.test(entry.background),'invalid series background');
     requireMuse(entry.artwork&&typeof entry.artwork.note==='string'&&Array.isArray(entry.artwork.v3Assets)&&entry.artwork.v3Assets.every(a=>typeof a==='string'&&/^[A-Za-z0-9._-]+$/.test(a)&&!a.includes('..')),'invalid series artwork');
     requireMuse(entry.identity&&Array.isArray(entry.identity.components)&&entry.identity.components.length>=1&&entry.identity.components.every(c=>c&&typeof c.language==='string'&&typeof c.set_code==='string'&&typeof c.card_number==='string'),'invalid series identity');
@@ -247,7 +250,7 @@ function parseSharedCatalog(catalog,market,baseline){
     verified_transactions:0
   };
   out.counts.monthly_gaps=out.counts.monthly_slots-out.counts.monthly_medians;
-  const views=active.map(e=>[e.id,e.slug,e.name,e.code,e.group,e.artwork.note,e.background,e.artwork.v3Assets,e.tracker?.call||null,e.tracker?.targetText||null,e.tracker?.idealCents??null,e.tracker?.maximumCents??null]);
+  const views=active.map(e=>[e.id,e.slug,e.name,e.code,e.group,e.artwork.note,e.background,e.artwork.v3Assets,e.tracker?.call||null,e.tracker?.targetText||null,e.tracker?.idealCents??null,e.tracker?.maximumCents??null,e.alsoIn||[]]);
   return {release:out,views};
 }
 async function fetchJson(path){

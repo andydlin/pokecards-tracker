@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 14,
+ "catalogVersion": 15,
  "asOf": "2027-01-01",
  "checkedLabel": "Fri Jan 1, 2027",
  "series": [
@@ -277,6 +277,9 @@
    "code": "003 + 006 + 009",
    "group": "Special releases",
    "background": "#dbe7e8",
+   "alsoIn": [
+    "Eeveelutions"
+   ],
    "artwork": {
     "note": "Historical reference images; exact printings unverified",
     "v3Assets": [
@@ -969,6 +972,9 @@
    "group": "Sylveon Collection (2013)",
    "background": "#dce8d3",
    "addedOn": "2026-12-30",
+   "alsoIn": [
+    "Eeveelutions"
+   ],
    "artwork": {
     "note": "English printing (official card scan)",
     "v3Assets": [
@@ -1015,6 +1021,9 @@
    "group": "Sylveon Collection (2013)",
    "background": "#f0dfd3",
    "addedOn": "2026-12-30",
+   "alsoIn": [
+    "Eeveelutions"
+   ],
    "artwork": {
     "note": "English printing (official card scan)",
     "v3Assets": [
@@ -1061,6 +1070,9 @@
    "group": "Sylveon Collection (2013)",
    "background": "#dae8ef",
    "addedOn": "2026-12-30",
+   "alsoIn": [
+    "Eeveelutions"
+   ],
    "artwork": {
     "note": "English printing (official card scan)",
     "v3Assets": [
@@ -1107,6 +1119,9 @@
    "group": "Sylveon Collection (2013)",
    "background": "#dcebec",
    "addedOn": "2026-12-30",
+   "alsoIn": [
+    "Eeveelutions"
+   ],
    "artwork": {
     "note": "English printing (official card scan)",
     "v3Assets": [
@@ -1153,6 +1168,9 @@
    "group": "Sylveon Collection (2013)",
    "background": "#f1e8cd",
    "addedOn": "2026-12-30",
+   "alsoIn": [
+    "Eeveelutions"
+   ],
    "artwork": {
     "note": "English printing (official card scan)",
     "v3Assets": [
@@ -1199,6 +1217,9 @@
    "group": "Sylveon Collection (2013)",
    "background": "#e6dfed",
    "addedOn": "2026-12-30",
+   "alsoIn": [
+    "Eeveelutions"
+   ],
    "artwork": {
     "note": "English printing (official card scan)",
     "v3Assets": [
@@ -1294,6 +1315,9 @@
    "group": "Sylveon Collection (2013)",
    "background": "#eddfd0",
    "addedOn": "2026-12-30",
+   "alsoIn": [
+    "Eeveelutions"
+   ],
    "artwork": {
     "note": "English printing (official card scan)",
     "v3Assets": [
@@ -1340,6 +1364,9 @@
    "group": "Sylveon Collection (2013)",
    "background": "#f0e1e7",
    "addedOn": "2026-12-30",
+   "alsoIn": [
+    "Eeveelutions"
+   ],
    "artwork": {
     "note": "English printing (official card scan)",
     "v3Assets": [
@@ -1566,6 +1593,9 @@
    "group": "Food cards",
    "background": "#eadfce",
    "addedOn": "2027-01-01",
+   "alsoIn": [
+    "Eeveelutions"
+   ],
    "artwork": {
     "note": "English printing",
     "v3Assets": [
@@ -1836,6 +1866,9 @@
    "group": "Sleeping cards",
    "background": "#eaddcc",
    "addedOn": "2027-01-01",
+   "alsoIn": [
+    "Eeveelutions"
+   ],
    "artwork": {
     "note": "English printing (plain ETB promo, not Pokémon Center stamp)",
     "v3Assets": [
