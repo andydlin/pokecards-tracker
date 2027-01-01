@@ -1,0 +1,172 @@
+{
+ "schemaVersion": 1,
+ "archivedOn": "2027-01-01",
+ "archiveReason": "Already owned by user Jan 1, 2027",
+ "sourceCatalogVersion": 16,
+ "sourceAsOf": "2027-01-01",
+ "catalogEntry": {
+  "id": "47",
+  "status": "active",
+  "displayOrder": 42,
+  "slug": "abra-063",
+  "name": "Abra",
+  "code": "SV3PT5 · 063/165 (EN)",
+  "group": "Sleeping cards",
+  "background": "#eee3c8",
+  "addedOn": "2027-01-01",
+  "artwork": {
+   "note": "English printing (normal)",
+   "v3Assets": [
+    "abra-063.jpg"
+   ],
+   "trackerFiles": [
+    "abra-063.jpg"
+   ]
+  },
+  "identity": {
+   "components": [
+    {
+     "card_id": "en:SV3PT5:063/165:Common",
+     "quantity": 1,
+     "name": "Abra",
+     "language": "en",
+     "set_code": "SV3PT5",
+     "card_number": "063/165",
+     "rarity": "Common",
+     "identity_status": "source-mapped"
+    }
+   ]
+  },
+  "tracker": {
+   "name": "Abra — 063/165 (English, normal)",
+   "short": "Abra",
+   "call": "BUYABLE",
+   "trend": "Within max; bundle bulk",
+   "medianText": "$0.20 (NM, n=30, headline)",
+   "coverage": "CardBase raw NM median; TCGplayer market ~$0.15-0.20",
+   "targetText": "Ideal ≤ $1.25 · Max $1.75 — $1.59 within max (standalone)",
+   "idealCents": 125,
+   "maximumCents": 175
+  }
+ },
+ "marketSeries": {
+  "asked": [
+   {
+    "observed_on": "2027-01-01",
+    "reported_ask_cents": 159
+   }
+  ],
+  "months": [
+   {
+    "period": "2026-01",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-02",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-03",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-04",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-05",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-06",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-07",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-08",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-09",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-10",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-11",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-12",
+    "reported_median_cents": 20
+   },
+   {
+    "period": "2027-01",
+    "reported_median_cents": null
+   }
+  ],
+  "currentAskCents": 159,
+  "listingUrl": "https://www.tcgplayer.com/sellers/MKTreasures/fc3c924a/product/516268",
+  "listings": [],
+  "estimateMonthly": []
+ },
+ "legacyChartSeries": {
+  "labels": [
+   "Jan 2026",
+   "Feb 2026",
+   "Mar 2026",
+   "Apr 2026",
+   "May 2026",
+   "Jun 2026",
+   "Jul 2026",
+   "Aug 2026",
+   "Sep 2026",
+   "Oct 2026",
+   "Nov 2026",
+   "Dec 2026",
+   "Jan 2027"
+  ],
+  "medians": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.2,
+   null
+  ],
+  "estimates": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "current": 1.59,
+  "dailyLabels": [
+   "01-01"
+  ],
+  "daily": [
+   1.59
+  ]
+ }
+}

@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 16,
+ "catalogVersion": 17,
  "asOf": "2027-01-01",
  "checkedLabel": "Fri Jan 1, 2027",
- "basketCents": 321528,
+ "basketCents": 318272,
  "series": {
   "13": {
    "asked": [
@@ -5698,94 +5698,6 @@
    ],
    "estimateMonthly": []
   },
-  "42": {
-   "asked": [
-    {
-     "observed_on": "2027-01-01",
-     "reported_ask_cents": 3097
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 4500
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 5350
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 3662
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 3455
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 3026
-    },
-    {
-     "period": "2027-01",
-     "reported_median_cents": null
-    }
-   ],
-   "currentAskCents": 3097,
-   "listingUrl": "https://www.cardbento.com/cards/1326392",
-   "listings": [
-    {
-     "seller": "TCGplayer marketplace via CardBento (seller not exposed)",
-     "totalCents": 3097,
-     "itemCents": 2899,
-     "shippingCents": 198,
-     "condition": "Near Mint",
-     "url": "https://www.cardbento.com/cards/1326392",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Aggregator delivered low (31 listings); item = TCGplayer NM low, split inferred — verify seller live",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    }
-   ],
-   "estimateMonthly": []
-  },
   "43": {
    "asked": [
     {
@@ -5870,110 +5782,6 @@
      "offerTotalCents": null,
      "offerWithinMaximum": null,
      "offerWithinIdeal": null
-    }
-   ],
-   "estimateMonthly": []
-  },
-  "44": {
-   "asked": [],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 5000
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 4520
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 3824
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 4118
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 3613
-    },
-    {
-     "period": "2027-01",
-     "reported_median_cents": null
-    }
-   ],
-   "currentAskCents": null,
-   "listingUrl": null,
-   "listings": [
-    {
-     "seller": "TCGplayer marketplace via TheLabTCG (seller not exposed)",
-     "totalCents": 3700,
-     "itemCents": 3700,
-     "shippingCents": null,
-     "condition": "Near Mint assumed — low copy condition not explicit",
-     "url": "https://thelabtcg.com/card/571721:Holofoil",
-     "checkedOn": "2027-01-01",
-     "status": "headline-only",
-     "note": "Lowest listing headline Jan 1; shipping not verified, not a delivered total",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "eBay seller (name not exposed in extract)",
-     "totalCents": 4998,
-     "itemCents": 4998,
-     "shippingCents": 0,
-     "condition": "Near Mint",
-     "url": "https://www.ebay.com/itm/236567815352",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Verified eBay NM, free shipping, Or Best Offer; many TCGplayer listings sit between",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 3998,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 3998,
-     "offerWithinMaximum": false,
-     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": []
@@ -6163,115 +5971,6 @@
      "note": "TCGplayer Normal $0.15+$1.49",
      "bestOffer": false,
      "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    }
-   ],
-   "estimateMonthly": []
-  },
-  "47": {
-   "asked": [
-    {
-     "observed_on": "2027-01-01",
-     "reported_ask_cents": 159
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 20
-    },
-    {
-     "period": "2027-01",
-     "reported_median_cents": null
-    }
-   ],
-   "currentAskCents": 159,
-   "listingUrl": "https://www.tcgplayer.com/sellers/MKTreasures/fc3c924a/product/516268",
-   "listings": [
-    {
-     "seller": "MKTreasures (TCGplayer)",
-     "totalCents": 159,
-     "itemCents": 10,
-     "shippingCents": 149,
-     "condition": "Near Mint, Normal",
-     "url": "https://www.tcgplayer.com/sellers/MKTreasures/fc3c924a/product/516268",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Standalone delivered; bundle marginal ~$0.10-0.25",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": "97.2% positive, 537 sales (TCGplayer)",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "Chucks CardboardShop (TCGplayer)",
-     "totalCents": 159,
-     "itemCents": 10,
-     "shippingCents": 149,
-     "condition": "Near Mint, Normal",
-     "url": "https://www.tcgplayer.com/sellers/Chucks-CardboardShop/900f1489/product/516268/abra",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Tie total $0.10+$1.49",
-     "bestOffer": false,
-     "conditionTier": "NM",
      "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
@@ -6857,12 +6556,12 @@
   }
  ],
  "counts": {
-  "series": 45,
-  "ask_observations": 310,
-  "monthly_slots": 585,
-  "monthly_medians": 170,
+  "series": 42,
+  "ask_observations": 308,
+  "monthly_slots": 546,
+  "monthly_medians": 159,
   "anniversary_pairs": 6,
   "seller_groupings": 4,
-  "monthly_gaps": 415
+  "monthly_gaps": 387
  }
 }

@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 16,
+ "catalogVersion": 17,
  "asOf": "2027-01-01",
  "checkedLabel": "Fri Jan 1, 2027",
  "series": [
@@ -1954,8 +1954,8 @@
   },
   {
    "id": "42",
-   "status": "active",
-   "displayOrder": 37,
+   "status": "archived",
+   "displayOrder": null,
    "slug": "pikachu-sleeping-073",
    "name": "Pikachu (sleeping)",
    "code": "S10a · 073/071 CHR (JP)",
@@ -1995,12 +1995,15 @@
     "targetText": "Ideal ≤ $28 · Max $31 — $30.97 within max (aggregator)",
     "idealCents": 2800,
     "maximumCents": 3100
-   }
+   },
+   "archivedOn": "2027-01-01",
+   "archiveReason": "Already owned by user Jan 1, 2027",
+   "archiveDataPath": "data/archive/pikachu-sleeping-073.json"
   },
   {
    "id": "43",
    "status": "active",
-   "displayOrder": 38,
+   "displayOrder": 37,
    "slug": "drowzee-086",
    "name": "Drowzee",
    "code": "SV1V · 086/078 AR (JP)",
@@ -2044,8 +2047,8 @@
   },
   {
    "id": "44",
-   "status": "active",
-   "displayOrder": 39,
+   "status": "archived",
+   "displayOrder": null,
    "slug": "mew-183",
    "name": "Mew (sleeping)",
    "code": "S12a · 183/172 AR (JP)",
@@ -2085,12 +2088,15 @@
     "targetText": "Ideal ≤ $32 · Max $36 — $37 headline, shipping unverified",
     "idealCents": 3200,
     "maximumCents": 3600
-   }
+   },
+   "archivedOn": "2027-01-01",
+   "archiveReason": "Already owned by user Jan 1, 2027",
+   "archiveDataPath": "data/archive/mew-183.json"
   },
   {
    "id": "45",
    "status": "active",
-   "displayOrder": 40,
+   "displayOrder": 38,
    "slug": "musharna-122",
    "name": "Musharna",
    "code": "SV11B · 122/086 AR (JP)",
@@ -2135,7 +2141,7 @@
   {
    "id": "46",
    "status": "active",
-   "displayOrder": 41,
+   "displayOrder": 39,
    "slug": "komala-149",
    "name": "Komala",
    "code": "SWSH11 · 149/196 (EN)",
@@ -2179,8 +2185,8 @@
   },
   {
    "id": "47",
-   "status": "active",
-   "displayOrder": 42,
+   "status": "archived",
+   "displayOrder": null,
    "slug": "abra-063",
    "name": "Abra",
    "code": "SV3PT5 · 063/165 (EN)",
@@ -2220,12 +2226,15 @@
     "targetText": "Ideal ≤ $1.25 · Max $1.75 — $1.59 within max (standalone)",
     "idealCents": 125,
     "maximumCents": 175
-   }
+   },
+   "archivedOn": "2027-01-01",
+   "archiveReason": "Already owned by user Jan 1, 2027",
+   "archiveDataPath": "data/archive/abra-063.json"
   },
   {
    "id": "48",
    "status": "active",
-   "displayOrder": 43,
+   "displayOrder": 40,
    "slug": "meowth-147",
    "name": "Meowth",
    "code": "SM10 · 147/214 (EN)",
@@ -2270,7 +2279,7 @@
   {
    "id": "49",
    "status": "active",
-   "displayOrder": 44,
+   "displayOrder": 41,
    "slug": "slowpoke-108",
    "name": "Slowpoke",
    "code": "AQ · 108/147 (EN)",

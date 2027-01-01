@@ -1,0 +1,163 @@
+{
+ "schemaVersion": 1,
+ "archivedOn": "2027-01-01",
+ "archiveReason": "Already owned by user Jan 1, 2027",
+ "sourceCatalogVersion": 16,
+ "sourceAsOf": "2027-01-01",
+ "catalogEntry": {
+  "id": "44",
+  "status": "active",
+  "displayOrder": 39,
+  "slug": "mew-183",
+  "name": "Mew (sleeping)",
+  "code": "S12a · 183/172 AR (JP)",
+  "group": "Sleeping cards",
+  "background": "#f0e2e4",
+  "addedOn": "2027-01-01",
+  "artwork": {
+   "note": "English GG10 printing (same artwork)",
+   "v3Assets": [
+    "mew-183.jpg"
+   ],
+   "trackerFiles": [
+    "mew-183.jpg"
+   ]
+  },
+  "identity": {
+   "components": [
+    {
+     "card_id": "ja:S12a:183/172:Art Rare",
+     "quantity": 1,
+     "name": "Mew (sleeping)",
+     "language": "ja",
+     "set_code": "S12a",
+     "card_number": "183/172",
+     "rarity": "Art Rare",
+     "identity_status": "source-mapped"
+    }
+   ]
+  },
+  "tracker": {
+   "name": "Mew — S12a 183/172 AR (Japanese, sleeping)",
+   "short": "Mew sleeping",
+   "call": "FAIR",
+   "trend": "Headline only — shipping unverified, falling",
+   "medianText": "$35.25 (30d, n=29, headline)",
+   "coverage": "eBay US raw 30d median; 90d median $41.74 n=212; TCGplayer NM market $37.28",
+   "targetText": "Ideal ≤ $32 · Max $36 — $37 headline, shipping unverified",
+   "idealCents": 3200,
+   "maximumCents": 3600
+  }
+ },
+ "marketSeries": {
+  "asked": [],
+  "months": [
+   {
+    "period": "2026-01",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-02",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-03",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-04",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-05",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-06",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-07",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-08",
+    "reported_median_cents": 5000
+   },
+   {
+    "period": "2026-09",
+    "reported_median_cents": 4520
+   },
+   {
+    "period": "2026-10",
+    "reported_median_cents": 3824
+   },
+   {
+    "period": "2026-11",
+    "reported_median_cents": 4118
+   },
+   {
+    "period": "2026-12",
+    "reported_median_cents": 3613
+   },
+   {
+    "period": "2027-01",
+    "reported_median_cents": null
+   }
+  ],
+  "currentAskCents": null,
+  "listingUrl": null,
+  "listings": [],
+  "estimateMonthly": []
+ },
+ "legacyChartSeries": {
+  "labels": [
+   "Jan 2026",
+   "Feb 2026",
+   "Mar 2026",
+   "Apr 2026",
+   "May 2026",
+   "Jun 2026",
+   "Jul 2026",
+   "Aug 2026",
+   "Sep 2026",
+   "Oct 2026",
+   "Nov 2026",
+   "Dec 2026",
+   "Jan 2027"
+  ],
+  "medians": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   50.0,
+   45.2,
+   38.24,
+   41.18,
+   36.13,
+   null
+  ],
+  "estimates": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "current": null,
+  "dailyLabels": [],
+  "daily": []
+ }
+}
