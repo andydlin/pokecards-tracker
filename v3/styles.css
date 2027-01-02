@@ -177,3 +177,24 @@
  .call-pill.call-pending{background:#3a4038;color:#c6d2c4}
  .row-median{display:block;margin-top:13px;font-size:.98rem;line-height:1.45;color:#c6d2c4}
 }
+
+/* v21 Jan 1, 2027: category + sort first, call pills/chips below (counts
+   scoped to selected category); card detail modal stacked with big image
+   on its own row (user requests). */
+.toolbar{flex-direction:column;align-items:stretch;gap:12px}
+.toolbar-selects{margin-left:0;display:flex;gap:8px;flex-wrap:wrap}
+.toolbar-selects select{flex:0 1 auto}
+.call-filter-row{display:flex}
+@media(max-width:720px){
+ .toolbar-selects{width:100%}
+ .toolbar-selects select{flex:1;min-width:0;padding:13px 25px 13px 13px;border-radius:14px;font-size:.98rem;font-weight:600}
+}
+.detail-top{grid-template-columns:minmax(0,1fr);gap:18px;justify-items:stretch}
+.detail-top .art-area{min-height:0;padding:26px 16px;border-radius:14px}
+.detail-top .art-area img{height:min(52dvh,440px);max-width:88%}
+.detail-top .art-caption{text-align:center}
+@media(max-width:600px){
+ .detail-top{grid-template-columns:minmax(0,1fr);gap:14px}
+ .detail-top .art-area{aspect-ratio:auto;padding:20px 12px}
+ .detail-top .art-area img{width:min(80%,320px);height:auto;max-width:80%}
+}
