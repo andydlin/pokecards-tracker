@@ -121,3 +121,59 @@
  .back-to-top{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));width:46px;height:46px}
 }
 @media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}
+
+/* v19 Jan 1, 2027: mobile Watchlist modelled on the original tracker
+   screenshot (user request): dark green, large rounded call filter pills
+   (All / BUY NOW / FAIR / BUYABLE / WAIT / PENDING), one list-row card per
+   line with thumbnail, big price, since-first-check change, in-card call
+   pill (the pills inside each card are the point), median + target line.
+   Desktop layout unchanged; rows/pills exist in DOM but hidden >720px. */
+.tile-desktop{display:contents}
+.tile-desktop .tile-content,.tile-desktop .card-name,.tile-desktop .card-meta{display:block}
+.row-mobile,.call-pills{display:none}
+@media(max-width:720px){
+ body[data-page="watchlist"]{background:#1d2820;color:#eef2ec}
+ body[data-page="watchlist"] .topbar{background:#1d2820;border-bottom-color:#33413a;color:#eef2ec}
+ body[data-page="watchlist"] .mobile-brand{color:#eef2ec}
+ body[data-page="watchlist"] .icon-button,body[data-page="watchlist"] .search-button{background:#26332a;border-color:#3a4a3f;color:#dfe7dc}
+ body[data-page="watchlist"] .top-menu{background:#26332a;border-color:#3a4a3f}
+ body[data-page="watchlist"] .top-menu a{color:#eef2ec}
+ body[data-page="watchlist"] .top-menu a.active{background:#3d5540;color:#eef2ec}
+ body[data-page="watchlist"] .source-banner{color:#aebbae}
+ body[data-page="watchlist"] .page-title h1{color:#f4f7f2}
+ body[data-page="watchlist"] .page-title p{color:#aebbae}
+ body[data-page="watchlist"] .tag{background:#26332a;border-color:#3a4a3f;color:#c6d2c4}
+ body[data-page="watchlist"] .footer{border-top-color:#33413a;color:#8fa08e}
+ body[data-page="watchlist"] .notice{color:#aebbae;border-left-color:#4c6350}
+ body[data-page="watchlist"] .toolbar select{background:#26332a;border-color:#3a4a3f;color:#eef2ec}
+ .filters{display:none}
+ .call-pills{display:flex;flex-wrap:wrap;gap:10px;width:100%}
+ .call-filter-pill{padding:16px 22px;border-radius:16px;border:1px solid #3a4a3f;background:#232f27;color:#aebbae;font-weight:700;font-size:1rem;letter-spacing:.02em;min-height:56px}
+ .call-filter-pill.active{background:#eef2e9;border-color:#eef2e9;color:#1d2820}
+ .watch-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+ .card-tile{background:#232f27;border:1px solid #33413a;border-radius:20px;box-shadow:none;color:#eef2ec}
+ .card-tile:hover{transform:none;box-shadow:none}
+ .tile-desktop{display:none}
+ .row-mobile{display:flex;gap:14px;padding:18px 16px;text-align:left;width:100%}
+ .row-thumb{flex:none;width:64px}
+ .row-thumb img{display:block;width:64px;height:auto;aspect-ratio:240/335;object-fit:cover;border-radius:6px}
+ .row-thumb-empty{display:grid;place-items:center;width:64px;aspect-ratio:240/335;border-radius:6px;background:#2c3a30;color:#aebbae;font-size:.6rem;text-align:center;padding:4px}
+ .row-main{flex:1;min-width:0;display:block}
+ .row-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+ .row-name{font-size:1.28rem;font-weight:750;letter-spacing:-.02em;color:#f4f7f2;min-width:0}
+ .row-price{font-size:1.72rem;font-weight:800;letter-spacing:-.03em;color:#f7faf5;font-variant-numeric:tabular-nums;white-space:nowrap}
+ .row-meta{display:block;margin-top:3px;font-size:.92rem;color:#aebbae}
+ .row-mid{display:flex;align-items:center;gap:10px;margin-top:14px}
+ .row-change{font-size:.98rem;font-variant-numeric:tabular-nums}
+ .row-change.up{color:#e08a7a}
+ .row-change.down{color:#93c9a3}
+ .row-change.flat{color:#aebbae}
+ .row-chevron{margin-left:auto;color:#8fa08e;font-size:.8rem}
+ .call-pill{margin-left:auto;display:inline-flex;align-items:center;padding:7px 16px;border-radius:10px;font-size:.92rem;font-weight:750;letter-spacing:.04em;white-space:nowrap}
+ .row-mid .call-pill+.row-chevron{margin-left:0}
+ .call-pill.call-wait{background:#4a3f24;color:#e8c476}
+ .call-pill.call-fair,.call-pill.call-buyable{background:#33424e;color:#a9c8dd}
+ .call-pill.call-buy-now{background:#2e4d33;color:#a5ddae}
+ .call-pill.call-pending{background:#3a4038;color:#c6d2c4}
+ .row-median{display:block;margin-top:13px;font-size:.98rem;line-height:1.45;color:#c6d2c4}
+}
