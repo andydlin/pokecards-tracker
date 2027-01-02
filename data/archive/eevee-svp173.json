@@ -1,0 +1,172 @@
+{
+ "schemaVersion": 1,
+ "archivedOn": "2027-01-01",
+ "archiveReason": "Already owned by user Jan 1, 2027",
+ "sourceCatalogVersion": 19,
+ "sourceAsOf": "2027-01-01",
+ "catalogEntry": {
+  "id": "40",
+  "status": "active",
+  "displayOrder": 35,
+  "slug": "eevee-svp173",
+  "name": "Eevee (sleeping)",
+  "code": "SVP · 173 Promo (EN)",
+  "group": "Sleeping cards",
+  "background": "#eaddcc",
+  "addedOn": "2027-01-01",
+  "artwork": {
+   "note": "English printing (plain ETB promo, not Pokémon Center stamp)",
+   "v3Assets": [
+    "eevee-svp173.jpg"
+   ],
+   "trackerFiles": [
+    "eevee-svp173.jpg"
+   ]
+  },
+  "identity": {
+   "components": [
+    {
+     "card_id": "en:SVP:173:Black Star Promo",
+     "quantity": 1,
+     "name": "Eevee (sleeping)",
+     "language": "en",
+     "set_code": "SVP",
+     "card_number": "173",
+     "rarity": "Black Star Promo",
+     "identity_status": "source-mapped"
+    }
+   ]
+  },
+  "tracker": {
+   "name": "Eevee — SVP 173 Promo (English, sleeping)",
+   "short": "Eevee sleeping",
+   "call": "BUYABLE",
+   "trend": "Within max, near median",
+   "medianText": "$9.00 (30d, n=391, headline)",
+   "coverage": "eBay US raw 30d median (PokeDealFinder); TCGplayer NM market $8.01",
+   "targetText": "Ideal ≤ $8 · Max $9.50 — $8.99 within max",
+   "idealCents": 800,
+   "maximumCents": 950
+  }
+ },
+ "marketSeries": {
+  "asked": [
+   {
+    "observed_on": "2027-01-01",
+    "reported_ask_cents": 899
+   }
+  ],
+  "months": [
+   {
+    "period": "2026-01",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-02",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-03",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-04",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-05",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-06",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-07",
+    "reported_median_cents": null
+   },
+   {
+    "period": "2026-08",
+    "reported_median_cents": 1319
+   },
+   {
+    "period": "2026-09",
+    "reported_median_cents": 1377
+   },
+   {
+    "period": "2026-10",
+    "reported_median_cents": 900
+   },
+   {
+    "period": "2026-11",
+    "reported_median_cents": 940
+   },
+   {
+    "period": "2026-12",
+    "reported_median_cents": 994
+   },
+   {
+    "period": "2027-01",
+    "reported_median_cents": null
+   }
+  ],
+  "currentAskCents": 899,
+  "listingUrl": "https://www.tcgplayer.com/sellers/BestPlace2Buy/880d142b/product/610758",
+  "listings": [],
+  "estimateMonthly": []
+ },
+ "legacyChartSeries": {
+  "labels": [
+   "Jan 2026",
+   "Feb 2026",
+   "Mar 2026",
+   "Apr 2026",
+   "May 2026",
+   "Jun 2026",
+   "Jul 2026",
+   "Aug 2026",
+   "Sep 2026",
+   "Oct 2026",
+   "Nov 2026",
+   "Dec 2026",
+   "Jan 2027"
+  ],
+  "medians": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   13.19,
+   13.77,
+   9.0,
+   9.4,
+   9.94,
+   null
+  ],
+  "estimates": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "current": 8.99,
+  "dailyLabels": [
+   "01-01"
+  ],
+  "daily": [
+   8.99
+  ]
+ }
+}

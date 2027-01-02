@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 19,
+ "catalogVersion": 20,
  "asOf": "2027-01-01",
  "checkedLabel": "Fri Jan 1, 2027",
- "basketCents": 325542,
+ "basketCents": 324643,
  "series": {
   "13": {
    "asked": [
@@ -5501,115 +5501,6 @@
    ],
    "estimateMonthly": []
   },
-  "40": {
-   "asked": [
-    {
-     "observed_on": "2027-01-01",
-     "reported_ask_cents": 899
-    }
-   ],
-   "months": [
-    {
-     "period": "2026-01",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-02",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-03",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-04",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-05",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-06",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-07",
-     "reported_median_cents": null
-    },
-    {
-     "period": "2026-08",
-     "reported_median_cents": 1319
-    },
-    {
-     "period": "2026-09",
-     "reported_median_cents": 1377
-    },
-    {
-     "period": "2026-10",
-     "reported_median_cents": 900
-    },
-    {
-     "period": "2026-11",
-     "reported_median_cents": 940
-    },
-    {
-     "period": "2026-12",
-     "reported_median_cents": 994
-    },
-    {
-     "period": "2027-01",
-     "reported_median_cents": null
-    }
-   ],
-   "currentAskCents": 899,
-   "listingUrl": "https://www.tcgplayer.com/sellers/BestPlace2Buy/880d142b/product/610758",
-   "listings": [
-    {
-     "seller": "BestPlace2Buy (TCGplayer)",
-     "totalCents": 899,
-     "itemCents": 800,
-     "shippingCents": 99,
-     "condition": "Near Mint Holofoil",
-     "url": "https://www.tcgplayer.com/sellers/BestPlace2Buy/880d142b/product/610758",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Plain ETB promo, not Pokémon Center stamp",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": "100% positive, 108 sales (TCGplayer)",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "OhSock TCG (TCGplayer)",
-     "totalCents": 952,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "Near Mint",
-     "url": "https://www.tcgplayer.com/sellers/OhSock-TCG/6a9e4a8b/product/610758/eevee---173",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Shipping incl/free over $5 per Dec 29 crawl",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    }
-   ],
-   "estimateMonthly": []
-  },
   "41": {
    "asked": [
     {
@@ -8696,12 +8587,12 @@
   }
  ],
  "counts": {
-  "series": 62,
-  "ask_observations": 320,
-  "monthly_slots": 806,
-  "monthly_medians": 237,
+  "series": 61,
+  "ask_observations": 319,
+  "monthly_slots": 793,
+  "monthly_medians": 232,
   "anniversary_pairs": 6,
   "seller_groupings": 4,
-  "monthly_gaps": 569
+  "monthly_gaps": 561
  }
 }

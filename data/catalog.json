@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "catalogVersion": 19,
+ "catalogVersion": 20,
  "asOf": "2027-01-01",
  "checkedLabel": "Fri Jan 1, 2027",
  "series": [
@@ -1861,17 +1861,14 @@
   },
   {
    "id": "40",
-   "status": "active",
-   "displayOrder": 35,
+   "status": "archived",
+   "displayOrder": null,
    "slug": "eevee-svp173",
    "name": "Eevee (sleeping)",
    "code": "SVP · 173 Promo (EN)",
    "group": "Sleeping cards",
    "background": "#eaddcc",
    "addedOn": "2027-01-01",
-   "alsoIn": [
-    "Eeveelutions"
-   ],
    "artwork": {
     "note": "English printing (plain ETB promo, not Pokémon Center stamp)",
     "v3Assets": [
@@ -1905,12 +1902,15 @@
     "targetText": "Ideal ≤ $8 · Max $9.50 — $8.99 within max",
     "idealCents": 800,
     "maximumCents": 950
-   }
+   },
+   "archivedOn": "2027-01-01",
+   "archiveReason": "Already owned by user Jan 1, 2027",
+   "archiveDataPath": "data/archive/eevee-svp173.json"
   },
   {
    "id": "41",
    "status": "active",
-   "displayOrder": 36,
+   "displayOrder": 35,
    "slug": "snorlax-sleeping-181",
    "name": "Snorlax (sleeping)",
    "code": "SV2a · 181/165 AR (JP)",
@@ -2003,7 +2003,7 @@
   {
    "id": "43",
    "status": "active",
-   "displayOrder": 37,
+   "displayOrder": 36,
    "slug": "drowzee-086",
    "name": "Drowzee",
    "code": "SV1V · 086/078 AR (JP)",
@@ -2096,7 +2096,7 @@
   {
    "id": "45",
    "status": "active",
-   "displayOrder": 38,
+   "displayOrder": 37,
    "slug": "musharna-122",
    "name": "Musharna",
    "code": "SV11B · 122/086 AR (JP)",
@@ -2141,7 +2141,7 @@
   {
    "id": "46",
    "status": "active",
-   "displayOrder": 39,
+   "displayOrder": 38,
    "slug": "komala-149",
    "name": "Komala",
    "code": "SWSH11 · 149/196 (EN)",
@@ -2234,7 +2234,7 @@
   {
    "id": "48",
    "status": "active",
-   "displayOrder": 40,
+   "displayOrder": 39,
    "slug": "meowth-147",
    "name": "Meowth",
    "code": "SM10 · 147/214 (EN)",
@@ -2279,7 +2279,7 @@
   {
    "id": "49",
    "status": "active",
-   "displayOrder": 41,
+   "displayOrder": 40,
    "slug": "slowpoke-108",
    "name": "Slowpoke",
    "code": "AQ · 108/147 (EN)",
@@ -2324,7 +2324,7 @@
   {
    "id": "50",
    "status": "active",
-   "displayOrder": 42,
+   "displayOrder": 41,
    "slug": "lechonk-jp-sv3-120",
    "name": "Lechonk",
    "code": "SV3 · 120/108 (JP)",
@@ -2369,7 +2369,7 @@
   {
    "id": "51",
    "status": "active",
-   "displayOrder": 43,
+   "displayOrder": 42,
    "slug": "applin-jp-sv5a-077",
    "name": "Applin",
    "code": "SV5a · 077/066 (JP)",
@@ -2414,7 +2414,7 @@
   {
    "id": "52",
    "status": "active",
-   "displayOrder": 44,
+   "displayOrder": 43,
    "slug": "milcery-jp-sv7-110",
    "name": "Milcery",
    "code": "SV7 · 110/102 (JP)",
@@ -2459,7 +2459,7 @@
   {
    "id": "53",
    "status": "active",
-   "displayOrder": 45,
+   "displayOrder": 44,
    "slug": "cook-tg25-lost-origin",
    "name": "Cook",
    "code": "SWSH11 · TG25/TG30 (EN)",
@@ -2504,7 +2504,7 @@
   {
    "id": "54",
    "status": "active",
-   "displayOrder": 46,
+   "displayOrder": 45,
    "slug": "sinistcha-ex-jp-sv5a-089",
    "name": "Sinistcha ex",
    "code": "SV5a · 089/066 (JP)",
@@ -2549,7 +2549,7 @@
   {
    "id": "55",
    "status": "active",
-   "displayOrder": 47,
+   "displayOrder": 46,
    "slug": "tropius-sv1a-074",
    "name": "Tropius",
    "code": "SV1a · 074/073 (JP)",
@@ -2594,7 +2594,7 @@
   {
    "id": "56",
    "status": "active",
-   "displayOrder": 48,
+   "displayOrder": 47,
    "slug": "gulpin-sv7-112",
    "name": "Gulpin",
    "code": "SV7 · 112/102 (JP)",
@@ -2639,7 +2639,7 @@
   {
    "id": "57",
    "status": "active",
-   "displayOrder": 49,
+   "displayOrder": 48,
    "slug": "shuckle-m1s-064",
    "name": "Shuckle",
    "code": "M1S · 064/063 (JP)",
@@ -2684,7 +2684,7 @@
   {
    "id": "58",
    "status": "active",
-   "displayOrder": 50,
+   "displayOrder": 49,
    "slug": "teddiursa-ltr-rc15",
    "name": "Teddiursa",
    "code": "LTR · RC15/RC25 (EN)",
@@ -2729,7 +2729,7 @@
   {
    "id": "59",
    "status": "active",
-   "displayOrder": 51,
+   "displayOrder": 50,
    "slug": "munchlax-sm10a-040",
    "name": "Munchlax",
    "code": "SM10a · 040/054 (JP)",
@@ -2774,7 +2774,7 @@
   {
    "id": "60",
    "status": "active",
-   "displayOrder": 52,
+   "displayOrder": 51,
    "slug": "rowlet-perfect-order-090",
    "name": "Rowlet",
    "code": "POR · 090/088 (EN)",
@@ -2819,7 +2819,7 @@
   {
    "id": "61",
    "status": "active",
-   "displayOrder": 53,
+   "displayOrder": 52,
    "slug": "mareep-lost-thunder-075",
    "name": "Mareep",
    "code": "SM8 · 75/214 (EN)",
@@ -2864,7 +2864,7 @@
   {
    "id": "62",
    "status": "active",
-   "displayOrder": 54,
+   "displayOrder": 53,
    "slug": "togedemaru-phantasmal-flames-104",
    "name": "Togedemaru",
    "code": "PFL · 104/094 (EN)",
@@ -2909,7 +2909,7 @@
   {
    "id": "63",
    "status": "active",
-   "displayOrder": 55,
+   "displayOrder": 54,
    "slug": "skwovet-scarlet-violet-222",
    "name": "Skwovet",
    "code": "SVI · 222/198 (EN)",
@@ -2954,7 +2954,7 @@
   {
    "id": "64",
    "status": "active",
-   "displayOrder": 56,
+   "displayOrder": 55,
    "slug": "bulbasaur-sv2a-166-jp",
    "name": "Bulbasaur",
    "code": "SV2a · 166/165 (JP)",
@@ -2999,7 +2999,7 @@
   {
    "id": "65",
    "status": "active",
-   "displayOrder": 57,
+   "displayOrder": 56,
    "slug": "dunsparce-s12a-198",
    "name": "Dunsparce",
    "code": "S12a · 198/172 (JP)",
@@ -3044,7 +3044,7 @@
   {
    "id": "66",
    "status": "active",
-   "displayOrder": 58,
+   "displayOrder": 57,
    "slug": "psyduck-m2a-199",
    "name": "Psyduck",
    "code": "M2a · 199/193 (JP)",
@@ -3089,7 +3089,7 @@
   {
    "id": "67",
    "status": "active",
-   "displayOrder": 59,
+   "displayOrder": 58,
    "slug": "slakoth-sv8-117",
    "name": "Slakoth",
    "code": "SV8 · 117/106 (JP)",
@@ -3134,7 +3134,7 @@
   {
    "id": "68",
    "status": "active",
-   "displayOrder": 60,
+   "displayOrder": 59,
    "slug": "sprigatito-sv1a-075",
    "name": "Sprigatito",
    "code": "SV1a · 075/073 (JP)",
@@ -3179,7 +3179,7 @@
   {
    "id": "69",
    "status": "active",
-   "displayOrder": 61,
+   "displayOrder": 60,
    "slug": "joltik-sv3a-067",
    "name": "Joltik (on sleeping Yamper)",
    "code": "SV3a · 067/062 (JP)",
