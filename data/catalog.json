@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
  "catalogVersion": 23,
- "asOf": "2027-01-01",
- "checkedLabel": "Fri Jan 1, 2027",
+ "asOf": "2027-01-02",
+ "checkedLabel": "Sat Jan 2, 2027",
  "series": [
   {
    "id": "13",
@@ -40,10 +40,10 @@
     "name": "Pikachu — 151C 171/151 AR",
     "short": "Pikachu 171",
     "call": "WAIT",
-    "trend": "Slightly cheaper, far above target",
+    "trend": "Jan 2: $580.90 above max",
     "medianText": "~$585",
     "coverage": "Sep–Dec 2026 · 46 sales (eBay totals + PriceCharting headlines)",
-    "targetText": "≤ $200 — user waiting for ~$200",
+    "targetText": "Ideal ≤ $200 · Max $200 — $580.90 above max",
     "idealCents": 20000,
     "maximumCents": 20000
    }
@@ -84,10 +84,10 @@
     "name": "Charizard V — cs5aC 132/127 SR Alt Art",
     "short": "Charizard",
     "call": "FAIR",
-    "trend": "Flat above max",
+    "trend": "Jan 2: $74.51 above max",
     "medianText": "$71.61 (Dec, total, n=8)",
     "coverage": "Jun–Dec 2026 · Dec median total basis",
-    "targetText": "Ideal ≤ $65 · Max $70 — $74.59 above max",
+    "targetText": "Ideal ≤ $65 · Max $70 — $74.51 above max",
     "idealCents": 6500,
     "maximumCents": 7000
    }
@@ -128,7 +128,7 @@
     "name": "Glaceon VMAX — CS4aC 168/132 HR",
     "short": "Glaceon VMAX",
     "call": "BUYABLE",
-    "trend": "Previous copy sold, still within max",
+    "trend": "Jan 2: $117.99 within max",
     "medianText": "$119.61 (Dec, total, n=9)",
     "coverage": "Jan–Dec 2026 · Dec median total basis",
     "targetText": "Ideal ≤ $110 · Max $120 — $117.99 within max",
@@ -172,7 +172,7 @@
     "name": "Glaceon V — CS4aC 141/132 SR",
     "short": "Glaceon V",
     "call": "FAIR",
-    "trend": "Flat above max",
+    "trend": "Jan 2: $52.00 above max",
     "medianText": "$47.50",
     "coverage": "Jan–Oct 2026 · 29 sales",
     "targetText": "Ideal ≤ $44 · Max $50 — $52.00 above max",
@@ -216,10 +216,10 @@
     "name": "Vaporeon V — CS4aC 139/132 SR",
     "short": "Vaporeon V",
     "call": "BUYABLE",
-    "trend": "Flat, flagged seller",
+    "trend": "Jan 2: $43.86 at/under ideal",
     "medianText": "$54.49",
     "coverage": "Jun–Oct 2026 · 18 sales",
-    "targetText": "Ideal ≤ $45 · Max $50 — $43.86 at ideal (flagged seller)",
+    "targetText": "Ideal ≤ $45 · Max $50 — $43.86 at/under ideal",
     "idealCents": 4500,
     "maximumCents": 5000
    }
@@ -260,10 +260,10 @@
     "name": "Flareon V — CS4aC 137/132 SR",
     "short": "Flareon V",
     "call": "BUYABLE",
-    "trend": "Flat within max, flagged",
+    "trend": "Jan 2: $43.49 within max",
     "medianText": "$44.39",
     "coverage": "May–Oct 2026 · 23 sales",
-    "targetText": "Ideal ≤ $40 · Max $45 — $43.49 within max (flagged seller)",
+    "targetText": "Ideal ≤ $40 · Max $45 — $43.49 within max",
     "idealCents": 4000,
     "maximumCents": 4500
    }
@@ -331,10 +331,10 @@
     "name": "CSHC VMAX 3-Card Set",
     "short": "CSHC Set",
     "call": "BUY NOW",
-    "trend": "New verified NM set at ideal",
+    "trend": "Jan 2: $51.80 at/under ideal",
     "medianText": "$69.90",
     "coverage": "2026 · Terapeak trio rows $54–$71",
-    "targetText": "Ideal ≤ $55 · Max $65 — $51.80 at ideal",
+    "targetText": "Ideal ≤ $55 · Max $65 — $51.80 at/under ideal",
     "idealCents": 5500,
     "maximumCents": 6500
    }
@@ -374,11 +374,11 @@
    "tracker": {
     "name": "Eevee ex — CSV9.5C 245 SAR (single)",
     "short": "Eevee ex",
-    "call": "BUYABLE",
-    "trend": "Cheap copy gone, within max",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $17.29 at/under ideal",
     "medianText": "$20.99 (Dec, total, n=23)",
     "coverage": "Oct–Dec 2026 · Dec median total basis",
-    "targetText": "Ideal ≤ $18 · Max $20 — $19.88 within max",
+    "targetText": "Ideal ≤ $18 · Max $20 — $17.29 at/under ideal",
     "idealCents": 1800,
     "maximumCents": 2000
    }
@@ -431,7 +431,7 @@
     "name": "Eevee ex — 245 & 246 SAR 2-Card Set",
     "short": "Eevee Set",
     "call": "FAIR",
-    "trend": "Flat above max",
+    "trend": "Jan 2: $35.99 above max",
     "medianText": "$42.03",
     "coverage": "Jul–Oct 2026 · 15 raw set sales (Terapeak)",
     "targetText": "Ideal ≤ $27 · Max $32 — $35.99 above max",
@@ -475,7 +475,7 @@
     "name": "Sylveon ex — CSV9.5C 233/208 SAR",
     "short": "Sylveon ex",
     "call": "BUYABLE",
-    "trend": "Previous copy sold, within max",
+    "trend": "Jan 2: $41.65 within max",
     "medianText": "$45.41 (Dec, total, n=51)",
     "coverage": "Oct–Dec 2026 · Dec median total basis",
     "targetText": "Ideal ≤ $40 · Max $45 — $41.65 within max",
@@ -521,7 +521,7 @@
     "name": "Sylveon ex — CSV9.5C 234/208 SAR (Chinese exclusive)",
     "short": "Sylveon ex 234",
     "call": "BUYABLE",
-    "trend": "True lowest verified, within max",
+    "trend": "Jan 2: $168.95 within max",
     "medianText": "$170.30",
     "coverage": "Dec 2026 raw median (PikaQian); Aug 2026 $398.28",
     "targetText": "Ideal ≤ $150 · Max $170 — $168.95 within max",
@@ -567,10 +567,10 @@
     "name": "Gengar — CBB3C 0307/07 AR (Gem Pack Vol.3, Chinese exclusive)",
     "short": "Gengar Gem Pack",
     "call": "FAIR",
-    "trend": "Cheaper ask verified, offer within max",
+    "trend": "Jan 2: $89.99 above max",
     "medianText": "$86.26",
     "coverage": "Dec 2026 raw median (PikaQian, 86 sales); Aug 2026 $152.63",
-    "targetText": "Ideal ≤ $76 · Max $86 — $89.99 above max; offer within max",
+    "targetText": "Ideal ≤ $76 · Max $86 — $89.99 above max",
     "idealCents": 7600,
     "maximumCents": 8600
    }
@@ -620,10 +620,10 @@
     "name": "Charizard & Mewtwo VSTAR — 143/S-P & 144/S-P Set",
     "short": "Zard & Mewtwo",
     "call": "FAIR",
-    "trend": "Flat at max edge",
+    "trend": "Jan 2: $170.69 above max",
     "medianText": "$165.00",
     "coverage": "May–Oct 2026 · 9 sales",
-    "targetText": "Ideal ≤ $155 · Max $170 — $170.69 just above max (coupon $165.69)",
+    "targetText": "Ideal ≤ $155 · Max $170 — $170.69 above max",
     "idealCents": 15500,
     "maximumCents": 17000
    }
@@ -664,10 +664,10 @@
     "name": "Umbreon VMAX — CS4aC 173/132 HR (Moonbreon)",
     "short": "Moonbreon",
     "call": "BUY NOW",
-    "trend": "Holding at ideal",
+    "trend": "Jan 2: $749.88 at/under ideal",
     "medianText": "~$820",
     "coverage": "2026 · ~1 sale/week (PriceCharting)",
-    "targetText": "Ideal ≤ $750 · Max $800 — $749.88 at ideal",
+    "targetText": "Ideal ≤ $750 · Max $800 — $749.88 at/under ideal",
     "idealCents": 75000,
     "maximumCents": 80000
    }
@@ -708,10 +708,10 @@
     "name": "Suicune V — CS5bC 156/128 SAR",
     "short": "Suicune V",
     "call": "FAIR",
-    "trend": "Flat above max",
+    "trend": "Jan 2: $39.88 above max",
     "medianText": "$34.39 (Sep–Dec, headline)",
     "coverage": "Jan–Dec 2026 · 23 sales (PikaQian headlines)",
-    "targetText": "Ideal ≤ $30 · Max $34 — $37.62 above max",
+    "targetText": "Ideal ≤ $30 · Max $34 — $39.88 above max",
     "idealCents": 3000,
     "maximumCents": 3400
    }
@@ -752,7 +752,7 @@
     "name": "Raikou V — CS6aC 156/131 SAR",
     "short": "Raikou V",
     "call": "WAIT",
-    "trend": "Flat above max",
+    "trend": "Jan 2: $25.98 above max",
     "medianText": "$19.50 (Sep–Dec, headline)",
     "coverage": "Jan–Dec 2026 · 22 sales (PikaQian headlines)",
     "targetText": "Ideal ≤ $18 · Max $21 — $25.98 above max",
@@ -796,10 +796,10 @@
     "name": "Entei V — CS6aC 154/131 SAR",
     "short": "Entei V",
     "call": "WAIT",
-    "trend": "Flat above max",
+    "trend": "Jan 2: $28.88 above max",
     "medianText": "$21.00 (2026, headline)",
     "coverage": "Jan–Dec 2026 · 21 sales (PikaQian headlines)",
-    "targetText": "Ideal ≤ $20 · Max $24 — $27.99 above max",
+    "targetText": "Ideal ≤ $20 · Max $24 — $28.88 above max",
     "idealCents": 2000,
     "maximumCents": 2400
    }
@@ -839,11 +839,11 @@
    "tracker": {
     "name": "Charizard VSTAR SAR — SWSH262 Promo (English)",
     "short": "Charizard VSTAR",
-    "call": "FAIR",
-    "trend": "Previous copy sold, just above max",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $57.77 at/under ideal",
     "medianText": "$64.88 (Dec, headline, n=41)",
     "coverage": "Dec 2026–Jan 2027 dated sales · headline (NM+unspecified)",
-    "targetText": "Ideal ≤ $58 · Max $65 — $65.22 just above max",
+    "targetText": "Ideal ≤ $58 · Max $65 — $57.77 at/under ideal",
     "idealCents": 5800,
     "maximumCents": 6500
    }
@@ -884,10 +884,10 @@
     "name": "Mewtwo VSTAR SAR — s12a 221/172 (Japanese)",
     "short": "Mewtwo VSTAR",
     "call": "BUY NOW",
-    "trend": "Holding below ideal, flagged",
+    "trend": "Jan 2: $80.34 at/under ideal",
     "medianText": "$89.90 (Dec, headline, n=13)",
     "coverage": "Jun + Dec 2026 aggregator sales; Jan 2027 n=1",
-    "targetText": "Ideal ≤ $85 · Max $95 — $80.34 at ideal (flagged)",
+    "targetText": "Ideal ≤ $85 · Max $95 — $80.34 at/under ideal",
     "idealCents": 8500,
     "maximumCents": 9500
    }
@@ -1003,7 +1003,7 @@
     "name": "Leafeon — BW87 English promo",
     "short": "Leafeon BW87",
     "call": "BUYABLE",
-    "trend": "First validated NM ask, within max",
+    "trend": "Jan 2: $75.05 within max",
     "medianText": "$79.97 (Dec, headline, n=14)",
     "coverage": "Dec 2026 stated-NM sales · 14 (headline, shipping unknown)",
     "targetText": "Ideal ≤ $70 · Max $80 — $75.05 within max",
@@ -1052,10 +1052,10 @@
     "name": "Flareon — BW88 English promo",
     "short": "Flareon BW88",
     "call": "BUY NOW",
-    "trend": "Holding below ideal",
+    "trend": "Jan 2: $42.05 at/under ideal",
     "medianText": "$72.03 (Dec, headline, n=10)",
     "coverage": "Dec 2026 stated-NM sales · 10 (headline, shipping unknown)",
-    "targetText": "Ideal ≤ $60 · Max $70 — $42.05 at ideal",
+    "targetText": "Ideal ≤ $60 · Max $70 — $42.05 at/under ideal",
     "idealCents": 6000,
     "maximumCents": 7000
    }
@@ -1101,10 +1101,10 @@
     "name": "Vaporeon — BW89 English promo",
     "short": "Vaporeon BW89",
     "call": "FAIR",
-    "trend": "Validated floor rose above max",
+    "trend": "Jan 2: $61.05 above max",
     "medianText": "$57.92 (Dec, headline, n=12)",
     "coverage": "Dec 2026 stated-NM sales · 12 (headline, shipping unknown)",
-    "targetText": "Ideal ≤ $50 · Max $60 — $61.05 just above max",
+    "targetText": "Ideal ≤ $50 · Max $60 — $61.05 above max",
     "idealCents": 5000,
     "maximumCents": 6000
    }
@@ -1150,7 +1150,7 @@
     "name": "Glaceon — BW90 English promo",
     "short": "Glaceon BW90",
     "call": "WAIT",
-    "trend": "First validated NM ask, well above max",
+    "trend": "Jan 2: $82.05 above max",
     "medianText": "$50.00 (Dec, headline, n=9)",
     "coverage": "Dec 2026 stated-NM sales · 9 (headline, shipping unknown)",
     "targetText": "Ideal ≤ $45 · Max $50 — $82.05 above max",
@@ -1199,10 +1199,10 @@
     "name": "Jolteon — BW91 English promo",
     "short": "Jolteon BW91",
     "call": "BUY NOW",
-    "trend": "Holding below ideal",
+    "trend": "Jan 2: $57.05 at/under ideal",
     "medianText": "$74.81 (Dec, headline, n=9)",
     "coverage": "Dec 2026 stated-NM sales · 9 (headline, shipping unknown)",
-    "targetText": "Ideal ≤ $65 · Max $75 — $57.05 at ideal",
+    "targetText": "Ideal ≤ $65 · Max $75 — $57.05 at/under ideal",
     "idealCents": 6500,
     "maximumCents": 7500
    }
@@ -1248,7 +1248,7 @@
     "name": "Espeon — BW92 English promo",
     "short": "Espeon BW92",
     "call": "FAIR",
-    "trend": "Flat above max",
+    "trend": "Jan 2: $92.05 above max",
     "medianText": "$87.00 (Dec, headline, n=11)",
     "coverage": "Dec 2026 stated-NM sales · 11 (headline, shipping unknown)",
     "targetText": "Ideal ≤ $75 · Max $85 — $92.05 above max",
@@ -1346,10 +1346,10 @@
     "name": "Eevee — BW94 English promo",
     "short": "Eevee BW94",
     "call": "FAIR",
-    "trend": "First validated NM ask, above max",
+    "trend": "Jan 2: $102.05 above max",
     "medianText": "$100.00 (Dec, headline, n=17)",
     "coverage": "Dec 2026 stated-NM sales · 17 (headline, shipping unknown)",
-    "targetText": "Ideal ≤ $85 · Max $100 — $115.64 above max; offer within max",
+    "targetText": "Ideal ≤ $85 · Max $100 — $102.05 above max",
     "idealCents": 8500,
     "maximumCents": 10000
    }
@@ -1395,10 +1395,10 @@
     "name": "Sylveon — XY04 English promo",
     "short": "Sylveon XY04",
     "call": "WAIT",
-    "trend": "Flat well above max",
+    "trend": "Jan 2: $66.00 above max",
     "medianText": "Insufficient sold data",
     "coverage": "Dec 2026 · 2 stated-NM sales; still insufficient for a median",
-    "targetText": "Ideal ≤ $45 · Max $55 — $74.20 above max",
+    "targetText": "Ideal ≤ $45 · Max $55 — $66.00 above max",
     "idealCents": 4500,
     "maximumCents": 5500
    }
@@ -1439,11 +1439,11 @@
    "tracker": {
     "name": "Snorlax — S10a 077/071 CHR (Japanese, food)",
     "short": "Snorlax food",
-    "call": "FAIR",
-    "trend": "JP printing tracked; just above max",
+    "call": "BUYABLE",
+    "trend": "Jan 2: $14.49 within max",
     "medianText": "$13.87 (90d, n=202, headline)",
     "coverage": "JP CHR raw sales 90d (PokeValues); TCGplayer NM market $12.44",
-    "targetText": "Ideal ≤ $12 · Max $14.50 — $14.60 just above max",
+    "targetText": "Ideal ≤ $12 · Max $14.5 — $14.49 within max",
     "idealCents": 1200,
     "maximumCents": 1450
    }
@@ -1485,10 +1485,10 @@
     "name": "Tatsugiri — SV6 112/101 AR (Japanese)",
     "short": "Tatsugiri",
     "call": "BUYABLE",
-    "trend": "Within max, near median",
+    "trend": "Jan 2: $7.99 within max",
     "medianText": "$7.99 (30d, n=20, headline)",
     "coverage": "eBay US raw 30d (PokeDealFinder); 90d median $8.21 n=126",
-    "targetText": "Ideal ≤ $7 · Max $8.50 — $7.99 within max",
+    "targetText": "Ideal ≤ $7 · Max $8.5 — $7.99 within max",
     "idealCents": 700,
     "maximumCents": 850
    }
@@ -1529,11 +1529,11 @@
    "tracker": {
     "name": "Fidough — SV1S 085/078 AR (Japanese)",
     "short": "Fidough",
-    "call": "FAIR",
-    "trend": "Headline only — delivered unverified",
+    "call": "BUYABLE",
+    "trend": "Jan 2: $9.48 within max",
     "medianText": "~$9.91 TCGplayer NM market (Jan 1)",
     "coverage": "TCGplayer JP NM sales $9.88-10.10/wk; low $8.96 headline",
-    "targetText": "Ideal ≤ $8.50 · Max $10.50 — $8.96 headline, shipping unverified",
+    "targetText": "Ideal ≤ $8.5 · Max $10.5 — $9.48 within max",
     "idealCents": 850,
     "maximumCents": 1050
    }
@@ -1575,10 +1575,10 @@
     "name": "Dachsbun ex — CSV7C 240/204 SAR (Simplified Chinese)",
     "short": "Dachsbun ex",
     "call": "WAIT",
-    "trend": "Ask ~2.4x Dec sold median",
+    "trend": "Jan 2: $20.49 above max",
     "medianText": "$10.49 (Dec, n=8, headline)",
     "coverage": "PikaQian Dec raw SAR sales; EN 169 ~$56 sold",
-    "targetText": "Ideal ≤ $12 · Max $15 — $25.32 above max; offer still above max",
+    "targetText": "Ideal ≤ $12 · Max $15 — $20.49 above max",
     "idealCents": 1200,
     "maximumCents": 1500
    }
@@ -1667,11 +1667,11 @@
    "tracker": {
     "name": "Lickitung — SV5M 082/071 AR (Japanese)",
     "short": "Lickitung",
-    "call": "BUYABLE",
-    "trend": "Within max, Best Offer",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $6.78 at/under ideal",
     "medianText": "$7.66 (90d, n=118, headline)",
     "coverage": "PokeValues raw median 90d; Dec monthly median $8.50; TCGplayer JP NM market ~$8.46-8.51",
-    "targetText": "Ideal ≤ $7.50 · Max $9 — $8.98 within max; offer at ideal",
+    "targetText": "Ideal ≤ $7.5 · Max $9 — $6.78 at/under ideal",
     "idealCents": 750,
     "maximumCents": 900
    }
@@ -1713,10 +1713,10 @@
     "name": "Miltank — S12a 199/172 AR (Japanese)",
     "short": "Miltank",
     "call": "BUY NOW",
-    "trend": "Below ideal, free shipping",
+    "trend": "Jan 2: $3.39 at/under ideal",
     "medianText": "$5.10 (Dec monthly, headline)",
     "coverage": "PokeValues JP monthly median; TCGplayer JP NM market $4.65; EN GG24 ~$11.49 median",
-    "targetText": "Ideal ≤ $4.25 · Max $5.25 — $3.40 at ideal",
+    "targetText": "Ideal ≤ $4.25 · Max $5.25 — $3.39 at/under ideal",
     "idealCents": 425,
     "maximumCents": 525
    }
@@ -1757,11 +1757,11 @@
    "tracker": {
     "name": "Arven's Greedent — 205/182 IR (English)",
     "short": "Greedent",
-    "call": "BUYABLE",
-    "trend": "Within max; bundle to beat shipping",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $3.01 at/under ideal",
     "medianText": "$3.30 (30d NM, n=148, headline)",
     "coverage": "TCGQuery NM median 30d; TCGplayer NM market $2.81-3.07",
-    "targetText": "Ideal ≤ $3.50 · Max $4.50 — $3.77 within max",
+    "targetText": "Ideal ≤ $3.5 · Max $4.5 — $3.01 at/under ideal",
     "idealCents": 350,
     "maximumCents": 450
    }
@@ -1802,11 +1802,11 @@
    "tracker": {
     "name": "Alcremie — TG08/TG30 (English)",
     "short": "Alcremie",
-    "call": "BUYABLE",
-    "trend": "Within max; bundle to beat shipping",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $3.24 at/under ideal",
     "medianText": "$3.93 (90d, n=386, headline)",
     "coverage": "PokeValues raw median 90d; TCGplayer NM market $2.87-2.91",
-    "targetText": "Ideal ≤ $3.75 · Max $4.75 — $4.24 within max",
+    "targetText": "Ideal ≤ $3.75 · Max $4.75 — $3.24 at/under ideal",
     "idealCents": 375,
     "maximumCents": 475
    }
@@ -1944,10 +1944,10 @@
     "name": "Snorlax — SV2a 181/165 AR (Japanese, sleeping)",
     "short": "Snorlax sleeping",
     "call": "BUYABLE",
-    "trend": "Within max — aggregator ask, verify seller",
+    "trend": "Jan 2: $11.36 within max",
     "medianText": "$14.19 (90d, n=425, headline)",
     "coverage": "PokeValues raw median 90d; Dec monthly median $12.75; TCGplayer NM market $12.37",
-    "targetText": "Ideal ≤ $11 · Max $13 — $12.76 within max (aggregator)",
+    "targetText": "Ideal ≤ $11 · Max $13 — $11.36 within max",
     "idealCents": 1100,
     "maximumCents": 1300
    }
@@ -2036,11 +2036,11 @@
    "tracker": {
     "name": "Drowzee — SV1V 086/078 AR (Japanese)",
     "short": "Drowzee",
-    "call": "FAIR",
-    "trend": "Just above max; cheaper lows unverified",
+    "call": "BUYABLE",
+    "trend": "Jan 2: $14.54 within max",
     "medianText": "$16.17 (90d, n=193, headline)",
     "coverage": "PokeValues raw median 90d; Dec monthly median $17.68; TCGplayer NM market $14.56",
-    "targetText": "Ideal ≤ $13 · Max $15 — $15.99 above max",
+    "targetText": "Ideal ≤ $13 · Max $15 — $14.54 within max",
     "idealCents": 1300,
     "maximumCents": 1500
    }
@@ -2130,10 +2130,10 @@
     "name": "Musharna — SV11B 122/086 AR (Japanese)",
     "short": "Musharna",
     "call": "BUYABLE",
-    "trend": "Within max — aggregator ask",
+    "trend": "Jan 2: $5.74 within max",
     "medianText": "$6.00 (NM, n=27, headline)",
     "coverage": "CardBase raw NM median since Nov 27; TCGplayer JP market $5.67, from $5.25",
-    "targetText": "Ideal ≤ $5.50 · Max $7 — $5.89 within max (aggregator)",
+    "targetText": "Ideal ≤ $5.5 · Max $7 — $5.74 within max",
     "idealCents": 550,
     "maximumCents": 700
    }
@@ -2174,11 +2174,11 @@
    "tracker": {
     "name": "Komala — 149/196 (English, normal)",
     "short": "Komala",
-    "call": "BUYABLE",
-    "trend": "Within max; bundle bulk",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $0.99 at/under ideal",
     "medianText": "$0.10 (NM, n=22, headline)",
     "coverage": "CardBase raw NM median; TCGplayer Normal market $0.12-0.13",
-    "targetText": "Ideal ≤ $1.25 · Max $1.75 — $1.34 within max (standalone)",
+    "targetText": "Ideal ≤ $1.25 · Max $1.75 — $0.99 at/under ideal",
     "idealCents": 125,
     "maximumCents": 175
    }
@@ -2268,10 +2268,10 @@
     "name": "Meowth — 147/214 (English, normal)",
     "short": "Meowth",
     "call": "BUYABLE",
-    "trend": "Within max — condition unverified",
+    "trend": "Jan 2: $3.48 within max",
     "medianText": "$2.85 (30d NM, n=30, headline)",
     "coverage": "TCGQuery raw NM median 30d; TCGplayer Normal market $2.19-2.23",
-    "targetText": "Ideal ≤ $2.75 · Max $3.50 — $2.94 within max (condition unverified)",
+    "targetText": "Ideal ≤ $2.75 · Max $3.5 — $3.48 within max",
     "idealCents": 275,
     "maximumCents": 350
    }
@@ -2312,11 +2312,11 @@
    "tracker": {
     "name": "Slowpoke — Aquapolis 108/147 (English, normal)",
     "short": "Slowpoke",
-    "call": "PENDING",
-    "trend": "Condition unexposed — photos required",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $26.03 at/under ideal",
     "medianText": "~$26-31 (all-cond/NM, headline)",
     "coverage": "PokeScope eBay median $26 n=113/90d all conditions; CardTrack raw NM $31.20; TCGplayer NM market $37.05-37.41",
-    "targetText": "Ideal ≤ $28 · Max $35 — candidate $24.93, condition unexposed",
+    "targetText": "Ideal ≤ $28 · Max $35 — $26.03 at/under ideal",
     "idealCents": 2800,
     "maximumCents": 3500
    }
@@ -2358,10 +2358,10 @@
     "name": "Lechonk — SV3 120/108 (Japanese)",
     "short": "Lechonk",
     "call": "BUY NOW",
-    "trend": "Down into December (guide $5.14 in Oct to $4.00 in Dec)",
+    "trend": "Jan 2: $3.55 at/under ideal",
     "medianText": "$4.47 (n=113, Headline (before shipping/tax), raw/ungraded, PokeValues 90 days to Dec 31, 2026; graded excluded. TCGplayer NM market ~$3.55-3.58 for the JP printing.)",
     "coverage": "Headline (before shipping/tax), raw/ungraded, PokeValues 90 days to Dec 31, 2026; graded excluded. TCGplayer NM market ~$3.55-3.58 for the JP printing.",
-    "targetText": "Ideal ≤ $4 · Max $5 — $3.99",
+    "targetText": "Ideal ≤ $4 · Max $5 — $3.55 at/under ideal",
     "idealCents": 400,
     "maximumCents": 500
    }
@@ -2402,11 +2402,11 @@
    "tracker": {
     "name": "Applin — SV5a 077/066 (Japanese)",
     "short": "Applin",
-    "call": "PENDING",
-    "trend": "Down from Aug/Oct peaks, flat Nov-Dec (guide $4.06-4.08)",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $4.48 at/under ideal",
     "medianText": "$4.69 (n=137, Headline (before shipping/tax), raw/ungraded, PokeValues 90 days to Dec 24, 2026; graded excluded. TCGplayer NM market ~$4.72 for the JP printing.)",
     "coverage": "Headline (before shipping/tax), raw/ungraded, PokeValues 90 days to Dec 24, 2026; graded excluded. TCGplayer NM market ~$4.72 for the JP printing.",
-    "targetText": "Ideal ≤ $4.5 · Max $5.5 — $4.48 headline/estimate, delivered unverified",
+    "targetText": "Ideal ≤ $4.5 · Max $5.5 — $4.48 at/under ideal",
     "idealCents": 450,
     "maximumCents": 550
    }
@@ -2447,11 +2447,11 @@
    "tracker": {
     "name": "Milcery — SV7 110/102 (Japanese)",
     "short": "Milcery",
-    "call": "PENDING",
-    "trend": "Down sharply in December (guide $6.80 in Nov to $5.43 in Dec; TCGplayer market ~$4.68-4.73)",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $3.98 at/under ideal",
     "medianText": "$5.92 (n=106, Headline (before shipping/tax), raw/ungraded, PokeValues 90 days to Dec 31, 2026; graded excluded. TCGplayer NM market lower at ~$4.68-4.73, so the eBay headline median may be shipping-inflated.)",
     "coverage": "Headline (before shipping/tax), raw/ungraded, PokeValues 90 days to Dec 31, 2026; graded excluded. TCGplayer NM market lower at ~$4.68-4.73, so the eBay headline median may be shipping-inflated.",
-    "targetText": "Ideal ≤ $5.25 · Max $6.5 — $4.69 headline/estimate, delivered unverified",
+    "targetText": "Ideal ≤ $5.25 · Max $6.5 — $3.98 at/under ideal",
     "idealCents": 525,
     "maximumCents": 650
    }
@@ -2493,10 +2493,10 @@
     "name": "Cook — SWSH11 TG25/TG30 (English)",
     "short": "Cook",
     "call": "BUYABLE",
-    "trend": "Down in December (guide $3.40 in Nov to $2.95 in Dec)",
+    "trend": "Jan 2: $3.75 within max",
     "medianText": "$3.75 (n=141, Headline (before shipping/tax), raw/ungraded, PokeValues 90 days to Dec 27, 2026; graded excluded. TCGplayer NM market lower at ~$2.62-2.69.)",
     "coverage": "Headline (before shipping/tax), raw/ungraded, PokeValues 90 days to Dec 27, 2026; graded excluded. TCGplayer NM market lower at ~$2.62-2.69.",
-    "targetText": "Ideal ≤ $3.25 · Max $4.25 — $3.50",
+    "targetText": "Ideal ≤ $3.25 · Max $4.25 — $3.75 within max",
     "idealCents": 325,
     "maximumCents": 425
    }
@@ -2537,11 +2537,11 @@
    "tracker": {
     "name": "Sinistcha ex — SV5a 089/066 (Japanese)",
     "short": "Sinistcha ex",
-    "call": "PENDING",
-    "trend": "Guide flat ~$15.50-15.99 Aug-Dec, TCGplayer market falling into late Dec",
+    "call": "BUYABLE",
+    "trend": "Jan 2: $14.60 within max",
     "medianText": "$15.70 (n=18, Headline (before shipping/tax), raw/ungraded, PokeValues 90 days to Dec 26, 2026; graded excluded. Thin sample (n=18) with a wide range; TCGplayer NM market $19.81 on Dec 28, 2026.)",
     "coverage": "Headline (before shipping/tax), raw/ungraded, PokeValues 90 days to Dec 26, 2026; graded excluded. Thin sample (n=18) with a wide range; TCGplayer NM market $19.81 on Dec 28, 2026.",
-    "targetText": "Ideal ≤ $14 · Max $17 — $13.80 headline/estimate, delivered unverified",
+    "targetText": "Ideal ≤ $14 · Max $17 — $14.60 within max",
     "idealCents": 1400,
     "maximumCents": 1700
    }
@@ -2582,11 +2582,11 @@
    "tracker": {
     "name": "Tropius — SV1a 074/073 (Japanese)",
     "short": "Tropius",
-    "call": "PENDING",
-    "trend": "falling — delivered unverified",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $2.99 at/under ideal",
     "medianText": "$3.64 (n=81, headline, PokeValues ungraded median, 90d, updated Dec 22 2026; cross-check Guardian TCG 30d median $3.02 n=9 (Jan 1 2027), Cardfolio guide $3.21 Dec 30)",
     "coverage": "headline, PokeValues ungraded median, 90d, updated Dec 22 2026; cross-check Guardian TCG 30d median $3.02 n=9 (Jan 1 2027), Cardfolio guide $3.21 Dec 30",
-    "targetText": "Ideal ≤ $4.5 · Max $5.5 — $3.65 headline/estimate, delivered unverified",
+    "targetText": "Ideal ≤ $4.5 · Max $5.5 — $2.99 at/under ideal",
     "idealCents": 450,
     "maximumCents": 550
    }
@@ -2627,11 +2627,11 @@
    "tracker": {
     "name": "Gulpin — SV7 112/102 (Japanese)",
     "short": "Gulpin",
-    "call": "PENDING",
-    "trend": "falling — delivered unverified",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $3.76 at/under ideal",
     "medianText": "$4.19 (n=123, headline, PokeValues ungraded median, 90d, updated Dec 30 2026; cross-check PokeScope eBay median $4.14 n=38 90d to Dec 15, VaultedMarket $4.01 weighted from 295 eBay sales, last $4.19 Dec 27)",
     "coverage": "headline, PokeValues ungraded median, 90d, updated Dec 30 2026; cross-check PokeScope eBay median $4.14 n=38 90d to Dec 15, VaultedMarket $4.01 weighted from 295 eBay sales, last $4.19 Dec 27",
-    "targetText": "Ideal ≤ $5 · Max $6 — $3.00 headline/estimate, delivered unverified",
+    "targetText": "Ideal ≤ $5 · Max $6 — $3.76 at/under ideal",
     "idealCents": 500,
     "maximumCents": 600
    }
@@ -2672,11 +2672,11 @@
    "tracker": {
     "name": "Shuckle — M1S 064/063 (Japanese)",
     "short": "Shuckle",
-    "call": "BUYABLE",
-    "trend": "flat to slightly falling",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $2.99 at/under ideal",
     "medianText": "$3.26 (n=203, headline, PokeValues ungraded median, 90d, updated Dec 30 2026; cross-check VaultedMarket $3.16 from 399 eBay sales, last $2.98 Dec 30; PokeScope median $3.84 n=45 90d to Dec 16)",
     "coverage": "headline, PokeValues ungraded median, 90d, updated Dec 30 2026; cross-check VaultedMarket $3.16 from 399 eBay sales, last $2.98 Dec 30; PokeScope median $3.84 n=45 90d to Dec 16",
-    "targetText": "Ideal ≤ $4 · Max $5 — $4.45",
+    "targetText": "Ideal ≤ $4 · Max $5 — $2.99 at/under ideal",
     "idealCents": 400,
     "maximumCents": 500
    }
@@ -2717,11 +2717,11 @@
    "tracker": {
     "name": "Teddiursa — LTR RC15/RC25 (English)",
     "short": "Teddiursa",
-    "call": "BUYABLE",
-    "trend": "rebounding in Dec",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $5.35 at/under ideal",
     "medianText": "$6.03 (n=44, headline, CardBase median, 30d, page opened Jan 1 2027 (market $6.48, for-sale-from $5.35); other aggregators lower: PokeFocus eBay sold median $3.50 n=10 30d to Dec 29, CardTrack raw median $4.72 n=55 30d all conditions - bases differ, treat median as soft)",
     "coverage": "headline, CardBase median, 30d, page opened Jan 1 2027 (market $6.48, for-sale-from $5.35); other aggregators lower: PokeFocus eBay sold median $3.50 n=10 30d to Dec 29, CardTrack raw median $4.72 n=55 30d all conditions - bases differ, treat median as soft",
-    "targetText": "Ideal ≤ $6 · Max $7.5 — $6.24",
+    "targetText": "Ideal ≤ $6 · Max $7.5 — $5.35 at/under ideal",
     "idealCents": 600,
     "maximumCents": 750
    }
@@ -2762,11 +2762,11 @@
    "tracker": {
     "name": "Munchlax — SM10a 040/054 (Japanese)",
     "short": "Munchlax",
-    "call": "PENDING",
-    "trend": "flat — delivered unverified",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $4.88 at/under ideal",
     "medianText": "$4.99 (n=23, headline, PokeScope eBay median, 90d to Dec 14 2026; cross-check PokeValues median $4.52 n=23 90d updated Dec 21, TCGplayer NM market $5.90 Dec 31 (1 NM sale $5.65 Dec 30))",
     "coverage": "headline, PokeScope eBay median, 90d to Dec 14 2026; cross-check PokeValues median $4.52 n=23 90d updated Dec 21, TCGplayer NM market $5.90 Dec 31 (1 NM sale $5.65 Dec 30)",
-    "targetText": "Ideal ≤ $5.5 · Max $6.5 — $4.00 headline/estimate, delivered unverified",
+    "targetText": "Ideal ≤ $5.5 · Max $6.5 — $4.88 at/under ideal",
     "idealCents": 550,
     "maximumCents": 650
    }
@@ -2807,11 +2807,11 @@
    "tracker": {
     "name": "Rowlet — POR 090/088 (English)",
     "short": "Rowlet",
-    "call": "BUY NOW",
-    "trend": "Down: UltraBall month-end $5.26 (Aug 2026) to $3.00 (Dec 2026); TCGplayer 30-day range $2.63-$3.89 to Jan 1, 2027.",
+    "call": "BUYABLE",
+    "trend": "Jan 2: $3.49 within max",
     "medianText": "$3.31 (n=261, PokeFocus raw/ungraded eBay sold median, 30 days to 2027-01-01 (93 photo-checked); graded excluded. TCGplayer NM market $3.34 same date.)",
     "coverage": "PokeFocus raw/ungraded eBay sold median, 30 days to 2027-01-01 (93 photo-checked); graded excluded. TCGplayer NM market $3.34 same date.",
-    "targetText": "Ideal ≤ $3 · Max $3.75 — $2.99",
+    "targetText": "Ideal ≤ $3 · Max $3.75 — $3.49 within max",
     "idealCents": 300,
     "maximumCents": 375
    }
@@ -2852,11 +2852,11 @@
    "tracker": {
     "name": "Mareep — SM8 75/214 (English)",
     "short": "Mareep",
-    "call": "BUY NOW",
-    "trend": "Flat to slightly down: PokeScope monthly average $1.23 (Aug-Sep 2026) to $1.19 (Oct); NM market $1.09 on 2026-12-30, down ~20% over six months.",
+    "call": "BUYABLE",
+    "trend": "Jan 2: $1.94 within max",
     "medianText": "$1.99 (n=78, TCGQuery raw Near Mint eBay sold median including postage, updated 2026-12-20 (n=78 NM sales); graded and Reverse Holo excluded. Card-alone TCGplayer NM market ~$1.02-1.11 late Dec 2026 — postage dominates at this level.)",
     "coverage": "TCGQuery raw Near Mint eBay sold median including postage, updated 2026-12-20 (n=78 NM sales); graded and Reverse Holo excluded. Card-alone TCGplayer NM market ~$1.02-1.11 late Dec 2026 — postage dominates at this level.",
-    "targetText": "Ideal ≤ $1.75 · Max $2.25 — $1.50",
+    "targetText": "Ideal ≤ $1.75 · Max $2.25 — $1.94 within max",
     "idealCents": 175,
     "maximumCents": 225
    }
@@ -2898,10 +2898,10 @@
     "name": "Togedemaru — PFL 104/094 (English)",
     "short": "Togedemaru",
     "call": "BUY NOW",
-    "trend": "Down then slight Dec rebound: UltraBall month-end $2.82 (Aug 2026) to $1.97 (Nov), back to $2.26 (Dec).",
+    "trend": "Jan 2: $2.57 at/under ideal",
     "medianText": "$2.50 (n=174, PokeFocus raw/ungraded eBay sold median, 30 days to 2027-01-01 (46 photo-checked); graded excluded. TCGQuery NM median $2.48 (n=211, 30d, updated 2026-12-31) corroborates. TCGplayer NM market $2.02 before shipping.)",
     "coverage": "PokeFocus raw/ungraded eBay sold median, 30 days to 2027-01-01 (46 photo-checked); graded excluded. TCGQuery NM median $2.48 (n=211, 30d, updated 2026-12-31) corroborates. TCGplayer NM market $2.02 before shipping.",
-    "targetText": "Ideal ≤ $2.75 · Max $3.25 — $2.70",
+    "targetText": "Ideal ≤ $2.75 · Max $3.25 — $2.57 at/under ideal",
     "idealCents": 275,
     "maximumCents": 325
    }
@@ -2942,11 +2942,11 @@
    "tracker": {
     "name": "Skwovet — SVI 222/198 (English)",
     "short": "Skwovet",
-    "call": "BUY NOW",
-    "trend": "Rose Aug-Sep 2026 ($6.73 to $8.49 guide), easing since; TCGplayer market near its 30-day low at Dec 31, 2026.",
+    "call": "BUYABLE",
+    "trend": "Jan 2: $7.58 within max",
     "medianText": "$7.79 (n=61, PokeFocus raw/ungraded eBay sold median, 30 days to 2026-12-31 (17 photo-checked); graded excluded. TCGplayer NM market $7.27 (Dec 31) to $7.61 (Jan 1) before shipping.)",
     "coverage": "PokeFocus raw/ungraded eBay sold median, 30 days to 2026-12-31 (17 photo-checked); graded excluded. TCGplayer NM market $7.27 (Dec 31) to $7.61 (Jan 1) before shipping.",
-    "targetText": "Ideal ≤ $7.5 · Max $8.5 — $7.30",
+    "targetText": "Ideal ≤ $7.5 · Max $8.5 — $7.58 within max",
     "idealCents": 750,
     "maximumCents": 850
    }
@@ -2988,10 +2988,10 @@
     "name": "Bulbasaur — SV2a 166/165 (Japanese)",
     "short": "Bulbasaur",
     "call": "BUYABLE",
-    "trend": "Down: Cardfolio JP guide $22.99 (Sep 2026) to $15.25 (Dec); UltraBall JP monthly-median basis down ~23% over 90 days to mid-Dec.",
+    "trend": "Jan 2: $17.55 within max",
     "medianText": "$17.60 (n=70, PokeDealFinder eBay US raw/ungraded 30-day sold median to ~2027-01-01 (30d avg $17.39, 90d avg $17.47); graded excluded. Japanese NM market/reference ~$16.63-17.11 late Dec 2026. A $47 raw median on one aggregator was rejected as contaminated/inconsistent.)",
     "coverage": "PokeDealFinder eBay US raw/ungraded 30-day sold median to ~2027-01-01 (30d avg $17.39, 90d avg $17.47); graded excluded. Japanese NM market/reference ~$16.63-17.11 late Dec 2026. A $47 raw median on one aggregator was rejected as contaminated/inconsistent.",
-    "targetText": "Ideal ≤ $16.5 · Max $18.5 — $17.49",
+    "targetText": "Ideal ≤ $16.5 · Max $18.5 — $17.55 within max",
     "idealCents": 1650,
     "maximumCents": 1850
    }
@@ -3033,10 +3033,10 @@
     "name": "Dunsparce — S12a 198/172 (Japanese)",
     "short": "Dunsparce",
     "call": "BUY NOW",
-    "trend": "Roughly flat/slightly down: PokeValues 30d +8.4% on market, 12mo sold median $3.19 to $2.99 (-6.3%).",
+    "trend": "Jan 2: $2.49 at/under ideal",
     "medianText": "$2.99 (n=126, PokeValues raw/ungraded sold median, 90 days to 2026-12-31, eBay/Fanatics completed listings, headline price (shipping treatment not exposed); TCGplayer NM market $2.19)",
     "coverage": "PokeValues raw/ungraded sold median, 90 days to 2026-12-31, eBay/Fanatics completed listings, headline price (shipping treatment not exposed); TCGplayer NM market $2.19",
-    "targetText": "Ideal ≤ $3 · Max $4 — $2.65",
+    "targetText": "Ideal ≤ $3 · Max $4 — $2.49 at/under ideal",
     "idealCents": 300,
     "maximumCents": 400
    }
@@ -3078,10 +3078,10 @@
     "name": "Psyduck — M2a 199/193 (Japanese)",
     "short": "Psyduck",
     "call": "BUY NOW",
-    "trend": "Down sharply: TCGplayer market -38.1% in 90d, -12.6% in 30d to $9.77 (2026-12-31), near 90d low $9.44; still falling, patience could save a little.",
+    "trend": "Jan 2: $9.74 at/under ideal",
     "medianText": "$13.19 (n=366, PokeValues raw/ungraded sold median, 90 days to 2026-12-31, completed listings headline price; more recent 30d eBay US raw median $11.50 n=59 (PokeDealFinder, 2027-01-01) shows the fall; TCGplayer NM market $9.77 on 2026-12-31)",
     "coverage": "PokeValues raw/ungraded sold median, 90 days to 2026-12-31, completed listings headline price; more recent 30d eBay US raw median $11.50 n=59 (PokeDealFinder, 2027-01-01) shows the fall; TCGplayer NM market $9.77 on 2026-12-31",
-    "targetText": "Ideal ≤ $10 · Max $12 — $9.92",
+    "targetText": "Ideal ≤ $10 · Max $12 — $9.74 at/under ideal",
     "idealCents": 1000,
     "maximumCents": 1200
    }
@@ -3122,11 +3122,11 @@
    "tracker": {
     "name": "Slakoth — SV8 117/106 (Japanese)",
     "short": "Slakoth",
-    "call": "PENDING",
-    "trend": "Down: TCGplayer market -38.2% in 30d to $2.95 (2026-12-25), $2.92 on 2027-01-01. — delivered unverified",
+    "call": "BUY NOW",
+    "trend": "Jan 2: $3.42 at/under ideal",
     "medianText": "$4.25 (n=147, PokeValues raw/ungraded sold median, 90 days to 2026-12-31, completed listings headline price; TCGplayer NM market $2.92 on 2027-01-01 is well below eBay headline median)",
     "coverage": "PokeValues raw/ungraded sold median, 90 days to 2026-12-31, completed listings headline price; TCGplayer NM market $2.92 on 2027-01-01 is well below eBay headline median",
-    "targetText": "Ideal ≤ $3.5 · Max $5 — $2.98 headline/estimate, delivered unverified",
+    "targetText": "Ideal ≤ $3.5 · Max $5 — $3.42 at/under ideal",
     "idealCents": 350,
     "maximumCents": 500
    }
@@ -3167,11 +3167,11 @@
    "tracker": {
     "name": "Sprigatito — SV1a 075/073 (Japanese)",
     "short": "Sprigatito",
-    "call": "BUY NOW",
-    "trend": "JP roughly flat/slightly down 30d (-0.5% PokeValues market activity to 2026-12-30); EN printing rising, not relevant to JP ask.",
+    "call": "BUYABLE",
+    "trend": "Jan 2: $10.69 within max",
     "medianText": "$13.22 (n=92, PokeValues raw/ungraded sold median, 90 days to 2026-12-30, completed listings headline price; TCGplayer NM market $10.50 runs below eBay headline median)",
     "coverage": "PokeValues raw/ungraded sold median, 90 days to 2026-12-30, completed listings headline price; TCGplayer NM market $10.50 runs below eBay headline median",
-    "targetText": "Ideal ≤ $10 · Max $12 — $9.97",
+    "targetText": "Ideal ≤ $10 · Max $12 — $10.69 within max",
     "idealCents": 1000,
     "maximumCents": 1200
    }
@@ -3212,11 +3212,11 @@
    "tracker": {
     "name": "Joltik (on sleeping Yamper) — SV3a 067/062 (Japanese)",
     "short": "Joltik (on sleeping Yamper)",
-    "call": "PENDING",
-    "trend": "Down in JP: market -2.2% 30d, -4.3% 7d to $4.86 (2026-12-30); Hoshino raw NM down ~37% since Sep 2026. — delivered unverified",
+    "call": "BUYABLE",
+    "trend": "Jan 2: $4.99 within max",
     "medianText": "$6.00 (n=71, PokeValues raw/ungraded sold median, 90 days to 2026-12-30, completed listings headline price; TCGplayer NM market $4.86)",
     "coverage": "PokeValues raw/ungraded sold median, 90 days to 2026-12-30, completed listings headline price; TCGplayer NM market $4.86",
-    "targetText": "Ideal ≤ $4 · Max $5.5 — $3.49 headline/estimate, delivered unverified",
+    "targetText": "Ideal ≤ $4 · Max $5.5 — $4.99 within max",
     "idealCents": 400,
     "maximumCents": 550
    }

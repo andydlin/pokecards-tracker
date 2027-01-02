@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "catalogVersion": 23,
- "asOf": "2027-01-01",
- "checkedLabel": "Fri Jan 1, 2027",
- "basketCents": 324643,
+ "asOf": "2027-01-02",
+ "checkedLabel": "Sat Jan 2, 2027",
+ "basketCents": 329499,
  "series": {
   "13": {
    "asked": [
@@ -22,6 +22,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 56946
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 58090
     }
    ],
    "months": [
@@ -78,50 +82,29 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 56946,
-   "listingUrl": "https://www.ebay.com/itm/267855077254",
+   "currentAskCents": 58090,
+   "listingUrl": "https://www.ebay.com/itm/178189746719",
    "listings": [
-    {
-     "seller": "pokehaunters",
-     "totalCents": 56946,
-     "itemCents": 53855,
-     "shippingCents": 3091,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/267855077254",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Repriced down from $570.80; photo-verified SC 171/151",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 41.3K feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
     {
      "seller": "novamint_tcg",
      "totalCents": 58090,
      "itemCents": 58090,
      "shippingCents": 0,
-     "condition": "NM",
+     "condition": "Near Mint or better",
      "url": "https://www.ebay.com/itm/178189746719",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": null,
-     "bestOffer": false,
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: Jan 1 low $569.46 SOLD Jan 1 NM; new lowest novamint_tcg $580.90 free NM-or-better OBO, photo SC verified; runner $605.77. Jan 1 solds $569.46 NM total + $619.61 free condition unstated. WAIT vs $200 target.",
+     "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": null,
+     "sellerReputation": "100%, 157 feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
+     "proposedOfferCents": 46472,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 46472,
+     "offerWithinMaximum": false,
+     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": []
@@ -227,6 +210,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 7459
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 7451
     }
    ],
    "months": [
@@ -283,22 +270,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 7459,
-   "listingUrl": "https://www.ebay.com/itm/287773896606",
+   "currentAskCents": 7451,
+   "listingUrl": "https://www.ebay.com/itm/198618087929",
    "listings": [
     {
-     "seller": "AnonymousBards",
-     "totalCents": 7459,
-     "itemCents": 6489,
-     "shippingCents": 970,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/287773896606",
-     "checkedOn": "2027-01-01",
+     "seller": "waves_tcg",
+     "totalCents": 7451,
+     "itemCents": 7451,
+     "shippingCents": 0,
+     "condition": "Near Mint or better",
+     "url": "https://www.ebay.com/itm/198618087929",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Seller name now AnonymousBards (same item, was dwgaming); photo spot-checked 132/127 alt art",
+     "note": "Jan 2: new lowest waves_tcg $74.51 free NM-or-better, photo-verified 132/127 alt art SC; runner xilancollectibles $76.89 OBO; reference TCGcard-China still $77.70 OBO Last one. No Jan 1-2 solds. FAIR above max $70.",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": null,
+     "sellerReputation": "100%, 29 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -314,9 +301,9 @@
      "shippingCents": 690,
      "condition": "unspecified",
      "url": "https://www.ebay.com/itm/336852281992",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "runner-up",
-     "note": "Or Best Offer",
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
      "bestOffer": true,
      "conditionTier": "not recorded",
      "sellerReputation": "100%, 387 feedback",
@@ -325,27 +312,6 @@
      "proposedOfferCents": 5599,
      "offerDiscountPct": 20,
      "offerTotalCents": 6289,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
-     "seller": "TCGcard-China",
-     "totalCents": 7770,
-     "itemCents": 7770,
-     "shippingCents": 0,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/157479086358",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Reference listing; Or Best Offer, Last one",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 1,562 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 6216,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 6216,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
     }
@@ -453,6 +419,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 11799
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 11799
     }
    ],
    "months": [
@@ -519,12 +489,12 @@
      "shippingCents": 0,
      "condition": "NM",
      "url": "https://www.ebay.com/itm/376372033094",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer; previous $116.09 copy sold Dec 31",
+     "note": "Jan 2: unchanged benisfwm $117.99 free NM OBO; runner $118.11 0% flag. Sold check blocked (eBay sign-in code unavailable). BUYABLE within max $120.",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "100%, 686 feedback",
+     "sellerReputation": "100%, 689 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 10029,
@@ -536,16 +506,16 @@
     {
      "seller": "fuzhoufengningjie-0",
      "totalCents": 11811,
-     "itemCents": 11811,
-     "shippingCents": 0,
+     "itemCents": null,
+     "shippingCents": null,
      "condition": "unspecified",
      "url": null,
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "runner-up",
-     "note": "0% seller flag",
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
      "bestOffer": false,
      "conditionTier": "not recorded",
-     "sellerReputation": "0%, 0 feedback",
+     "sellerReputation": "0% feedback — flag",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -658,6 +628,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 5200
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 5200
     }
    ],
    "months": [
@@ -724,12 +698,12 @@
      "shippingCents": 0,
      "condition": "unspecified",
      "url": "https://www.ebay.com/itm/377658606171",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer",
+     "note": "Jan 2: unchanged pokard $52.00 free unspecified OBO; runner $52.96. Sold check blocked. FAIR above max $50; offer total within max if accepted.",
      "bestOffer": true,
      "conditionTier": "not recorded",
-     "sellerReputation": "100%, 48 feedback",
+     "sellerReputation": "100%, 33 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 4160,
@@ -737,27 +711,6 @@
      "offerTotalCents": 4160,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
-    },
-    {
-     "seller": "ethan",
-     "totalCents": 5296,
-     "itemCents": 4997,
-     "shippingCents": 299,
-     "condition": "NM",
-     "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": null,
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 112 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -863,6 +816,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 4386
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 4386
     }
    ],
    "months": [
@@ -929,38 +886,17 @@
      "shippingCents": 0,
      "condition": "unspecified",
      "url": "https://www.ebay.com/itm/820515816403",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer; 0% seller flag",
+     "note": "Jan 2: unchanged $43.86 free unspecified OBO, 0% seller flag; runner $49.56. Sold check blocked. BUYABLE flagged (under ideal but seller risk).",
      "bestOffer": true,
      "conditionTier": "not recorded",
-     "sellerReputation": "0%, 0 feedback",
+     "sellerReputation": "0% feedback — flag",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 3947,
      "offerDiscountPct": 10,
      "offerTotalCents": 3947,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
-     "seller": "ctptcg-50",
-     "totalCents": 4956,
-     "itemCents": 4956,
-     "shippingCents": 0,
-     "condition": "unspecified",
-     "url": "https://www.ebay.com/itm/146577959085",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer; established-seller runner-up (zova-tcg $49.56 NM is 0% flag)",
-     "bestOffer": true,
-     "conditionTier": "not recorded",
-     "sellerReputation": "99.7%, 6.9K feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 4213,
-     "offerDiscountPct": 15,
-     "offerTotalCents": 4213,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
     }
@@ -1068,6 +1004,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 4349
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 4349
     }
    ],
    "months": [
@@ -1134,12 +1074,12 @@
      "shippingCents": 0,
      "condition": "unspecified",
      "url": "https://www.ebay.com/itm/820524039693",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "0% seller flag",
+     "note": "Jan 2: unchanged $43.49 free unspecified, 0% seller flag; runner $48.05 OBO. Sold check blocked. BUYABLE flagged within max $45.",
      "bestOffer": false,
      "conditionTier": "not recorded",
-     "sellerReputation": "0%, 0 feedback",
+     "sellerReputation": "0% feedback — flag",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -1147,27 +1087,6 @@
      "offerTotalCents": null,
      "offerWithinMaximum": null,
      "offerWithinIdeal": null
-    },
-    {
-     "seller": "vervecards",
-     "totalCents": 4805,
-     "itemCents": 3825,
-     "shippingCents": 980,
-     "condition": "unspecified",
-     "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer, Last one",
-     "bestOffer": true,
-     "conditionTier": "not recorded",
-     "sellerReputation": "99.7%, 291 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 3060,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 4040,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": []
@@ -1273,6 +1192,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 5180
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 5180
     }
    ],
    "months": [
@@ -1339,12 +1262,12 @@
      "shippingCents": 0,
      "condition": "NM",
      "url": "https://www.ebay.com/itm/801098566582",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer; item-page verified VMAX 3-card set",
+     "note": "Jan 2: unchanged raredex_1 $51.80 free NM OBO; runner $56.76. Sold check blocked. BUY NOW at ideal $55.",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "99.6% feedback",
+     "sellerReputation": "99.6%, 3.9K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 4662,
@@ -1356,16 +1279,16 @@
     {
      "seller": "deckhavenhk-1",
      "totalCents": 5676,
-     "itemCents": 4988,
-     "shippingCents": 688,
+     "itemCents": null,
+     "shippingCents": null,
      "condition": "unspecified",
      "url": null,
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "runner-up",
-     "note": null,
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
      "bestOffer": false,
      "conditionTier": "not recorded",
-     "sellerReputation": "100%, 61 feedback",
+     "sellerReputation": "100%, 63 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -1478,6 +1401,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 1988
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 1729
     }
    ],
    "months": [
@@ -1534,9 +1461,30 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 1988,
-   "listingUrl": "https://www.ebay.com/itm/147720060145",
+   "currentAskCents": 1729,
+   "listingUrl": "https://www.ebay.com/itm/900213833501",
    "listings": [
+    {
+     "seller": "nekotcg12",
+     "totalCents": 1729,
+     "itemCents": 1729,
+     "shippingCents": 0,
+     "condition": "Near Mint or better",
+     "url": "https://www.ebay.com/itm/900213833501",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: new lowest nekotcg12 $17.29 free NM-or-better SC photo-verified; runner brooke2022 $19.88 NM. Sold check blocked. BUY NOW under ideal $18.",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 523 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
     {
      "seller": "brooke2022",
      "totalCents": 1988,
@@ -1544,9 +1492,9 @@
      "shippingCents": 0,
      "condition": "NM",
      "url": "https://www.ebay.com/itm/147720060145",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Previous $15.95 copy gone (accepted offer, amount unverified)",
+     "checkedOn": "2027-01-02",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
      "bestOffer": false,
      "conditionTier": "NM",
      "sellerReputation": "100%, 719 feedback",
@@ -1557,27 +1505,6 @@
      "offerTotalCents": null,
      "offerWithinMaximum": null,
      "offerWithinIdeal": null
-    },
-    {
-     "seller": "ctptcg-50",
-     "totalCents": 1997,
-     "itemCents": 1997,
-     "shippingCents": 0,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/147722344890",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "99.7%, 6.9K feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 1697,
-     "offerDiscountPct": 15,
-     "offerTotalCents": 1697,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -1679,6 +1606,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 3599
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 3599
     }
    ],
    "months": [
@@ -1745,12 +1676,12 @@
      "shippingCents": 0,
      "condition": "NM",
      "url": "https://www.ebay.com/itm/840237501074",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": null,
+     "note": "Jan 2: unchanged sunyuxiao130 $35.99 free NM; tie runner $35.99 OBO. Sold check blocked. FAIR above max $32.",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": "99.6%, 284 feedback",
+     "sellerReputation": "feedback not shown in grid",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -1758,27 +1689,6 @@
      "offerTotalCents": null,
      "offerWithinMaximum": null,
      "offerWithinIdeal": null
-    },
-    {
-     "seller": "cys_9931",
-     "totalCents": 3599,
-     "itemCents": 3599,
-     "shippingCents": 0,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/407453589255",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer, tie total",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "99.6%, 4.3K feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 2879,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 2879,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": []
@@ -1884,6 +1794,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 4165
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 4165
     }
    ],
    "months": [
@@ -1948,14 +1862,14 @@
      "totalCents": 4165,
      "itemCents": 3866,
      "shippingCents": 299,
-     "condition": "NM (title; specifics conflict)",
+     "condition": "NM",
      "url": "https://www.ebay.com/itm/801017977853",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Title NM; specifics Lightly played (Excellent) / Near Mint or Better — condition conflict flag",
+     "note": "Jan 2: unchanged kangfudatra-0 $41.65 NM; runner $44.00 free. Sold check blocked. BUYABLE within max $45.",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": "100%, 408 feedback",
+     "sellerReputation": "feedback not shown in grid",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -1963,27 +1877,6 @@
      "offerTotalCents": null,
      "offerWithinMaximum": null,
      "offerWithinIdeal": null
-    },
-    {
-     "seller": "cangkacards",
-     "totalCents": 4449,
-     "itemCents": 4449,
-     "shippingCents": 0,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/198455036006",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer; established NM within max",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 4,324 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 3782,
-     "offerDiscountPct": 15,
-     "offerTotalCents": 3782,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -1996,6 +1889,10 @@
     },
     {
      "observed_on": "2027-01-01",
+     "reported_ask_cents": 16895
+    },
+    {
+     "observed_on": "2027-01-02",
      "reported_ask_cents": 16895
     }
    ],
@@ -2061,61 +1958,19 @@
      "totalCents": 16895,
      "itemCents": 16895,
      "shippingCents": 0,
-     "condition": "NM or better",
+     "condition": "Near Mint or better",
      "url": "https://www.ebay.com/itm/398056232513",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer, 5 available, 18 sold; photo-verified rika 234/208 SC",
+     "note": "Jan 2: unchanged pokevalut8 $168.95 free NM-or-better OBO; runner $169.95 OBO. Sold check blocked. BUYABLE within max $170, still falling trend — patience stands.",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "99.7%, 3,032 feedback",
+     "sellerReputation": "feedback not shown in grid",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 14361,
      "offerDiscountPct": 15,
      "offerTotalCents": 14361,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
-     "seller": "fiwp5548",
-     "totalCents": 16995,
-     "itemCents": 16995,
-     "shippingCents": 0,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/398056192618",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "99.5%, 1.3K feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 14446,
-     "offerDiscountPct": 15,
-     "offerTotalCents": 14446,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
-     "seller": "ptcg-king",
-     "totalCents": 16995,
-     "itemCents": 16995,
-     "shippingCents": 0,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/358670523214",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "99.6%, 235 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 14446,
-     "offerDiscountPct": 15,
-     "offerTotalCents": 14446,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
     }
@@ -2223,6 +2078,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 17069
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 17069
     }
    ],
    "months": [
@@ -2287,35 +2146,14 @@
      "totalCents": 17069,
      "itemCents": 17069,
      "shippingCents": 0,
-     "condition": "NM or better",
+     "condition": "Near Mint or better",
      "url": "https://www.ebay.com/itm/396912586191",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer, 2 available; coupon-only $165.69 with PREMEHOLIDAY26 ($5 off $150+, expires Jan 5, 2027), list $170.69",
+     "note": "Jan 2: unchanged premecollectibles $170.69 free NM-or-better OBO, coupon-only $165.69 (PREMEHOLIDAY26 $5 off $150+; list $170.69); tie runner $170.69. No Jan 1-2 solds. FAIR just above max $170.",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "99.9%, 22,558 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 13655,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 13655,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
-     "seller": "ctptcg-50",
-     "totalCents": 17069,
-     "itemCents": 17069,
-     "shippingCents": 0,
-     "condition": "NM or better",
-     "url": "https://www.ebay.com/itm/146569401105",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer, 3 available, tie total",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "99.7%, 6,936 feedback",
+     "sellerReputation": "99.9%, 22,636 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 13655,
@@ -2367,6 +2205,10 @@
     },
     {
      "observed_on": "2027-01-01",
+     "reported_ask_cents": 74988
+    },
+    {
+     "observed_on": "2027-01-02",
      "reported_ask_cents": 74988
     }
    ],
@@ -2432,14 +2274,14 @@
      "totalCents": 74988,
      "itemCents": 74988,
      "shippingCents": 0,
-     "condition": "NM or better",
+     "condition": "Near Mint or better",
      "url": "https://www.ebay.com/itm/376678032929",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer, 5 available; photo-verified SC 173/132",
+     "note": "Jan 2: unchanged benisfwm $749.88 free NM-or-better OBO, photo clean SC Moonbreon; runner kirinvaulttcg $787.99 NM. No Jan 1-2 solds. BUY NOW at ideal $750.",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "100%, 686 feedback",
+     "sellerReputation": "100%, 689 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 67489,
@@ -2455,9 +2297,9 @@
      "shippingCents": 799,
      "condition": "NM",
      "url": "https://www.ebay.com/itm/377678868869",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "runner-up",
-     "note": null,
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
      "bestOffer": false,
      "conditionTier": "NM",
      "sellerReputation": "100%, 135 feedback",
@@ -2485,6 +2327,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 3762
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 3988
     }
    ],
    "months": [
@@ -2541,43 +2387,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 3762,
-   "listingUrl": "https://www.ebay.com/itm/257777471751",
+   "currentAskCents": 3988,
+   "listingUrl": "https://www.ebay.com/itm/377404854056",
    "listings": [
-    {
-     "seller": "tdl-tcg",
-     "totalCents": 3762,
-     "itemCents": 2999,
-     "shippingCents": 763,
-     "condition": "NM or better",
-     "url": "https://www.ebay.com/itm/257777471751",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": null,
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": "99.9%, 1,049 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
     {
      "seller": "benisfwm",
      "totalCents": 3988,
      "itemCents": 3988,
      "shippingCents": 0,
-     "condition": "NM or better",
+     "condition": "Near Mint or better",
      "url": "https://www.ebay.com/itm/377404854056",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer, >10 available",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: Jan 1 tdl-tcg $37.62 copy gone; new lowest benisfwm $39.88 free NM-or-better OBO; runner $41.88 OBO. No Jan 1-2 solds. FAIR above max $34; offer within max if accepted.",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "100%, 686 feedback",
+     "sellerReputation": "100%, 689 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 3190,
@@ -2585,6 +2410,27 @@
      "offerTotalCents": 3190,
      "offerWithinMaximum": true,
      "offerWithinIdeal": false
+    },
+    {
+     "seller": "cardhaven_club",
+     "totalCents": 4188,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "not recorded",
+     "url": null,
+     "checkedOn": "2027-01-02",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "100%, 777 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -2601,6 +2447,10 @@
     },
     {
      "observed_on": "2027-01-01",
+     "reported_ask_cents": 2598
+    },
+    {
+     "observed_on": "2027-01-02",
      "reported_ask_cents": 2598
     }
    ],
@@ -2666,40 +2516,19 @@
      "totalCents": 2598,
      "itemCents": 2598,
      "shippingCents": 0,
-     "condition": "NM or better",
+     "condition": "NM",
      "url": "https://www.ebay.com/itm/168800387930",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer; low feedback, reference photos flag",
+     "note": "Jan 2: unchanged tuobay51 $25.98 free NM OBO; runner $27.52 OBO. No Jan 1-2 solds. WAIT above max $21; offer within max if accepted.",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "100%, 20 feedback",
+     "sellerReputation": "100%, 21 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 2078,
      "offerDiscountPct": 20,
      "offerTotalCents": 2078,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": false
-    },
-    {
-     "seller": "benisfwm",
-     "totalCents": 2599,
-     "itemCents": 2599,
-     "shippingCents": 0,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/377412434063",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 686 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 2079,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 2079,
      "offerWithinMaximum": true,
      "offerWithinIdeal": false
     }
@@ -2719,6 +2548,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 2799
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 2888
     }
    ],
    "months": [
@@ -2775,50 +2608,29 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 2799,
-   "listingUrl": "https://www.ebay.com/itm/365687021192",
+   "currentAskCents": 2888,
+   "listingUrl": "https://www.ebay.com/itm/336938024430",
    "listings": [
     {
-     "seller": "cardverse_toyhub_1",
-     "totalCents": 2799,
-     "itemCents": 2799,
+     "seller": "fuzhou_5",
+     "totalCents": 2888,
+     "itemCents": 2888,
      "shippingCents": 0,
-     "condition": "NM or better",
-     "url": "https://www.ebay.com/itm/365687021192",
-     "checkedOn": "2027-01-01",
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/336938024430",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer; display photo, confirmation before delivery",
-     "bestOffer": true,
+     "note": "Jan 2: Jan 1 cardverse $27.99 copy gone; new lowest fuzhou_5 $28.88 free NM no Best Offer; runner tuobay51 $28.98 OBO. No Jan 1-2 solds. WAIT above max $24.",
+     "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": "99.9%, 1,787 feedback",
+     "sellerReputation": "100%, 7 feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": 2239,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 2239,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": false
-    },
-    {
-     "seller": "tcgbiaocang",
-     "totalCents": 2799,
-     "itemCents": 2799,
-     "shippingCents": 0,
-     "condition": "NM or better",
-     "url": "https://www.ebay.com/itm/287745915729",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer, 2 available, tie total",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "45 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 2239,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 2239,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": false
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -2836,6 +2648,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 6522
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 5777
     }
    ],
    "months": [
@@ -2892,22 +2708,22 @@
      "reported_median_cents": 6499
     }
    ],
-   "currentAskCents": 6522,
-   "listingUrl": "https://www.ebay.com/itm/407466776827",
+   "currentAskCents": 5777,
+   "listingUrl": "https://www.ebay.com/itm/377773541448",
    "listings": [
     {
-     "seller": "banana.collects",
-     "totalCents": 6522,
-     "itemCents": 6522,
-     "shippingCents": 0,
-     "condition": "NM or better",
-     "url": "https://www.ebay.com/itm/407466776827",
-     "checkedOn": "2027-01-01",
+     "seller": "josircollectibles",
+     "totalCents": 5777,
+     "itemCents": 5200,
+     "shippingCents": 577,
+     "condition": "Near Mint or better",
+     "url": "https://www.ebay.com/itm/377773541448",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Previous $63.56 copy sold Dec 31",
+     "note": "Jan 2: new lowest josircollectibles $57.77 NM-or-better EN (20%-off sale, ~2d left at check); runner banana.collects $65.48 NM. JP lowest $72.00, EN still cheapest. Sold check blocked. BUY NOW under ideal $58.",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": "100%, 61 feedback",
+     "sellerReputation": "100%, 282 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -2917,18 +2733,18 @@
      "offerWithinIdeal": null
     },
     {
-     "seller": "quantumshuffle",
-     "totalCents": 6599,
-     "itemCents": 6599,
-     "shippingCents": 0,
-     "condition": "NM or better",
-     "url": "https://www.ebay.com/itm/820332723193",
-     "checkedOn": "2027-01-01",
+     "seller": "banana.collects",
+     "totalCents": 6548,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
      "status": "runner-up",
-     "note": null,
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": "100%, 86 feedback",
+     "sellerReputation": "100%, 61 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -2952,6 +2768,10 @@
     },
     {
      "observed_on": "2027-01-01",
+     "reported_ask_cents": 8034
+    },
+    {
+     "observed_on": "2027-01-02",
      "reported_ask_cents": 8034
     }
    ],
@@ -3017,11 +2837,11 @@
      "totalCents": 8034,
      "itemCents": 7500,
      "shippingCents": 534,
-     "condition": "NM or better",
+     "condition": "Near Mint or better",
      "url": "https://www.ebay.com/itm/820542751728",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer; low feedback flag",
+     "note": "Jan 2: unchanged de.real.17 $80.34 NM-or-better OBO; runner $86.88 condition unstated, explicit NM $94.00. Sold/EN-gap check blocked. BUY NOW under ideal $85, low-feedback flag.",
      "bestOffer": true,
      "conditionTier": "NM",
      "sellerReputation": "100%, 18 feedback",
@@ -3032,27 +2852,6 @@
      "offerTotalCents": 7284,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
-    },
-    {
-     "seller": "future_tokyo",
-     "totalCents": 8649,
-     "itemCents": 7349,
-     "shippingCents": 1300,
-     "condition": "LP",
-     "url": "https://www.ebay.com/itm/168952591363",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer; Lightly played (Excellent), import fees included",
-     "bestOffer": true,
-     "conditionTier": "LP",
-     "sellerReputation": "99.5%, 197 feedback",
-     "binderNote": "LP copy, separate from NM",
-     "damageFlags": null,
-     "proposedOfferCents": 6247,
-     "offerDiscountPct": 15,
-     "offerTotalCents": 7547,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -3061,6 +2860,10 @@
    "asked": [
     {
      "observed_on": "2027-01-01",
+     "reported_ask_cents": 7505
+    },
+    {
+     "observed_on": "2027-01-02",
      "reported_ask_cents": 7505
     }
    ],
@@ -3122,27 +2925,6 @@
    "listingUrl": "https://www.ebay.com/itm/128164940956",
    "listings": [
     {
-     "seller": "8039as",
-     "totalCents": 7505,
-     "itemCents": 6800,
-     "shippingCents": 705,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/128164940956",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "First validated NM ask; front+back photos, BW87 visible",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 247 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
      "seller": "gotpotter1776",
      "totalCents": 5087,
      "itemCents": 4500,
@@ -3162,6 +2944,48 @@
      "offerTotalCents": 4637,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
+    },
+    {
+     "seller": "8039as",
+     "totalCents": 7505,
+     "itemCents": 6800,
+     "shippingCents": 705,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/128164940956",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: validated NM low unchanged 8039as $75.05 (front+back). Cheaper $55.99 christiaweisenberge-0 (5 feedback) and $59.06 kei205 (0) are front-photo-only, back unseen — NOT validated NM, not counted. Sold check blocked. BUYABLE within max $80.",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 247 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "christiaweisenberge-0",
+     "totalCents": 5599,
+     "itemCents": 5034,
+     "shippingCents": 565,
+     "condition": "Near Mint or better (front photo only, back unseen — not validated)",
+     "url": "https://www.ebay.com/itm/287773265856",
+     "checkedOn": "2027-01-02",
+     "status": "runner-up",
+     "note": "Cheaper candidate Jan 2: BW87 visible, clean front, no back photo, 5-feedback seller — not counted as validated NM low",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": "100%, 5 feedback — flag",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": [
@@ -3236,6 +3060,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 4205
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 4205
     }
    ],
    "months": [
@@ -3296,48 +3124,6 @@
    "listingUrl": "https://www.ebay.com/itm/407291247015",
    "listings": [
     {
-     "seller": "conerstoregolf",
-     "totalCents": 4205,
-     "itemCents": 3500,
-     "shippingCents": 705,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/407291247015",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Or Best Offer; front+back, BW88 visible; packaging neutral flag",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 21 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 3150,
-     "offerDiscountPct": 10,
-     "offerTotalCents": 3855,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
-     "seller": "mrdoomslayer",
-     "totalCents": 4705,
-     "itemCents": 4000,
-     "shippingCents": 705,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/377175619610",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer; NM runner-up",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 10 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 3600,
-     "offerDiscountPct": 10,
-     "offerTotalCents": 4305,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
      "seller": "eBay seller (5 feedback)",
      "totalCents": 3365,
      "itemCents": 2800,
@@ -3357,6 +3143,27 @@
      "offerTotalCents": null,
      "offerWithinMaximum": null,
      "offerWithinIdeal": null
+    },
+    {
+     "seller": "conerstoregolf",
+     "totalCents": 4205,
+     "itemCents": 3500,
+     "shippingCents": 705,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/407291247015",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: unchanged conerstoregolf $42.05 NM OBO; runner mrdoomslayer $47.05 OBO; MP binder $31.03 0-feedback flag. Sold check blocked. BUY NOW under ideal $60.",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 21 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 3150,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 3855,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": [
@@ -3431,6 +3238,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 6105
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 6105
     }
    ],
    "months": [
@@ -3491,48 +3302,6 @@
    "listingUrl": "https://www.ebay.com/itm/407291250743",
    "listings": [
     {
-     "seller": "conerstoregolf",
-     "totalCents": 6105,
-     "itemCents": 5400,
-     "shippingCents": 705,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/407291250743",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Or Best Offer; 5 photos, BW89 visible; packaging neutral flag",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 21 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 4320,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 5025,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": false
-    },
-    {
-     "seller": "8039as",
-     "totalCents": 6230,
-     "itemCents": 5525,
-     "shippingCents": 705,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/128164953096",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "NM runner-up",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 247 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
      "seller": "isgo-5918",
      "totalCents": 4871,
      "itemCents": 4215,
@@ -3552,6 +3321,48 @@
      "offerTotalCents": 4450,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
+    },
+    {
+     "seller": "conerstoregolf",
+     "totalCents": 6105,
+     "itemCents": 5400,
+     "shippingCents": 705,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/407291250743",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: validated NM low unchanged conerstoregolf $61.05 OBO. Cheaper evolvedphoenix $57.56 front+back but back whitening NM/LP+ borderline + seller negative — not counted as NM. HP binder $30.87 JohnsPokeCards presentable. Sold check blocked. FAIR just above max $60; offer within max if accepted.",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 21 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 4320,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 5025,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
+    },
+    {
+     "seller": "JohnsPokeCards",
+     "totalCents": 3087,
+     "itemCents": 2500,
+     "shippingCents": 587,
+     "condition": "HP",
+     "url": "https://www.ebay.com/itm/138033269667",
+     "checkedOn": "2027-01-02",
+     "status": "runner-up",
+     "note": "HP binder copy Jan 2, steep discount",
+     "bestOffer": false,
+     "conditionTier": "HP",
+     "sellerReputation": "99.9%, 1,848 feedback",
+     "binderNote": "Front presentable despite HP grade",
+     "damageFlags": "HP — check photos for creases/dents/peeling",
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": [
@@ -3622,6 +3433,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 8205
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 8205
     }
    ],
    "months": [
@@ -3682,27 +3497,6 @@
    "listingUrl": "https://www.ebay.com/itm/820532002288",
    "listings": [
     {
-     "seller": "droo",
-     "totalCents": 8205,
-     "itemCents": 7500,
-     "shippingCents": 705,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/820532002288",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "First validated NM ask; front+back photos",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 427 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
      "seller": "raincity",
      "totalCents": 3000,
      "itemCents": 3000,
@@ -3722,6 +3516,48 @@
      "offerTotalCents": 2700,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
+    },
+    {
+     "seller": "droo",
+     "totalCents": 8205,
+     "itemCents": 7500,
+     "shippingCents": 705,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/820532002288",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: validated NM low unchanged droo $82.05. Cheaper $58.56 kei205 (0 feedback) front-photo-only, back unseen — NOT validated, not counted. LP binder $30.00 raincity OBO. Sold check blocked. WAIT above max $50.",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 427 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "kei205",
+     "totalCents": 5856,
+     "itemCents": 5200,
+     "shippingCents": 656,
+     "condition": "Near Mint or better (front photo only, back unseen — not validated)",
+     "url": "https://www.ebay.com/itm/920279561893",
+     "checkedOn": "2027-01-02",
+     "status": "runner-up",
+     "note": "Cheaper candidate Jan 2: BW90 visible, clean front, no back, 0-feedback seller — not counted",
+     "bestOffer": true,
+     "conditionTier": "not recorded",
+     "sellerReputation": "0 feedback — flag",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 4160,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 4816,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": [
@@ -3796,6 +3632,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 5705
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 5705
     }
    ],
    "months": [
@@ -3856,48 +3696,6 @@
    "listingUrl": "https://www.ebay.com/itm/128164955552",
    "listings": [
     {
-     "seller": "8039as",
-     "totalCents": 5705,
-     "itemCents": 5000,
-     "shippingCents": 705,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/128164955552",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Or Best Offer; front+back, BW91 visible",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 247 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 4500,
-     "offerDiscountPct": 10,
-     "offerTotalCents": 5205,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
-     "seller": "wibr_81",
-     "totalCents": 5705,
-     "itemCents": 5000,
-     "shippingCents": 705,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/227673220060",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Or Best Offer; NM tie total",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 84 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 4500,
-     "offerDiscountPct": 10,
-     "offerTotalCents": 5205,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
      "seller": "sponge-821",
      "totalCents": 5605,
      "itemCents": 4900,
@@ -3917,6 +3715,27 @@
      "offerTotalCents": null,
      "offerWithinMaximum": null,
      "offerWithinIdeal": null
+    },
+    {
+     "seller": "8039as",
+     "totalCents": 5705,
+     "itemCents": 5000,
+     "shippingCents": 705,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/128164955552",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: unchanged 8039as $57.05 NM OBO; runner NM $61.20; MP binder $30.98 3-feedback flag. Sold check blocked. BUY NOW under ideal $65.",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 247 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 4500,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 5205,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": [
@@ -3991,6 +3810,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 9205
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 9205
     }
    ],
    "months": [
@@ -4051,27 +3874,6 @@
    "listingUrl": "https://www.ebay.com/itm/227673211478",
    "listings": [
     {
-     "seller": "wibr_81",
-     "totalCents": 9205,
-     "itemCents": 8500,
-     "shippingCents": 705,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/227673211478",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Or Best Offer; front+back, BW92 visible",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 84 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 6800,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 7505,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": false
-    },
-    {
      "seller": "isellpokemontcg",
      "totalCents": 6087,
      "itemCents": 5500,
@@ -4091,6 +3893,69 @@
      "offerTotalCents": 5537,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
+    },
+    {
+     "seller": "wibr_81",
+     "totalCents": 9205,
+     "itemCents": 8500,
+     "shippingCents": 705,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/227673211478",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: validated NM low unchanged wibr_81 $92.05 OBO. New cheaper candidate $75.65 christiaweisenberge-0 (5 feedback) front-photo-only, back unseen — NOT validated NM, not counted; HP binder $24.86 Cape Fear Games presentable front. Sold check blocked. FAIR above max $85; offer within max if accepted.",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 84 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 6800,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 7505,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
+    },
+    {
+     "seller": "christiaweisenberge-0",
+     "totalCents": 7565,
+     "itemCents": 7000,
+     "shippingCents": 565,
+     "condition": "Near Mint or better (front photo only, back unseen — not validated)",
+     "url": "https://www.ebay.com/itm/287773270823",
+     "checkedOn": "2027-01-02",
+     "status": "runner-up",
+     "note": "New cheaper candidate Jan 2: BW92 visible, clean front, no back, 5-feedback seller — not counted as validated NM low",
+     "bestOffer": false,
+     "conditionTier": "not recorded",
+     "sellerReputation": "100%, 5 feedback — flag",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "Cape Fear Games",
+     "totalCents": 2486,
+     "itemCents": 2486,
+     "shippingCents": 0,
+     "condition": "Heavily played (Poor) / Damaged",
+     "url": "https://www.ebay.com/itm/307323388246",
+     "checkedOn": "2027-01-02",
+     "status": "runner-up",
+     "note": "HP/damaged binder copy Jan 2, steep discount",
+     "bestOffer": false,
+     "conditionTier": "HP",
+     "sellerReputation": "99.9%, 68,249 feedback",
+     "binderNote": "Front still presentable in photo despite damaged title",
+     "damageFlags": "Heavily played/damaged — check photos for creases/dents/peeling",
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": [
@@ -4161,6 +4026,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 11564
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 10205
     }
    ],
    "months": [
@@ -4217,30 +4086,9 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 11564,
-   "listingUrl": "https://www.ebay.com/itm/820537182254",
+   "currentAskCents": 10205,
+   "listingUrl": "https://www.ebay.com/itm/198851966078",
    "listings": [
-    {
-     "seller": "tcgator",
-     "totalCents": 11564,
-     "itemCents": 10999,
-     "shippingCents": 565,
-     "condition": "NM",
-     "url": "https://www.ebay.com/itm/820537182254",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Or Best Offer; first validated NM ask, front+back, BW94 visible",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "100%, 10 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 8799,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 9364,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": false
-    },
     {
      "seller": "ja712260",
      "totalCents": 7705,
@@ -4303,6 +4151,48 @@
      "offerTotalCents": 4653,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
+    },
+    {
+     "seller": "pokemon_card_mart",
+     "totalCents": 10205,
+     "itemCents": 9500,
+     "shippingCents": 705,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/198851966078",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: new lowest pokemon_card_mart $102.05 NM OBO, 6 photos front+back BW94 visible, NM-consistent — seller 1 feedback flag; runner tcgator $115.64 OBO. Sold check blocked. FAIR just above max $100; proposed offer total within ideal if accepted.",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 1 feedback — flag",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 7600,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 8305,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "tcgator",
+     "totalCents": 11564,
+     "itemCents": 10999,
+     "shippingCents": 565,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/820537182254",
+     "checkedOn": "2027-01-02",
+     "status": "runner-up",
+     "note": "Jan 1 validated NM low, runner Jan 2",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 10 feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 8799,
+     "offerDiscountPct": 20,
+     "offerTotalCents": 9364,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": [
@@ -4377,6 +4267,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 7420
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 6600
     }
    ],
    "months": [
@@ -4433,29 +4327,50 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 7420,
-   "listingUrl": "https://www.ebay.com/itm/800834939102",
+   "currentAskCents": 6600,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "Pennys Emporium NC",
-     "totalCents": 7420,
-     "itemCents": 7420,
-     "shippingCents": 0,
+     "seller": "PokeWyn (TCGplayer)",
+     "totalCents": 6600,
+     "itemCents": 6500,
+     "shippingCents": 100,
      "condition": "NM",
-     "url": "https://www.ebay.com/itm/800834939102",
-     "checkedOn": "2027-01-01",
+     "url": null,
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Free shipping, Or Best Offer; seller away until Jan 3, 2027",
-     "bestOffer": true,
+     "note": "Jan 2: eBay check blocked; TCGplayer NM $66.00 delivered PokeWyn, runner $66.99 CardHound540, market $79.24, recent sale $65.00 — validates pricing, still above max $55, WAIT. LP binder Jan 1 $46.49 kept; TCG LP/MP/HP headline-only no photos, not presentable-verified.",
+     "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": "99.8%, 850 feedback",
+     "sellerReputation": "100%, 51 sales",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": 5936,
-     "offerDiscountPct": 20,
-     "offerTotalCents": 5936,
-     "offerWithinMaximum": false,
-     "offerWithinIdeal": false
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "CardHound540 (TCGplayer)",
+     "totalCents": 6699,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": "99.4% feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     },
     {
      "seller": "FindersKeepersNJ",
@@ -4551,6 +4466,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 8999
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 8999
     }
    ],
    "months": [
@@ -4615,11 +4534,11 @@
      "totalCents": 8999,
      "itemCents": 8999,
      "shippingCents": 0,
-     "condition": "NM or better",
+     "condition": "Near Mint or better",
      "url": "https://www.ebay.com/itm/920290867957",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer, 10 available, 5 sold, no returns; very low feedback flag; photo-verified aspara 0307/07 SC",
+     "note": "Jan 2: unchanged keea8087 $89.99 free NM-or-better OBO (4 feedback flag, 9 avail); established runner benisfwm $91.51 OBO. HP $86.99 excluded. Sold check blocked. FAIR above max $86; offer within max if accepted.",
      "bestOffer": true,
      "conditionTier": "NM",
      "sellerReputation": "100%, 4 feedback — flag",
@@ -4638,12 +4557,12 @@
      "shippingCents": 0,
      "condition": "NM",
      "url": "https://www.ebay.com/itm/376582077271",
-     "checkedOn": "2027-01-01",
+     "checkedOn": "2027-01-02",
      "status": "runner-up",
-     "note": "Or Best Offer; established-seller runner-up",
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "100%, 686 feedback",
+     "sellerReputation": "100%, 689 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": 7321,
@@ -4651,27 +4570,6 @@
      "offerTotalCents": 7321,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
-    },
-    {
-     "seller": "jmptcg",
-     "totalCents": 9202,
-     "itemCents": 9202,
-     "shippingCents": 0,
-     "condition": "unspecified",
-     "url": "https://www.ebay.com/itm/407434763419",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": null,
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": "100%, 14 feedback",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -4681,6 +4579,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 1460
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 1449
     }
    ],
    "months": [
@@ -4737,29 +4639,29 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 1460,
-   "listingUrl": "https://www.ebay.com/itm/397656055284",
+   "currentAskCents": 1449,
+   "listingUrl": "https://www.ebay.com/itm/336937091090",
    "listings": [
     {
-     "seller": "eBay seller (name not exposed in extract)",
-     "totalCents": 1460,
-     "itemCents": 1460,
+     "seller": "MLPoke Cards",
+     "totalCents": 1449,
+     "itemCents": 1449,
      "shippingCents": 0,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/397656055284",
-     "checkedOn": "2027-01-01",
+     "condition": "Near Mint or better (title NM/LP)",
+     "url": "https://www.ebay.com/itm/336937091090",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Japanese CHR 077/071, free shipping; condition/seller name not exposed in research extract — verify live",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "note": "Jan 2: new lowest MLPoke Cards $14.49 free OBO, specifics NM-or-better (title NM/LP — check photos); runner $14.60 NM. BUYABLE just within max $14.50.",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "99.9%, 1,052 feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
+     "proposedOfferCents": 1232,
+     "offerDiscountPct": 15,
+     "offerTotalCents": 1232,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": false
     }
    ],
    "estimateMonthly": []
@@ -4768,6 +4670,10 @@
    "asked": [
     {
      "observed_on": "2027-01-01",
+     "reported_ask_cents": 799
+    },
+    {
+     "observed_on": "2027-01-02",
      "reported_ask_cents": 799
     }
    ],
@@ -4826,21 +4732,21 @@
     }
    ],
    "currentAskCents": 799,
-   "listingUrl": "https://www.ebay.com/itm/356917727763",
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "eBay seller (name not exposed in extract) (Saitama, Japan)",
+     "seller": "eBay seller (name not captured Jan 2)",
      "totalCents": 799,
-     "itemCents": 799,
-     "shippingCents": 0,
-     "condition": "Near mint or better",
-     "url": "https://www.ebay.com/itm/356917727763",
-     "checkedOn": "2027-01-01",
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Free economy shipping; last one, 41 sold",
+     "note": "Jan 2: NM floor flat $7.99; cheaper LP copy $7.33 free OBO novacard_japan (100%, 1.8K) recorded separately, not NM low. BUYABLE within max $8.50.",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": "10,838 feedback (% not shown)",
+     "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -4850,31 +4756,36 @@
      "offerWithinIdeal": null
     },
     {
-     "seller": "Rising Heroes Collectibles (store)",
-     "totalCents": 999,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "not recorded",
-     "url": null,
-     "checkedOn": "2027-01-01",
+     "seller": "novacard_japan",
+     "totalCents": 733,
+     "itemCents": 733,
+     "shippingCents": 0,
+     "condition": "LP",
+     "url": "https://www.ebay.com/itm/840037599342",
+     "checkedOn": "2027-01-02",
      "status": "runner-up",
-     "note": "Store listing; shipping unverified",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
+     "note": "Runner-up recorded Jan 2, 2027; verify live — LP binder copy, separate from NM low",
+     "bestOffer": true,
+     "conditionTier": "LP",
+     "sellerReputation": "100%, 1.8K feedback",
+     "binderNote": "LP copy, artwork presentable per listing; separate from NM median",
      "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
+     "proposedOfferCents": 623,
+     "offerDiscountPct": 15,
+     "offerTotalCents": 623,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
   },
   "32": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 948
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -4929,22 +4840,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
+   "currentAskCents": 948,
+   "listingUrl": "https://www.ebay.com/itm/196120430322",
    "listings": [
     {
-     "seller": "TCGplayer marketplace (seller not exposed)",
-     "totalCents": 896,
-     "itemCents": 896,
-     "shippingCents": null,
-     "condition": "not recorded — low copy condition unverified",
-     "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "headline-only",
-     "note": "TCGplayer low headline Jan 1, 2027; shipping not verified, not a delivered total; NM market $9.91",
+     "seller": "cardbank-japan",
+     "totalCents": 948,
+     "itemCents": 948,
+     "shippingCents": 0,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/196120430322",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: delivered NM VERIFIED — cardbank-japan $9.48 free NM; runner $9.51; TCGplayer JP NM delivered $9.88. Jan 1 $8.96 headline was not a delivered NM total. BUYABLE within max $10.50.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "99.2%, 15K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -4961,6 +4872,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 2532
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 2049
     }
    ],
    "months": [
@@ -5017,43 +4932,43 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 2532,
-   "listingUrl": "https://www.ebay.com/itm/397772577455",
+   "currentAskCents": 2049,
+   "listingUrl": "https://www.ebay.com/itm/198873947046",
    "listings": [
     {
-     "seller": "eBay seller (name not exposed in extract) (Dongguan, China)",
-     "totalCents": 2532,
-     "itemCents": 2033,
-     "shippingCents": 499,
-     "condition": "Near mint or better",
-     "url": "https://www.ebay.com/itm/397772577455",
-     "checkedOn": "2027-01-01",
+     "seller": "cangkacards",
+     "totalCents": 2049,
+     "itemCents": 2049,
+     "shippingCents": 0,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/198873947046",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer, 3 available, 33 sold",
+     "note": "Jan 2: down from $25.32 — cangkacards $20.49 free NM OBO; runner $21.98 0-feedback flag, established $22.68 OBO. Still WAIT above max $15.",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "1,103 feedback (% not shown)",
+     "sellerReputation": "100%, 4,329 feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": 1626,
+     "proposedOfferCents": 1639,
      "offerDiscountPct": 20,
-     "offerTotalCents": 2125,
+     "offerTotalCents": 1639,
      "offerWithinMaximum": false,
      "offerWithinIdeal": false
     },
     {
-     "seller": "eBay seller (name not exposed in extract)",
-     "totalCents": 1797,
-     "itemCents": 1299,
-     "shippingCents": 498,
+     "seller": "premecollectibles",
+     "totalCents": 2268,
+     "itemCents": null,
+     "shippingCents": null,
      "condition": "not recorded",
-     "url": "https://www.ebay.com/sch/i.html?_nkw=csv7c%20240",
-     "checkedOn": "2027-01-01",
+     "url": null,
+     "checkedOn": "2027-01-02",
      "status": "runner-up",
-     "note": "Search-extract runner; title/identity UNVERIFIED — verify live before counting",
-     "bestOffer": false,
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
+     "bestOffer": true,
      "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "sellerReputation": "99.9%, 20.2K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -5070,6 +4985,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 898
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 678
     }
    ],
    "months": [
@@ -5126,43 +5045,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 898,
-   "listingUrl": "https://www.ebay.com/itm/236567831722",
+   "currentAskCents": 678,
+   "listingUrl": "https://www.ebay.com/itm/196210471591",
    "listings": [
     {
-     "seller": "thunder_moo",
-     "totalCents": 898,
-     "itemCents": 898,
+     "seller": "cardbank-japan",
+     "totalCents": 678,
+     "itemCents": 678,
      "shippingCents": 0,
-     "condition": "Near mint or better",
-     "url": "https://www.ebay.com/itm/236567831722",
-     "checkedOn": "2027-01-01",
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/196210471591",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer, free shipping, US seller",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "128,845 feedback (search extract)",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 763,
-     "offerDiscountPct": 15,
-     "offerTotalCents": 763,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": false
-    },
-    {
-     "seller": "CARDSTER (Japan)",
-     "totalCents": 1068,
-     "itemCents": 669,
-     "shippingCents": 399,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/235403074014",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "$6.69 + $3.99 shipping from Japan",
+     "note": "Jan 2: JP sellers undercut — cardbank-japan $6.78 free NM; runner $6.81. BUY NOW under ideal $7.50.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "99.2%, 15K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -5179,6 +5077,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 340
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 339
     }
    ],
    "months": [
@@ -5235,43 +5137,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 340,
+   "currentAskCents": 339,
    "listingUrl": "https://www.ebay.com/itm/405916901297",
    "listings": [
     {
-     "seller": "eBay seller (name not exposed in extract) (Japan)",
-     "totalCents": 340,
-     "itemCents": 340,
-     "shippingCents": 0,
-     "condition": "Near mint or better",
-     "url": "https://www.ebay.com/itm/405916901297",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Free economy shipping, >10 available, 81 sold, import fees included; slow delivery",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": "17,177 feedback (name not exposed)",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "eBay seller (name not exposed in extract)",
-     "totalCents": 503,
-     "itemCents": 503,
+     "seller": "carroll_japanese_tcg",
+     "totalCents": 339,
+     "itemCents": 339,
      "shippingCents": 0,
      "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/196104368476",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Free shipping, 263 sold",
+     "url": "https://www.ebay.com/itm/405916901297",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: same item $3.39 free (was $3.40); runner $3.85. BUY NOW under ideal $4.25.",
      "bestOffer": false,
      "conditionTier": "not recorded",
-     "sellerReputation": "15,048 feedback",
+     "sellerReputation": "99.7%, 17.1K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -5288,6 +5169,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 377
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 301
     }
    ],
    "months": [
@@ -5344,50 +5229,29 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 377,
-   "listingUrl": "https://www.misprint.com/card/100042967?variant=10075424&lang=english&authority=Ungraded&scale=LP",
+   "currentAskCents": 301,
+   "listingUrl": "https://www.ebay.com/itm/168959168253",
    "listings": [
     {
-     "seller": "TCGplayer via Misprint (seller not exposed)",
-     "totalCents": 377,
-     "itemCents": 228,
-     "shippingCents": 149,
-     "condition": "Near Mint Holofoil",
-     "url": "https://www.misprint.com/card/100042967?variant=10075424&lang=english&authority=Ungraded&scale=LP",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Lowest NM delivered; bundle to beat shipping",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": "5.0 rating, 21 sales (Misprint)",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "TCGplayer via Misprint (seller not exposed)",
-     "totalCents": 399,
-     "itemCents": 399,
+     "seller": "elioscardhouse",
+     "totalCents": 301,
+     "itemCents": 301,
      "shippingCents": 0,
-     "condition": "Near Mint",
-     "url": "https://www.misprint.com/card/100042967?variant=10075424&lang=english&authority=Ungraded&scale=LP",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Free-shipping NM runner",
-     "bestOffer": false,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/168959168253",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: eBay elioscardhouse $3.01 free NM OBO; runner NM $3.47; TCGplayer NM delivered $4.14. BUY NOW under ideal $3.50.",
+     "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "5.0 rating, 1 sale (Misprint)",
+     "sellerReputation": "100%, 459 feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
+     "proposedOfferCents": 271,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 271,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
     }
    ],
    "estimateMonthly": []
@@ -5397,6 +5261,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 424
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 324
     }
    ],
    "months": [
@@ -5453,43 +5321,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 424,
-   "listingUrl": "https://www.misprint.com/card/100016378?variant=10029530&lang=english&authority=Ungraded&scale=NM",
+   "currentAskCents": 324,
+   "listingUrl": "https://www.tcgplayer.com/product/264216",
    "listings": [
     {
-     "seller": "TCGplayer via Misprint (seller not exposed)",
-     "totalCents": 424,
-     "itemCents": 275,
+     "seller": "Trixz (TCGplayer)",
+     "totalCents": 324,
+     "itemCents": 175,
      "shippingCents": 149,
-     "condition": "Near Mint Holofoil",
-     "url": "https://www.misprint.com/card/100016378?variant=10029530&lang=english&authority=Ungraded&scale=NM",
-     "checkedOn": "2027-01-01",
+     "condition": "NM",
+     "url": "https://www.tcgplayer.com/product/264216",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Lowest NM delivered; bundle to beat shipping",
+     "note": "Jan 2: TCGplayer NM delivered $3.24 Trixz; eBay NM $3.50 free. BUY NOW under ideal $3.75.",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "TCGplayer via Misprint (seller not exposed)",
-     "totalCents": 440,
-     "itemCents": 291,
-     "shippingCents": 149,
-     "condition": "Near Mint",
-     "url": "https://www.misprint.com/card/100016378?variant=10029530&lang=english&authority=Ungraded&scale=NM",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "NM runner $2.91+$1.49",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": "5.0 rating, 25+ sales (Misprint)",
+     "sellerReputation": "99.6%, 931 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -5506,6 +5353,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 1276
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 1136
     }
    ],
    "months": [
@@ -5562,19 +5413,40 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 1276,
-   "listingUrl": "https://www.cardbento.com/cards/1885996",
+   "currentAskCents": 1136,
+   "listingUrl": "https://www.ebay.com/itm/147753384963",
    "listings": [
     {
-     "seller": "TCGplayer marketplace via CardBento (seller not exposed)",
-     "totalCents": 1276,
-     "itemCents": 1149,
-     "shippingCents": 127,
-     "condition": "Near Mint",
-     "url": "https://www.cardbento.com/cards/1885996",
-     "checkedOn": "2027-01-01",
+     "seller": "cobur-230100",
+     "totalCents": 1136,
+     "itemCents": 1000,
+     "shippingCents": 136,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/147753384963",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Aggregator delivered low Dec 30 (41 listings); item/shipping split inferred — verify seller live",
+     "note": "Jan 2: seller VERIFIED — cobur-230100 $11.36 NM OBO (17 feedback flag); runner TCGplayer JP NM $12.37 KSOmega. Korean $11.49 listing excluded. BUYABLE within max $13.",
+     "bestOffer": true,
+     "conditionTier": "NM",
+     "sellerReputation": "100%, 17 feedback — low-feedback flag",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": 850,
+     "offerDiscountPct": 15,
+     "offerTotalCents": 986,
+     "offerWithinMaximum": true,
+     "offerWithinIdeal": true
+    },
+    {
+     "seller": "KSOmega (TCGplayer)",
+     "totalCents": 1237,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "NM",
+     "url": "https://www.tcgplayer.com/product/577145",
+     "checkedOn": "2027-01-02",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
      "bestOffer": false,
      "conditionTier": "NM",
      "sellerReputation": null,
@@ -5594,6 +5466,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 1599
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 1454
     }
    ],
    "months": [
@@ -5650,22 +5526,43 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 1599,
-   "listingUrl": "https://www.tcgplayer.com/sellers/nyaspers/3d06c430/product/568312/drowzee---086078",
+   "currentAskCents": 1454,
+   "listingUrl": "https://www.tcgplayer.com/product/568312",
    "listings": [
     {
-     "seller": "nyaspers (TCGplayer)",
-     "totalCents": 1599,
-     "itemCents": 1500,
-     "shippingCents": 99,
-     "condition": "Near Mint Holofoil, Japanese",
-     "url": "https://www.tcgplayer.com/sellers/nyaspers/3d06c430/product/568312/drowzee---086078",
-     "checkedOn": "2027-01-01",
+     "seller": "Pikachuzard (TCGplayer)",
+     "totalCents": 1454,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "NM",
+     "url": "https://www.tcgplayer.com/product/568312",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Lowest fully verified seller total; cheaper headline lows unverified",
+     "note": "Jan 2: TCGplayer JP NM $14.54 incl. shipping Pikachuzard; runner $14.55 Cai Cards. Korean $14.45 excluded. BUYABLE within max $15.",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": "100% positive, 76 sales (TCGplayer)",
+     "sellerReputation": "100%, 10K+ feedback",
+     "binderNote": null,
+     "damageFlags": null,
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
+    },
+    {
+     "seller": "Cai Cards (TCGplayer)",
+     "totalCents": 1455,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "NM",
+     "url": "https://www.tcgplayer.com/product/568312",
+     "checkedOn": "2027-01-02",
+     "status": "runner-up",
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
+     "bestOffer": false,
+     "conditionTier": "NM",
+     "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -5682,6 +5579,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 589
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 574
     }
    ],
    "months": [
@@ -5738,22 +5639,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 589,
-   "listingUrl": "https://www.cardbento.com/cards/1755443",
+   "currentAskCents": 574,
+   "listingUrl": "https://www.ebay.com/itm/920151028842",
    "listings": [
     {
-     "seller": "TCGplayer marketplace via CardBento (seller not exposed)",
-     "totalCents": 589,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "Near Mint",
-     "url": "https://www.cardbento.com/cards/1755443",
-     "checkedOn": "2027-01-01",
+     "seller": "Cards.NY",
+     "totalCents": 574,
+     "itemCents": 499,
+     "shippingCents": 75,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/920151028842",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Aggregator delivered low Dec 21; split/seller not exposed — verify live",
+     "note": "Jan 2: seller VERIFIED — Cards.NY $5.74 NM; runner $6.00. Chinese $5.50 TCG listing excluded. BUYABLE within max $7.",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": null,
+     "sellerReputation": "98.6%, 656 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -5770,6 +5671,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 134
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 99
     }
    ],
    "months": [
@@ -5826,50 +5731,29 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 134,
-   "listingUrl": "https://www.ebay.com/itm/376437058302",
+   "currentAskCents": 99,
+   "listingUrl": "https://www.ebay.com/itm/800754644873",
    "listings": [
     {
-     "seller": "eBay seller (name not exposed in extract) (Battle Creek, MI)",
-     "totalCents": 134,
+     "seller": "Boss Collectibles LLC",
+     "totalCents": 99,
      "itemCents": 99,
-     "shippingCents": 35,
-     "condition": "Near Mint or better, Normal",
-     "url": "https://www.ebay.com/itm/376437058302",
-     "checkedOn": "2027-01-01",
+     "shippingCents": 0,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/800754644873",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Or Best Offer; not reverse holo",
+     "note": "Jan 2: Boss Collectibles $0.99 free NM OBO, Normal finish verified; runner $0.99. BUY NOW under ideal $1.25; bundle economics.",
      "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": "1,360 feedback ratings",
+     "sellerReputation": "99.7%, 2,578 feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": 84,
-     "offerDiscountPct": 15,
-     "offerTotalCents": 119,
+     "proposedOfferCents": 89,
+     "offerDiscountPct": 10,
+     "offerTotalCents": 89,
      "offerWithinMaximum": true,
      "offerWithinIdeal": true
-    },
-    {
-     "seller": "Jessica Seller (TCGplayer)",
-     "totalCents": 164,
-     "itemCents": 15,
-     "shippingCents": 149,
-     "condition": "not recorded",
-     "url": "https://www.tcgplayer.com/product/284077/pokemon-swsh11-lost-origin-komala?Printing=Normal&page=1&Language=English",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "TCGplayer Normal $0.15+$1.49",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
     }
    ],
    "estimateMonthly": []
@@ -5879,6 +5763,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 294
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 348
     }
    ],
    "months": [
@@ -5935,43 +5823,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 294,
-   "listingUrl": "https://www.tcgplayer.com/sellers/Onestopshop89/e9da17b6",
+   "currentAskCents": 348,
+   "listingUrl": "https://www.tcgplayer.com/product/189247",
    "listings": [
     {
-     "seller": "Onestopshop89 (TCGplayer)",
-     "totalCents": 294,
-     "itemCents": 124,
-     "shippingCents": 170,
-     "condition": "Normal non-holo; condition not exposed",
-     "url": "https://www.tcgplayer.com/sellers/Onestopshop89/e9da17b6",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Cheapest delivered floor Dec 29; shipping split derived — verify NM/shipping at checkout",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": "96.2% positive, 118 sales (TCGplayer)",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "xxMattGaming (TCGplayer)",
-     "totalCents": 349,
-     "itemCents": 200,
+     "seller": "BanksPokeVault (TCGplayer)",
+     "totalCents": 348,
+     "itemCents": 199,
      "shippingCents": 149,
-     "condition": "not recorded",
-     "url": "https://www.tcgplayer.com/search/pokemon/product?productLineName=pokemon&q=Meowth+Unbroken+Bonds+%23147",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "$2.00 + $1.49 est. shipping",
+     "condition": "NM",
+     "url": "https://www.tcgplayer.com/product/189247",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: verified NM Normal delivered $3.48 BanksPokeVault; Jan 1 $2.94 was condition-unverified. BUYABLE within max $3.50.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "99.6%, 2,665 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -5984,7 +5851,12 @@
    "estimateMonthly": []
   },
   "49": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 2603
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -6039,44 +5911,23 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
+   "currentAskCents": 2603,
+   "listingUrl": "https://www.tcgplayer.com/product/89325",
    "listings": [
     {
-     "seller": "Foil Me Once (TCGplayer)",
-     "totalCents": 2493,
-     "itemCents": 2344,
-     "shippingCents": 149,
-     "condition": "Normal non-holo; condition NOT exposed",
-     "url": "https://www.tcgplayer.com/sellers/Foil-Me-Once/c12ce6d0/product/84301",
-     "checkedOn": "2027-01-01",
+     "seller": "KaufDrops (TCGplayer)",
+     "totalCents": 2603,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "LP",
+     "url": "https://www.tcgplayer.com/product/89325",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Candidate only — 2 available, shipping est. standard; photos required, likely LP-range at this price",
+     "note": "Jan 2: presentable LP VERIFIED $26.03 incl. shipping KaufDrops; runner LP $26.18; MP/HP/DMG cheaper excluded. BUY NOW under ideal $28 for presentable LP — condition is LP, not NM.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "OnionCityCards (TCGplayer)",
-     "totalCents": 2898,
-     "itemCents": 2749,
-     "shippingCents": 149,
-     "condition": "not recorded",
-     "url": "https://www.tcgplayer.com/sellers/OnionCityCards/10adb4f9",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "$27.49 + $1.49 est.; condition unexposed",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
+     "conditionTier": "LP",
+     "sellerReputation": "99.8%, 638 feedback",
+     "binderNote": "Presentable LP copy; artwork presentable per TCGplayer LP grade, check photos",
      "damageFlags": null,
      "proposedOfferCents": null,
      "offerDiscountPct": null,
@@ -6092,6 +5943,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 399
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 355
     }
    ],
    "months": [
@@ -6148,43 +6003,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 399,
-   "listingUrl": "https://www.ebay.com/itm/355883166092",
+   "currentAskCents": 355,
+   "listingUrl": "https://www.ebay.com/itm/227666739372",
    "listings": [
     {
-     "seller": "Seller not exposed in extract",
-     "totalCents": 399,
-     "itemCents": 399,
-     "shippingCents": 0,
-     "condition": "Ungraded - Near mint or better",
-     "url": "https://www.ebay.com/itm/355883166092",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Unmistakable eating art — Lechonk at its food bowl surrounded by fruit — and the Japanese printing is the cheapest verified same-art option (English market ~$10.51-11.27 vs JP ~$3.55). The $3.99 free-shipping ask (Ashiya, Japan; seller/feedback not exposed in the extract, crawl a few weeks old) sits",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "Runner-up (seller not exposed)",
-     "totalCents": 434,
+     "seller": "tcgtradersinc",
+     "totalCents": 355,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/404408008739",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/227666739372",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: tcgtradersinc $3.55 NM delivered; runner $3.99. BUY NOW under ideal $4.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "99.6%, 1.2K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -6197,7 +6031,12 @@
    "estimateMonthly": []
   },
   "51": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 448
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -6252,42 +6091,21 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
+   "currentAskCents": 448,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "Seller not exposed in extract",
+     "seller": "japan-nene",
      "totalCents": 448,
-     "itemCents": 448,
-     "shippingCents": null,
-     "condition": "not recorded",
-     "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "headline-only",
-     "note": "Charming apple-orchard art and Japanese is the cheapest verified printing (English sold median $13.65; Simplified Chinese Gem Pack same-art guide ~$5.16). The lowest headline found is $4.48, at ideal, but its shipping/seller/condition were not exposed, so the call is PENDING until a delivered total",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "Runner-up (seller not exposed)",
-     "totalCents": 580,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/315240384345?itmmeta=01HSXCE72AAAFB1R4J2PJA4XCM&hash=item4965ca8759%3Ag%3ANWEAAOSwlB1l%7ELgm",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: NM delivered VERIFIED $4.48 japan-nene (tie runner NM $4.48); condition-unstated $4.11 carroll_japanese_tcg separate. BUY NOW at ideal $4.50.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
+     "conditionTier": "NM",
      "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
@@ -6301,7 +6119,12 @@
    "estimateMonthly": []
   },
   "52": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 398
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -6356,42 +6179,21 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
+   "currentAskCents": 398,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "Seller not exposed in extract",
-     "totalCents": 469,
-     "itemCents": 469,
-     "shippingCents": null,
-     "condition": "not recorded",
-     "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "headline-only",
-     "note": "A proper sweets-shop scene — parfait, cookies and candy jars — and Japanese is far cheaper than English (~$19 market). Headline asks from $4.69 (TCGplayer low $3.52 on Dec 31) sit below ideal, but shipping was unverified for those, and the lowest recent verified eBay total was $7.11 ($5.12 + $1.99 s",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "Japan_Collectibles_Select",
-     "totalCents": 711,
+     "seller": "thunder_moo",
+     "totalCents": 398,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
+     "condition": "NM",
      "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live [runner URL was eBay Malaysia product page, removed]",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: thunder_moo $3.98 NM OBO delivered; runner $4.33. BUY NOW under ideal $5.25.",
+     "bestOffer": true,
+     "conditionTier": "NM",
      "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
@@ -6409,6 +6211,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 350
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 375
     }
    ],
    "months": [
@@ -6465,43 +6271,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 350,
-   "listingUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Cook+Lost+Origin+Trainer+Gallery+TG25&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
+   "currentAskCents": 375,
+   "listingUrl": "https://www.tcgplayer.com/product/284298",
    "listings": [
     {
-     "seller": "Seller not exposed in extract",
-     "totalCents": 350,
-     "itemCents": 350,
-     "shippingCents": 0,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Cook+Lost+Origin+Trainer+Gallery+TG25&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
-     "checkedOn": "2027-01-01",
+     "seller": "MCTCG (TCGplayer)",
+     "totalCents": 375,
+     "itemCents": 226,
+     "shippingCents": 149,
+     "condition": "NM",
+     "url": "https://www.tcgplayer.com/product/284298",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "The one true cooking/serving card here, and English is already the cheapest practical printing at ~$3-4 delivered (no cheaper verified JP price found). The $3.50 free-delivery US ask is below the $3.75 sold median but above ideal, hence BUYABLE; seller/condition were stripped in the search extract (",
+     "note": "Jan 2: TCGplayer NM delivered $3.75 MCTCG; eBay NM $3.93. Jan 1 $3.50 not live. BUYABLE within max $4.25.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "Runner-up (seller not exposed)",
-     "totalCents": 365,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Cook+Lost+Origin+Trainer+Gallery+TG25&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "99.7%, 50K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -6514,7 +6299,12 @@
    "estimateMonthly": []
   },
   "54": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 1460
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -6569,40 +6359,40 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
+   "currentAskCents": 1460,
+   "listingUrl": "https://www.ebay.com/itm/397656055276",
    "listings": [
     {
-     "seller": "Seller not exposed in extract",
-     "totalCents": 1380,
-     "itemCents": 1380,
-     "shippingCents": 0,
-     "condition": "Ungraded - Near mint or better",
-     "url": "https://www.ebay.com/itm/315240384356",
-     "checkedOn": "2027-01-01",
-     "status": "headline-only",
-     "note": "The batch's priciest pick: a matcha Pokemon, though the attic scene reads more narrative than serving, so it is the weakest food fit of the five. Japanese is the cheapest verified printing (English ~$25-30); the $13.80 free-shipping Best Offer ask from Hokkaido would be BUY NOW at ideal, but that ex",
-     "bestOffer": true,
+     "seller": "stcrecycling",
+     "totalCents": 1460,
+     "itemCents": null,
+     "shippingCents": null,
+     "condition": "NM",
+     "url": "https://www.ebay.com/itm/397656055276",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: delivered NM VERIFIED stcrecycling $14.60; runner $16.40. Stale $13.80 gone. BUYABLE within max $17.",
+     "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": null,
+     "sellerReputation": "99.4%, 22.7K feedback",
      "binderNote": null,
      "damageFlags": null,
-     "proposedOfferCents": 1242,
-     "offerDiscountPct": 10,
-     "offerTotalCents": 1242,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
+     "proposedOfferCents": null,
+     "offerDiscountPct": null,
+     "offerTotalCents": null,
+     "offerWithinMaximum": null,
+     "offerWithinIdeal": null
     },
     {
-     "seller": "Runner-up (seller not exposed)",
-     "totalCents": 1549,
+     "seller": "runner-up (seller not captured Jan 2)",
+     "totalCents": 1640,
      "itemCents": null,
      "shippingCents": null,
      "condition": "not recorded",
-     "url": "https://pokescope.app/card/sv5a_ja-89/",
-     "checkedOn": "2027-01-01",
+     "url": null,
+     "checkedOn": "2027-01-02",
      "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
      "bestOffer": false,
      "conditionTier": "not recorded",
      "sellerReputation": null,
@@ -6618,7 +6408,12 @@
    "estimateMonthly": []
   },
   "55": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 299
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -6673,43 +6468,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
+   "currentAskCents": 299,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "Seller not exposed in extract",
-     "totalCents": 365,
-     "itemCents": 365,
-     "shippingCents": null,
-     "condition": "NM (listing title, unverified)",
-     "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "headline-only",
-     "note": "Cheapest language JP (EN Paldea Evolved IR same art trades higher; JP NM market ~$3.00-3.21 late Dec). Ask is headline-only: $3.65 BIN seen in PicClick related listings (crawl ~61d old), shipping/seller/URL not exposed, so ask_total excludes shipping; with typical $1-1.50 envelope shipping it lands",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "Runner-up (seller not exposed)",
-     "totalCents": 599,
+     "seller": "stcrecycling",
+     "totalCents": 299,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
+     "condition": "NM",
      "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: stcrecycling $2.99 NM delivered; runner $3.23. BUY NOW under ideal $4.50.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "99.4%, 22.7K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -6722,7 +6496,12 @@
    "estimateMonthly": []
   },
   "56": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 376
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -6777,43 +6556,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
+   "currentAskCents": 376,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "Seller not exposed in extract",
-     "totalCents": 300,
-     "itemCents": 300,
-     "shippingCents": null,
-     "condition": "NM (listing title, unverified)",
-     "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "headline-only",
-     "note": "Cheapest language JP (EN Stellar Crown 154/142 IR ~$13.90 raw Dec 31; JP NM market $3.65-3.98 late Dec). Ask headline-only: $3.00 BIN in PicClick related listings (crawl 26d old), shipping/seller/URL not exposed; even with $1.50 shipping it is at/under ideal, but call held at BUYABLE until shipping",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "Runner-up (seller not exposed)",
-     "totalCents": 349,
+     "seller": "tcgtradersinc",
+     "totalCents": 376,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
+     "condition": "NM",
      "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: tcgtradersinc $3.76 NM delivered (Jan 1 $3.00 was price-only headline); runner $3.85. BUY NOW under ideal $5.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "99.6%, 1.2K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -6830,6 +6588,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 445
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 299
     }
    ],
    "months": [
@@ -6886,43 +6648,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 445,
-   "listingUrl": "https://www.ebay.ie/itm/336346072568",
+   "currentAskCents": 299,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "Seller not exposed in extract",
-     "totalCents": 445,
-     "itemCents": 445,
-     "shippingCents": 0,
-     "condition": "Near mint or better",
-     "url": "https://www.ebay.com/itm/336346072568",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Cheapest language JP (EN Mega Evolution 136/132 IR $7.34 TCGplayer market Jan 1, low $5.37). Ask verified by live page fetch 2027-01-01: eBay item 336346072568, $4.45 free eBay Standard Envelope, NM or better, Miami FL; seller name stripped in fetch and seller away until Jan 5 2027; no Best Offer sh",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "nhefty113",
-     "totalCents": 379,
+     "seller": "stcrecycling",
+     "totalCents": 299,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
+     "condition": "NM",
      "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: NM $2.99 stcrecycling; runner NM $3.07; condition-unstated $2.59 OBO separate. Jan 1 $4.45 gone. BUY NOW under ideal $4.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "99.4%, 22.7K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -6939,6 +6680,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 624
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 535
     }
    ],
    "months": [
@@ -6995,43 +6740,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 624,
+   "currentAskCents": 535,
    "listingUrl": "",
    "listings": [
     {
-     "seller": "Seller not exposed in extract",
-     "totalCents": 624,
-     "itemCents": 499,
-     "shippingCents": 125,
-     "condition": "NM assumed, unverified",
-     "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Cheapest language EN verified: JP same art Shiny Collection 015/020 NM market ~$17-18 (TCGplayer Dec 30-31), far above EN. Ask: PokeFocus Dec 29 2026 lowest eBay BIN $6.24 incl. $1.25 shipping (item $4.99); seller/URL not exposed, needs live verification. Runner is TCGplayer NM low $4.50 headline, s",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "Runner-up (seller not exposed)",
-     "totalCents": 450,
+     "seller": "warrickcollects",
+     "totalCents": 535,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
+     "condition": "NM",
      "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: NM verified $5.35 warrickcollects; runner NM $5.88 OBO; LP $3.35 separate. BUY NOW under ideal $6.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "97.9%, 314 feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -7044,7 +6768,12 @@
    "estimateMonthly": []
   },
   "59": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 488
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -7099,42 +6828,21 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
+   "currentAskCents": 488,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "Seller not exposed in extract",
-     "totalCents": 400,
-     "itemCents": 400,
-     "shippingCents": null,
-     "condition": "Near Mint (TCGplayer low, condition per listing)",
-     "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "headline-only",
-     "note": "Cheapest language JP verified: JP NM market $5.90-5.97 / sold median ~$4.52-4.99 vs EN Unified Minds 173 Normal market $7.61-7.64, low $6.13 (Dec 31); EN reverse holo is a separate ~$18.67 tier and is NOT this card. Ask headline-only: TCGplayer low $4.00 (Arca TCG Jan 1 / LangBay Dec 31), shipping/s",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "angelhazard28",
-     "totalCents": 489,
+     "seller": "hazardcollects",
+     "totalCents": 488,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
+     "condition": "NM",
      "url": null,
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: NM delivered $4.88 hazardcollects; condition-unstated $3.54 OBO separate (Jan 1 $4.00 headline was not NM delivered). BUY NOW under ideal $5.50.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
+     "conditionTier": "NM",
      "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
@@ -7152,6 +6860,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 299
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 349
     }
    ],
    "months": [
@@ -7208,42 +6920,21 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 299,
-   "listingUrl": "https://www.ebay.com/itm/407446493166?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339156817&customid=carddetailladder&toolid=10001&mkevt=1",
+   "currentAskCents": 349,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "eBay seller name not exposed in fetched listing text (Mobile, Alabama, US); feedback count 1079 shown. PokeFocus presented it as lowest Buy It Now on 2027-01-01, but fetched eBay structured data said OutOfStock — recheck live before relying on it.",
-     "totalCents": 299,
-     "itemCents": 299,
-     "shippingCents": 0,
-     "condition": "Ungraded - Near mint or better",
-     "url": "https://www.ebay.com/itm/407446493166?mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339156817&customid=carddetailladder&toolid=10001&mkevt=1",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Verified $2.99 delivered (free envelope shipping, Best Offer) sits at ideal and below the $3.31 raw sold median; cheap, obtainable, still drifting down so no urgency premium. Availability caveat in seller field.",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": "1079",
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 269,
-     "offerDiscountPct": 10,
-     "offerTotalCents": 269,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
-     "seller": "TCGplayer Near Mint market price headline (+ shipping), 2027-01-01 via PokeFocus; not a single verified delivered listing",
-     "totalCents": 334,
+     "seller": "eBay seller (name not captured Jan 2)",
+     "totalCents": 349,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://pokefocus.com/cards/rowlet-090-088-me03-perfect-order-holofoil",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: NM $3.49 OBO delivered; condition-unstated $3.35 separate. Jan 1 $2.99 not live at that total. BUYABLE within max $3.75.",
+     "bestOffer": true,
+     "conditionTier": "NM",
      "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
@@ -7261,6 +6952,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 150
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 194
     }
    ],
    "months": [
@@ -7317,43 +7012,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 150,
-   "listingUrl": "https://www.ebay.com/sch/i.html?_nkw=Mareep+Lost%20Thunder+%2375&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
+   "currentAskCents": 194,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "eBay US free-delivery listing via search crawl ~2026-12-26; seller name, feedback and condition not exposed — verify live. TCGplayer NM normal market ~$1.08-1.11 before shipping corroborates the level.",
-     "totalCents": 150,
-     "itemCents": 150,
-     "shippingCents": 0,
-     "condition": "Unverified in crawl (raw/ungraded; verify Near Mint and Normal/non-holo printing live)",
-     "url": "https://www.ebay.com/sch/i.html?_nkw=Mareep+Lost%20Thunder+%2375&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "$1.50 delivered is below ideal and below the $1.99 postage-inclusive raw NM sold median. Shipping-dominated cheap common; best bundled, and confirm Normal (not Reverse Holo) printing and condition live since crawl exposed neither seller nor condition.",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "eBay US free-delivery Best Offer listing via search crawl ~2026-12-26; seller/feedback/condition not exposed",
-     "totalCents": 195,
+     "seller": "jaxxnsmith",
+     "totalCents": 194,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/sch/i.html?_nkw=Mareep+Lost%20Thunder+%2375&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: NM $1.94 jaxxnsmith (3 feedback flag); runner NM $1.98; LP $1.74 OBO separate. Jan 1 $1.50 not live. BUYABLE within max $2.25.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "3 feedback — flag",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -7370,6 +7044,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 270
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 257
     }
    ],
    "months": [
@@ -7426,42 +7104,21 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 270,
-   "listingUrl": "https://www.ebay.com/sch/i.html?_nkw=Togedemaru+Phantasmal%20Flames+%23104&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
+   "currentAskCents": 257,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "eBay US free-delivery listing via search crawl ~2026-12-28; seller name, feedback and condition not exposed — verify live. Note: aggregator $2.08 headline was a Canada listing at ~$13.87 delivered and was rejected.",
-     "totalCents": 270,
-     "itemCents": 270,
-     "shippingCents": 0,
-     "condition": "Unverified in crawl (raw/ungraded; verify Near Mint live)",
-     "url": "https://www.ebay.com/sch/i.html?_nkw=Togedemaru+Phantasmal%20Flames+%23104&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "$2.70 delivered is at/under ideal with several US free-delivery asks clustered $2.70-$3.02 in the late-Dec crawl; sold median $2.50 is card-level basis, so delivered asks near $2.70 are fair-to-good. Verify seller/condition live — crawl exposed neither.",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "eBay US free-delivery Buy It Now listing via same search crawl ~2026-12-28; seller/feedback/condition not exposed (a $2.93 Best Offer free-delivery listing also appeared)",
-     "totalCents": 275,
+     "seller": "garage.abel",
+     "totalCents": 257,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/sch/i.html?_nkw=Togedemaru+Phantasmal%20Flames+%23104&_sacat=0&_from=R40&_trksid=p4624852.m570.l1313&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339100949&customid=&toolid=10001&mkevt=1",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: NM $2.57 garage.abel; runner NM $2.70; condition-unstated $2.34 OBO separate. BUY NOW under ideal $2.75.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
+     "conditionTier": "NM",
      "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
@@ -7479,6 +7136,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 730
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 758
     }
    ],
    "months": [
@@ -7535,22 +7196,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 730,
-   "listingUrl": "https://pullnomics.com/cards/skwovet-scarlet-and-violet-222",
+   "currentAskCents": 758,
+   "listingUrl": "https://www.tcgplayer.com/product/490080",
    "listings": [
     {
-     "seller": "tcs_gaming on eBay (100% positive; feedback count not exposed), via Pullnomics scan dated 2026-12-15 — about two weeks old at Jan 1, 2027, recheck live. Aggregator $7.11 headline was a UK listing at ~$19.98 delivered and was rejected.",
-     "totalCents": 730,
-     "itemCents": 730,
-     "shippingCents": 0,
-     "condition": "Near Mint (raw/ungraded, per Pullnomics)",
-     "url": "https://pullnomics.com/cards/skwovet-scarlet-and-violet-222",
-     "checkedOn": "2027-01-01",
+     "seller": "ElSebas (TCGplayer)",
+     "totalCents": 758,
+     "itemCents": 618,
+     "shippingCents": 140,
+     "condition": "NM",
+     "url": "https://www.tcgplayer.com/product/490080",
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "$7.30 delivered Near Mint is under ideal and below the $7.79 raw sold median — if that Dec 15 listing is still live. If gone, headline lows ~$6.36 before shipping suggest a delivered copy near ideal remains obtainable; do not chase the UK headline.",
+     "note": "Jan 2: TCGplayer NM delivered $7.58 ElSebas (0% flag); eBay NM $8.49 OBO. Korean-photo $3.99 listing excluded. Jan 1 $7.30 gone. BUYABLE flagged within max $8.50.",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": null,
+     "sellerReputation": "0% — flag",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -7560,17 +7221,17 @@
      "offerWithinIdeal": null
     },
     {
-     "seller": "eBay US listing $8.00 or Best Offer + $1.36 Standard Envelope, Near Mint or better, Amherst VA; seller not exposed, crawl ~2026-11-25 (stale, verify live). CardBase also showed raw NM for-sale-from $6.36 headline before shipping ~2026-12-28.",
-     "totalCents": 936,
+     "seller": "eBay NM runner (seller not captured Jan 2)",
+     "totalCents": 849,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/158119567608?itmmeta=01M7Q9Z69125ZTX07A790197GS&hash=item24d0a920f8:g:te8AAeSwjYdqZRze",
-     "checkedOn": "2027-01-01",
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
      "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
+     "note": "Runner-up recorded Jan 2, 2027; verify live",
+     "bestOffer": true,
+     "conditionTier": "NM",
      "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
@@ -7588,6 +7249,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 1749
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 1755
     }
    ],
    "months": [
@@ -7644,43 +7309,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 1749,
-   "listingUrl": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Bulbasaur+151+166&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
+   "currentAskCents": 1755,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "eBay US free-delivery Best Offer listing via search crawl ~2026-12-30; seller name, feedback and condition not exposed — verify live and confirm Japanese SV2a printing.",
-     "totalCents": 1749,
-     "itemCents": 1749,
-     "shippingCents": 0,
-     "condition": "Unverified in crawl (raw/ungraded; verify Near Mint and Japanese printing live)",
-     "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Bulbasaur+151+166&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
-     "checkedOn": "2027-01-01",
-     "status": "last-recorded",
-     "note": "Japanese printing keeps a $58 English card obtainable at ~$17.50 delivered, essentially at the $17.60 raw sold median and within maximum, with Best Offer headroom toward ideal. Verify printing/condition live; image on file is the English card with identical art.",
-     "bestOffer": true,
-     "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": 1487,
-     "offerDiscountPct": 15,
-     "offerTotalCents": 1487,
-     "offerWithinMaximum": true,
-     "offerWithinIdeal": true
-    },
-    {
-     "seller": "eBay Japan free-delivery listing, import fees included, 1,207 sold, via same search crawl ~2026-12-30; seller/feedback/condition not exposed",
-     "totalCents": 1757,
+     "seller": "cardbank-japan",
+     "totalCents": 1755,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/sch/i.html?_nkw=Pokemon+Bulbasaur+151+166&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339214415&toolid=10001",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: NM $17.55 cardbank-japan; runner $17.49 condition not captured; condition-unstated $16.36 OBO separate. BUYABLE within max $18.50.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "99.2%, 15K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -7697,6 +7341,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 265
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 249
     }
    ],
    "months": [
@@ -7753,42 +7401,21 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 265,
-   "listingUrl": "https://www.cardbento.com/cards/1780551",
+   "currentAskCents": 249,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "TCGplayer marketplace via CardBento Near Mint Delivered Low feed (49 listings, updated 2026-12-27); individual seller/shipping split not exposed",
-     "totalCents": 265,
+     "seller": "b.white",
+     "totalCents": 249,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "Near Mint (raw/ungraded)",
-     "url": "https://www.cardbento.com/cards/1780551",
-     "checkedOn": "2027-01-01",
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Delivered low $2.65 is below the $2.99 raw sold median and well under ideal; shipping-dominated cheap card, best bundled with other TCGplayer singles.",
-     "bestOffer": false,
+     "note": "Jan 2: seller VERIFIED b.white $2.49 NM OBO delivered; runner $2.75. BUY NOW under ideal $3.",
+     "bestOffer": true,
      "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "eBay US-ship listing headline via PicClick crawl (shipping split not exposed; stale crawl, verify live)",
-     "totalCents": 489,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://picclick.com/Dunsparce-AR-198-172-S12a-VSTAR-Universe-Japanese-Pokemon-256336998197.html",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
      "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
@@ -7806,6 +7433,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 992
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 974
     }
    ],
    "months": [
@@ -7862,42 +7493,21 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 992,
-   "listingUrl": "https://www.cardbento.com/cards/1869068",
+   "currentAskCents": 974,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "TCGplayer marketplace via CardBento Near Mint Delivered Low feed (45 listings, updated 2026-12-27); individual seller/shipping split not exposed",
-     "totalCents": 992,
+     "seller": "japan-nene",
+     "totalCents": 974,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "Near Mint (raw/ungraded)",
-     "url": "https://www.cardbento.com/cards/1869068",
-     "checkedOn": "2027-01-01",
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Delivered low $9.92 is at ideal and below both 90d ($13.19) and 30d ($11.50) raw sold medians; JP printing is roughly a quarter of the EN price for identical sleeping art.",
+     "note": "Jan 2: seller VERIFIED japan-nene NM $9.74 delivered; condition-unstated $9.60 OBO separate. BUY NOW under ideal $10.",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "eBay seller in Saitama, Japan, free economy shipping, NM or better (seller/feedback not exposed in snippet; crawl late Dec 2026, verify live)",
-     "totalCents": 1199,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/317579129230?epid=15087865124&itmmeta=01M0W772SABNSB000VCWH8B490&hash=item49f130f18e:g:95UAAeSw7NhpI8SJ",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
      "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
@@ -7911,7 +7521,12 @@
    "estimateMonthly": []
   },
   "67": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 342
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -7966,43 +7581,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
+   "currentAskCents": 342,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "TCGplayer marketplace NM low $1.49 (PokeScope, updated 2027-01-01; market $2.92); individual seller/feedback not exposed and shipping is an ESTIMATE at typical $1.49 TCGplayer PWE rate, not a verified delivered listing - flag unverified",
-     "totalCents": 298,
-     "itemCents": 149,
-     "shippingCents": 149,
-     "condition": "Near Mint (raw/ungraded)",
-     "url": "https://pokescope.app/card/sv8_ja-117/",
-     "checkedOn": "2027-01-01",
-     "status": "headline-only",
-     "note": "Estimated delivered $2.98 (item low + estimated PWE shipping) is under ideal and below the $4.25 raw sold median; verify actual shipping at checkout since the delivered total is estimated, not a verified listing.",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "eBay seller in Japan, free economy shipping, NM or better, 63 sold (listing updated 2026-11-29; seller/feedback not exposed, verify live)",
-     "totalCents": 525,
+     "seller": "cardbank-japan",
+     "totalCents": 342,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/405297181867",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: delivered NM VERIFIED cardbank-japan $3.42; runner $3.42+. Jan 1 $2.98 estimate not verified live. BUY NOW under ideal $3.50.",
      "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "conditionTier": "NM",
+     "sellerReputation": "99.2%, 15K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -8019,6 +7613,10 @@
     {
      "observed_on": "2027-01-01",
      "reported_ask_cents": 997
+    },
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 1069
     }
    ],
    "months": [
@@ -8075,43 +7673,22 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": 997,
-   "listingUrl": "https://cardboardalpha.com/pokemon-japan/sv1a-triplet-beat/sprigatito-3",
+   "currentAskCents": 1069,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "CardboardAlpha cheapest delivered ask as of 2026-12-24 (TCGplayer NM listings from $9.95 headline, market $10.50, 2026-12-31/2027-01-01); individual seller/shipping split not exposed",
-     "totalCents": 997,
+     "seller": "carroll_japanese_tcg",
+     "totalCents": 1069,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "Near Mint (raw/ungraded)",
-     "url": "https://cardboardalpha.com/pokemon-japan/sv1a-triplet-beat/sprigatito-3",
-     "checkedOn": "2027-01-01",
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
      "status": "last-recorded",
-     "note": "Delivered ask $9.97 is at ideal, below TCGplayer market $10.50 and well below the $13.22 raw sold median; JP is under a quarter of EN price for identical sleeping art.",
+     "note": "Jan 2: carroll_japanese_tcg NM $10.69 delivered; runner $14.69. Aggregator $9.97 not live. BUYABLE within max $12.",
      "bestOffer": false,
      "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "cardbank-japan (eBay, Hyogo, Japan), free economy shipping, NM or better, 190 sold (listing updated 2026-11-21; feedback ~99% via PicClick mirror, verify live)",
-     "totalCents": 1604,
-     "itemCents": null,
-     "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/196205733343",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
-     "sellerReputation": null,
+     "sellerReputation": "99.7%, 17.1K feedback",
      "binderNote": null,
      "damageFlags": null,
      "proposedOfferCents": null,
@@ -8124,7 +7701,12 @@
    "estimateMonthly": []
   },
   "69": {
-   "asked": [],
+   "asked": [
+    {
+     "observed_on": "2027-01-02",
+     "reported_ask_cents": 499
+    }
+   ],
    "months": [
     {
      "period": "2026-01",
@@ -8179,42 +7761,21 @@
      "reported_median_cents": null
     }
    ],
-   "currentAskCents": null,
-   "listingUrl": null,
+   "currentAskCents": 499,
+   "listingUrl": "",
    "listings": [
     {
-     "seller": "TCGplayer marketplace NM low $2.00 (Arca TCG feed, 2027-01-01; market $4.86, 41 listings from $4.40 in other crawls - low may be thin); individual seller/feedback not exposed and shipping is an ESTIMATE at typical $1.49 TCGplayer PWE rate, not a verified delivered listing - flag unverified",
-     "totalCents": 349,
-     "itemCents": 200,
-     "shippingCents": 149,
-     "condition": "Near Mint (raw/ungraded)",
-     "url": "https://arcatcg.com/cards/sv3a_ja-67",
-     "checkedOn": "2027-01-01",
-     "status": "headline-only",
-     "note": "Estimated delivered $3.49 (item low + estimated PWE shipping) is under ideal and below the $6.00 raw sold median, but the $2.00 low is thinner than the $4.40-from listings in other crawls and shipping is estimated - verify live; also note the sleeper is Yamper, so user may remove it.",
-     "bestOffer": false,
-     "conditionTier": "NM",
-     "sellerReputation": null,
-     "binderNote": null,
-     "damageFlags": null,
-     "proposedOfferCents": null,
-     "offerDiscountPct": null,
-     "offerTotalCents": null,
-     "offerWithinMaximum": null,
-     "offerWithinIdeal": null
-    },
-    {
-     "seller": "eBay seller in Tokyo, Japan, free eBay Standard Envelope, NM or better, 184 sold (listing updated 2026-10-19; seller/feedback not exposed, verify live)",
-     "totalCents": 660,
+     "seller": "mercurius",
+     "totalCents": 499,
      "itemCents": null,
      "shippingCents": null,
-     "condition": "not recorded",
-     "url": "https://www.ebay.com/itm/397656045385",
-     "checkedOn": "2027-01-01",
-     "status": "runner-up",
-     "note": "Runner-up recorded Jan 1, 2027 research; verify live",
-     "bestOffer": false,
-     "conditionTier": "not recorded",
+     "condition": "NM",
+     "url": null,
+     "checkedOn": "2027-01-02",
+     "status": "last-recorded",
+     "note": "Jan 2: delivered NM VERIFIED mercurius $4.99 OBO; runner $5.77. Jan 1 $3.49 estimate not verified live. BUYABLE within max $5.50.",
+     "bestOffer": true,
+     "conditionTier": "NM",
      "sellerReputation": null,
      "binderNote": null,
      "damageFlags": null,
@@ -8231,114 +7792,114 @@
  "anniversaryPairs": [
   {
    "name": "Articuno — Illustration Rare",
-   "sourceDate": "2027-01-01",
+   "sourceDate": "2027-01-02",
    "mapping": "EN 132/128 → CN 107/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "132/128",
-     "ask_cents": 275,
+     "ask_cents": 208,
      "market_cents": 349
     },
     {
      "language": "zh-CN",
      "card_number_source": "107/103",
-     "ask_cents": 229,
+     "ask_cents": 248,
      "market_cents": 187
     }
    ]
   },
   {
    "name": "Pikachu ex — Pika-Pika Parade SIR",
-   "sourceDate": "2027-01-01",
+   "sourceDate": "2027-01-02",
    "mapping": "EN 149/128 → CN 126/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "149/128",
-     "ask_cents": 3498,
+     "ask_cents": 3500,
      "market_cents": 3500
     },
     {
      "language": "zh-CN",
      "card_number_source": "126/103",
-     "ask_cents": 1556,
+     "ask_cents": 1399,
      "market_cents": 938
     }
    ]
   },
   {
    "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-   "sourceDate": "2027-01-01",
+   "sourceDate": "2027-01-02",
    "mapping": "EN 150/128 → CN 127/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "150/128",
-     "ask_cents": 3903,
+     "ask_cents": 3500,
      "market_cents": 3805
     },
     {
      "language": "zh-CN",
      "card_number_source": "127/103",
-     "ask_cents": 1730,
+     "ask_cents": 1935,
      "market_cents": 1075
     }
    ]
   },
   {
    "name": "Sylveon ex SIR",
-   "sourceDate": "2027-01-01",
+   "sourceDate": "2027-01-02",
    "mapping": "EN 153/128 → CN 130/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "153/128",
-     "ask_cents": 2614,
+     "ask_cents": 3000,
      "market_cents": 3003
     },
     {
      "language": "zh-CN",
      "card_number_source": "130/103",
-     "ask_cents": 1705,
+     "ask_cents": 1699,
      "market_cents": 888
     }
    ]
   },
   {
    "name": "Gengar ex SIR",
-   "sourceDate": "2027-01-01",
+   "sourceDate": "2027-01-02",
    "mapping": "EN 154/128 → CN 131/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "154/128",
-     "ask_cents": 4656,
+     "ask_cents": 4445,
      "market_cents": 5042
     },
     {
      "language": "zh-CN",
      "card_number_source": "131/103",
-     "ask_cents": 1599,
+     "ask_cents": 1849,
      "market_cents": 1019
     }
    ]
   },
   {
    "name": "Dark Tyranitar — Classic Collection",
-   "sourceDate": "2027-01-01",
+   "sourceDate": "2027-01-02",
    "mapping": "EN 19/109 (Classic) → CN 144/103",
    "languages": [
     {
      "language": "en",
      "card_number_source": "19/109 (Classic)",
-     "ask_cents": 648,
+     "ask_cents": 699,
      "market_cents": 899
     },
     {
      "language": "zh-CN",
      "card_number_source": "144/103",
-     "ask_cents": 725,
+     "ask_cents": 799,
      "market_cents": 380
     }
    ]
@@ -8348,14 +7909,18 @@
   {
    "id": "b30cn-3",
    "language": "zh-CN",
-   "sourceDate": "2027-01-01",
+   "sourceDate": "2027-01-02",
    "sellerCount": 3,
-   "totalCents": 8200,
+   "totalCents": 8543,
    "sellers": [
     {
      "name": "cangkacards",
-     "subtotalCents": 5547,
+     "subtotalCents": 7496,
      "items": [
+      {
+       "name": "Pikachu ex — Pika-Pika Parade SIR",
+       "cents": 1949
+      },
       {
        "name": "Pikachu ex — Zip-Zap Frenzy SIR",
        "cents": 1949
@@ -8371,26 +7936,22 @@
      ]
     },
     {
-     "name": "des415714",
-     "subtotalCents": 2424,
+     "name": "nitsuamai",
+     "subtotalCents": 248,
      "items": [
       {
-       "name": "Pikachu ex — Pika-Pika Parade SIR",
-       "cents": 1699
-      },
-      {
-       "name": "Dark Tyranitar — Classic Collection",
-       "cents": 725
+       "name": "Articuno — Illustration Rare",
+       "cents": 248
       }
      ]
     },
     {
-     "name": "dpconstruction",
-     "subtotalCents": 229,
+     "name": "kr_cards_tcg",
+     "subtotalCents": 799,
      "items": [
       {
-       "name": "Articuno — Illustration Rare",
-       "cents": 229
+       "name": "Dark Tyranitar — Classic Collection",
+       "cents": 799
       }
      ]
     }
@@ -8399,31 +7960,31 @@
   {
    "id": "b30cn-4",
    "language": "zh-CN",
-   "sourceDate": "2027-01-01",
+   "sourceDate": "2027-01-02",
    "sellerCount": 4,
-   "totalCents": 7838,
+   "totalCents": 7943,
    "sellers": [
     {
-     "name": "thecollectorscorner757",
-     "subtotalCents": 3286,
+     "name": "des415714",
+     "subtotalCents": 3098,
      "items": [
       {
        "name": "Pikachu ex — Pika-Pika Parade SIR",
-       "cents": 1556
+       "cents": 1399
       },
       {
-       "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-       "cents": 1730
+       "name": "Sylveon ex SIR",
+       "cents": 1699
       }
      ]
     },
     {
      "name": "cangkacards",
-     "subtotalCents": 3598,
+     "subtotalCents": 3798,
      "items": [
       {
-       "name": "Sylveon ex SIR",
-       "cents": 1749
+       "name": "Pikachu ex — Zip-Zap Frenzy SIR",
+       "cents": 1949
       },
       {
        "name": "Gengar ex SIR",
@@ -8432,154 +7993,79 @@
      ]
     },
     {
-     "name": "dpconstruction",
-     "subtotalCents": 229,
+     "name": "nitsuamai",
+     "subtotalCents": 248,
      "items": [
       {
        "name": "Articuno — Illustration Rare",
-       "cents": 229
+       "cents": 248
       }
      ]
     },
     {
-     "name": "des415714",
-     "subtotalCents": 725,
+     "name": "kr_cards_tcg",
+     "subtotalCents": 799,
      "items": [
       {
        "name": "Dark Tyranitar — Classic Collection",
-       "cents": 725
+       "cents": 799
       }
      ]
     }
    ]
   },
   {
-   "id": "b30cn-5",
-   "language": "zh-CN",
-   "sourceDate": "2027-01-01",
-   "sellerCount": 5,
-   "totalCents": 7544,
+   "id": "b30en-4",
+   "language": "en",
+   "sourceDate": "2027-01-02",
+   "sellerCount": 4,
+   "totalCents": 15352,
    "sellers": [
     {
-     "name": "thecollectorscorner757",
-     "subtotalCents": 3286,
+     "name": "1003sacramento",
+     "subtotalCents": 10000,
      "items": [
       {
        "name": "Pikachu ex — Pika-Pika Parade SIR",
-       "cents": 1556
+       "cents": 3500
       },
       {
        "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-       "cents": 1730
+       "cents": 3500
+      },
+      {
+       "name": "Sylveon ex SIR",
+       "cents": 3000
       }
      ]
     },
     {
-     "name": "dpconstruction",
-     "subtotalCents": 229,
+     "name": "teel614",
+     "subtotalCents": 208,
      "items": [
       {
        "name": "Articuno — Illustration Rare",
-       "cents": 229
+       "cents": 208
       }
      ]
     },
     {
-     "name": "des415714",
-     "subtotalCents": 725,
-     "items": [
-      {
-       "name": "Dark Tyranitar — Classic Collection",
-       "cents": 725
-      }
-     ]
-    },
-    {
-     "name": "rayja8596",
-     "subtotalCents": 1705,
-     "items": [
-      {
-       "name": "Sylveon ex SIR",
-       "cents": 1705
-      }
-     ]
-    },
-    {
-     "name": "fuzhoufengningjie-0",
-     "subtotalCents": 1599,
+     "name": "123-silverspider",
+     "subtotalCents": 4445,
      "items": [
       {
        "name": "Gengar ex SIR",
-       "cents": 1599
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "b30en-6",
-   "language": "en",
-   "sourceDate": "2027-01-01",
-   "sellerCount": 6,
-   "totalCents": 15594,
-   "sellers": [
-    {
-     "name": "spegri_38",
-     "subtotalCents": 275,
-     "items": [
-      {
-       "name": "Articuno — Illustration Rare",
-       "cents": 275
+       "cents": 4445
       }
      ]
     },
     {
-     "name": "mnaut17",
-     "subtotalCents": 3498,
-     "items": [
-      {
-       "name": "Pikachu ex — Pika-Pika Parade SIR",
-       "cents": 3498
-      }
-     ]
-    },
-    {
-     "name": "bezcollections",
-     "subtotalCents": 3903,
-     "items": [
-      {
-       "name": "Pikachu ex — Zip-Zap Frenzy SIR",
-       "cents": 3903
-      }
-     ]
-    },
-    {
-     "name": "keleescards",
-     "subtotalCents": 2614,
-     "items": [
-      {
-       "name": "Sylveon ex SIR",
-       "cents": 2614
-      }
-     ]
-    },
-    {
-     "name": "steelcurtain21",
-     "subtotalCents": 4656,
-     "items": [
-      {
-       "name": "Gengar ex SIR",
-       "cents": 4656
-      }
-     ]
-    },
-    {
-     "name": "blondeoke",
-     "subtotalCents": 648,
+     "name": "geticards",
+     "subtotalCents": 699,
      "items": [
       {
        "name": "Dark Tyranitar — Classic Collection",
-       "cents": 648
+       "cents": 699
       }
      ]
     }
@@ -8588,11 +8074,11 @@
  ],
  "counts": {
   "series": 61,
-  "ask_observations": 319,
+  "ask_observations": 380,
   "monthly_slots": 793,
   "monthly_medians": 232,
   "anniversary_pairs": 6,
-  "seller_groupings": 4,
+  "seller_groupings": 3,
   "monthly_gaps": 561
  }
 }
